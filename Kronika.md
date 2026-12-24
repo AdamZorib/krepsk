@@ -70,7 +70,7 @@ Nazwisko Zubernak jest w szóstym wierszu od góry. [13](https://polona.pl/prev
 
 ### Sześćdziesiąt łanów
 
-W 1570 roku Krępsk miał kościół, 60 łanów, dwie karczmy i młyn. Proboszcz miał cztery łany. Stołczno należało wtedy do parafii w Krępsku. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n246/mode/1up) Później Krępsk stracił samodzielność i został filią [Gwieździna](https://adamzorib.github.io/gwiezdzin/). [18](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
+W 1570 roku Krępsk miał kościół, 60 łanów, dwie karczmy i młyn. Proboszcz miał cztery łany. [Stołczno](https://adamzorib.github.io/stolczno/) należało wtedy do parafii w Krępsku. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n246/mode/1up) Później Krępsk stracił samodzielność i został filią [Gwieździna](https://adamzorib.github.io/gwiezdzin/). [18](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
 
 ### Wapno z jeziora
 
@@ -435,7 +435,7 @@ Opis jego granic jest najstarszym śladem Krępska. [9](https://polona.pl/previe
 
 Na drodze do niej w maju 1900 roku dwaj chłopcy ciężko pobili trzeciego. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_198_260874) Ma [własną kronikę](https://adamzorib.github.io/biskupnica/).
 
-**Kroniki okolicy** [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Łoża](https://adamzorib.github.io/loza/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Stołczno](https://adamzorib.github.io/stolczno/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Łoża](https://adamzorib.github.io/loza/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Krępsku z mapy
 
