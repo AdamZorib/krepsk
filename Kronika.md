@@ -8,7 +8,7 @@ Krępsk leży w gminie Człuchów, na wschód od długiego jeziora. Do 1945 ro
 
 ### Naszyjniki z brązu
 
-Ktoś kopał w Krępsku i trafił łopatą na metal. Jeden z naszyjników ma po tym ślad. W ziemi leżały dwa jednakowe, grube i pięknie zdobione, trzeci cieńszy i skręcona bransoleta. Wszystko z brązu, niedaleko starych wałów. W 1900 roku inspektor szkolny Lettau z Człuchowa podarował to muzeum w Gdańsku. [6](https://polona.pl/preview/b4ad5a3e-2d8d-4575-94ea-34f5ade6ef47) [7](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=420)
+Ktoś kopał w Krępsku i pewnie trafił łopatą na metal. Jeden z naszyjników ma po tym ślad. W ziemi leżały dwa jednakowe, grube i pięknie zdobione, trzeci cieńszy, skręcana obręcz i bransoleta z drutu. Wszystko z brązu, niedaleko starych wałów. W 1900 roku inspektor szkolny Lettau z Człuchowa podarował to muzeum w Gdańsku. [6](https://polona.pl/preview/b4ad5a3e-2d8d-4575-94ea-34f5ade6ef47) [7](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=420)
 
 ![Naszyjnik z Krępska](assets/pierscien.webp)
 
@@ -18,7 +18,7 @@ Rysunek w skali trzech czwartych. Podpis dziękuje inspektorowi Lettauowi za da
 
 W jezioro wchodzi wąski półwysep. Na jego końcu, wysoko nad wodą, stoi stary ziemny wał. Drugi leży w dole, między jeziorem a małym jeziorkiem Wurchow. W 1875 roku opisał je badacz Kasiski. Pierwszy ma 340 kroków dookoła, drugi 440. [5](https://www.digitale-sammlungen.de/de/view/bsb11313986?page=56)
 
-Ludzie nazwali je Szwedzkim Szańcem i Polskim Szańcem. [5](https://www.digitale-sammlungen.de/de/view/bsb11313986?page=56) Są jednak dużo starsze niż wojny ze Szwedami. To wczesnośredniowieczne grodziska. [4](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=896) Przy orce wyszły tam kiedyś dwa małe toporki. Gdy Kasiski o nie zapytał, już ich nie było. [5](https://www.digitale-sammlungen.de/de/view/bsb11313986?page=56)
+Ludzie nazwali je Szwedzkim Szańcem i Polskim Szańcem. [5](https://www.digitale-sammlungen.de/de/view/bsb11313986?page=56) Są jednak dużo starsze niż wojny ze Szwedami. Archeolodzy uważają je za średniowieczne grodziska. [4](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=896) Wokół jeziora Kasiski widział też „wielką liczbę” kurhanów, wtedy w większości nietkniętych. Przy orce wyszły tam kiedyś dwa małe toporki. Gdy Kasiski o nie zapytał, już ich nie było. [5](https://www.digitale-sammlungen.de/de/view/bsb11313986?page=56)
 
 ![Półwysep z wałem](assets/mapa1935.webp)
 
@@ -28,7 +28,7 @@ Słowo Burgwall na końcu półwyspu oznacza stary wał. [52](http://maps.mapywi
 
 Około 1344 roku opisano granicę Pawłówka. Biegła od „dawnego miejsca wsi Krępsk”. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Krępsk leżał więc wcześniej gdzie indziej. Miał też już wtedy stary młyn. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Ten młyn wzięli Myrusch i Nedan. Dotąd mieli pięćdziesiąt barci, czyli dziupli z dzikimi pszczołami. Oddali barcie i dostali młyn. Dokument podkreśla, że nikt ich nie zmuszał. Czynsz mieli jednak dalej płacić jak dawniej, miodowy. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Ten młyn wzięli Myrusch i Nedan. Oddali za niego pięćdziesiąt barci, czyli dziupli z dzikimi pszczołami. Inne barcie im zostały. Dokument podkreśla, że nikt ich nie zmuszał. Czynsz mieli dalej płacić jak dawniej, miodowy. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Trzy strumyki
 
@@ -48,7 +48,7 @@ Dziewięć lat później młynarzem był Radeko. Komtur przyznał, że czynsz je
 
 ### Claws Vyrchow
 
-25 lipca 1382 roku komtur Konrad von Wallenrode dał nowy [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej) sołtysowi Clawsowi Vyrchowowi. „Za wierną służbę, którą często pełnił”. Sołtys miał siedem łanów, trzecią część dochodu z sądu i połowę z karczem. Na własny stół mógł łowić w wielkim jeziorze. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+25 lipca 1382 roku komtur Konrad von Wallenrode dał nowy [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej) sołtysowi Clawsowi Vyrchowowi. „Za wierną służbę, którą często pełnił”. Sołtys miał siedem łanów, trzecią część dochodu z sądu i połowę z karczem. Na własny stół mógł łowić w jeziorze Szczytno, w strudze i w stawie przy młynie. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Był też obowiązek. W razie wojny z poganami sołtys musiał ruszyć razem z Krzyżakami. Dokument wspomina, że siedem łanów mieli już przodkowie Clawsa. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Komtur Wallenrode został później wielkim mistrzem.
 
@@ -70,7 +70,7 @@ Nazwisko Zubernak jest w szóstym wierszu od góry. [13](https://polona.pl/prev
 
 ### Sześćdziesiąt łanów
 
-W 1570 roku Krępsk miał kościół, 60 łanów, dwie karczmy i młyn. Proboszcz miał cztery łany. Stołczno należało wtedy do parafii w Krępsku. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n246/mode/1up) Później było odwrotnie niż dawniej. Krępsk stracił samodzielność i został filią [Gwieździna](https://adamzorib.github.io/gwiezdzin/). [18](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
+W 1570 roku Krępsk miał kościół, 60 łanów, dwie karczmy i młyn. Proboszcz miał cztery łany. Stołczno należało wtedy do parafii w Krępsku. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n246/mode/1up) Później Krępsk stracił samodzielność i został filią [Gwieździna](https://adamzorib.github.io/gwiezdzin/). [18](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
 
 ### Wapno z jeziora
 
@@ -80,7 +80,7 @@ W 1624 roku nad jeziorem stały piece do wypalania wapna. Kredę do nich wydob
 
 Po wojnie ze Szwedami królewscy urzędnicy zapisali: „Gburów bywało 22, teraz jest gburów 3, półgburków 3”. [Gbur](https://adamzorib.github.io/czarne/slownik.html#gbur) to był gospodarz na dużym polu. Reszta gospodarstw stała pusta. [16](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Tego roku cała wieś oddała zamkowi dziewięć kur, czterdzieści pięć jaj i dwie gęsi z kawałkiem. Z trzech karczem została jedna. Był za to kowal, krawiec i borowy, który nic nie płacił, bo pilnował puszczy. [16](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Tego roku ci gospodarze oddali zamkowi dziewięć kur, czterdzieści pięć jaj i dwie gęsi z kawałkiem. To była połowa tego, co się należało. Z trzech karczem została jedna. Był za to kowal, krawiec i borowy, który nic nie płacił, bo pilnował puszczy. [16](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ![„Drugie gburstwa pusto leżą”](assets/wies1664.webp)
 
@@ -90,7 +90,7 @@ Wieś w spisie dóbr królewskich po wojnie ze Szwedami. [16](https://polona.pl
 
 Młyn też spłonął podczas wojny. W 1664 roku odbudowywał go Michał Domek. Urzędnikom pokazał prawo na młyn „anni 1521”. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Był to dokument Zubernaka. Po 143 latach znowu się przydał.
 
-Od Domka młyn dostał drugie imię. Jeszcze na mapie z około 1800 roku podpisano go Damsker Mühle. [19](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+Od Domka młyn dostał najpewniej drugie imię. Jeszcze na mapie z około 1800 roku podpisano go Damsker Mühle. [19](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
 ### Korzanka i Knut
 
@@ -104,7 +104,7 @@ Zapis z księgi zamkowej w druku z 1935 roku. [17](https://polona.pl/preview
 
 ### Drewniany kościół
 
-Dzisiejszy kościół stanął w połowie XVIII wieku. [31](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Jedni podają lata 1737–1741, spis zabytków z 1887 roku mówi o 1756 roku. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650) [31](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Ma ściany z belek, obite deskami, i wieżę z dwoma baniastymi hełmami. [68](https://commons.wikimedia.org/wiki/File:Saint_James_church_in_Kr%C4%99psk,_Poland.jpg)
+Dzisiejszy kościół stanął w połowie XVIII wieku. [31](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Jedni podają lata 1737–1741, spis zabytków z 1887 roku mówi o 1756 roku. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650) [31](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Ma drewniany szkielet obity deskami i wieżę z dwoma baniastymi hełmami. [68](https://commons.wikimedia.org/wiki/File:Saint_James_church_in_Kr%C4%99psk,_Poland.jpg)
 
 ![Czarne deski i gont](assets/kosciol2007.webp)
 
@@ -116,7 +116,7 @@ Kościół w Krępsku trzy lata przed remontem dachu. Zdjęcie: Gdaniec, CC BY-
 
 Jasny pas to miejsce, w którym złożono mapę. [19](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
-### Kronika za szkolne pieniądze
+### Szkoła na liście
 
 W 1823 roku wydano drukiem średniowieczną kronikę Jana z Posilge, o Krzyżakach i ich wojnach. Na liście zamawiających są urzędnicy, księża i jeden wpis, który zaskakuje: „Szkoła wiejska w Kramsku”. [21](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) Lista nie podaje powiatu, ale to najpewniej nasza wieś.
 
@@ -124,13 +124,13 @@ Około 1820 roku Krępsk miał 327 mieszkańców, a młyn dwunastu. [20](https
 
 ### Geometra i organista
 
-W 1828 roku skarb państwa kazał zlicytować 90 mórg geometry Friedricha Hassego. Geometra mierzy cudze pola. Jego własne wyceniono na nieco ponad 68 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [22](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=24)
+W 1828 roku skarb państwa kazał zlicytować 90 mórg, które wieczyście dzierżawił geometra Friedrich Hasse. Geometra mierzy cudze pola. Jego własne wyceniono na nieco ponad 68 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [22](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=24)
 
 Georg Kreizer urodził się tu w 1803 roku jako syn wolnego sołtysa. Nie został na roli. Był nauczycielem i organistą. [23](https://www.digitale-sammlungen.de/de/view/bsb10731596?page=506)
 
 ### Majątek na sprzedaż
 
-15 sierpnia 1844 roku gospodarz Prill ogłosił, że sprzedaje swoje dobra. Miał 566 mórg, z tego 300 dobrych pod pszenicę. Budynki były prawie nowe. Cegielnia dawała najmniej 600 talarów zysku rocznie. [24](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=610)
+15 sierpnia 1844 roku gospodarz Prill ogłosił, że sprzedaje swoje dobra. Miał 566 mórg, z tego 300 dobrych pod pszenicę. Budynki były prawie nowe. Cegielnia dawała, według ogłoszenia, najmniej 600 talarów zysku rocznie. [24](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=610)
 
 Prillowie jednak zostali. Około 1870 roku F. Prill z Krępska kupował udziały w planowanej kolei. Obok niego wpisał się wolny sołtys M. Korsanke, każdy po 200 talarów. [28](https://www.digitale-sammlungen.de/de/view/bsb11177524?page=224)
 
@@ -144,13 +144,13 @@ W 1866 roku Prusy walczyły z Austrią. Kanonier Franz Schütt z Krępska do
 
 ### Coraz więcej domów
 
-W 1846 roku wieś miała 360 mieszkańców, a w 1868 roku już 630. Czterech na pięciu było katolikami. [25](https://www.digitale-sammlungen.de/de/view/bsb11121974?page=827) [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n219/mode/1up)
+W 1846 roku wieś miała 360 mieszkańców, a w 1867 roku już 693. [25](https://www.digitale-sammlungen.de/de/view/bsb11121974?page=827) [70](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Cztery lata później było ich 677. Czterech na pięciu było katolikami. W 73 domach żyło więc przeciętnie po dziewięć osób. [70](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
 ## 1871–1918 · Trzecia stodoła
 
 ### Dwa dzwony
 
-W 1887 roku urzędnik spisujący zabytki obejrzał kościelne dzwony. Na jednym przeczytał „Niech imię Pańskie będzie błogosławione”, po łacinie. Napisu na drugim nie dało się odczytać. Uznał, że dzwon pochodzi jeszcze ze średniowiecza. [31](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Co się z nim stało, nie wiemy.
+W 1887 roku urzędnik spisujący zabytki obejrzał kościelne dzwony. Na jednym przeczytał „Niech imię Pańskie będzie błogosławione”, po łacinie. Napisu na drugim nie dało się odczytać. Uznał, że dzwon pochodzi prawdopodobnie jeszcze ze średniowiecza. [31](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Co się z nim stało, nie wiemy.
 
 ![„Prawdopodobnie jeszcze ze średniowiecza”](assets/dzwony1887.webp)
 
@@ -166,7 +166,7 @@ We wrześniu 1886 roku w jeziorze utonęła trzynastoletnia córka gospodarza 
 
 ### Na sprzedaż i do wynajęcia
 
-W 1893 roku do sprzedania była gospoda. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_171_246239) Rok później Siewert z Człuchowa szukał kogoś, kto wydzierżawi młyn wodny. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_015_246656) W 1896 roku Schlumm dzielił na mniejsze gospodarstwa 150 mórg. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_084_257616) Wszystkie trzy ogłoszenia wydrukowała ta sama gazeta z Grudziądza.
+W 1893 roku Anton Spors z Człuchowa sprzedawał we wsi gospodę. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_171_246239) Rok później Siewert z Człuchowa szukał kogoś, kto wydzierżawi młyn wodny. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_015_246656) W 1896 roku Schlumm dzielił na mniejsze gospodarstwa 150 mórg. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_084_257616) Wszystkie trzy ogłoszenia wydrukowała ta sama gazeta z Grudziądza.
 
 ### Strzał na podwórzu
 
@@ -174,7 +174,7 @@ W 1893 roku do sprzedania była gospoda. [35](https://archive.org/details/kpbc
 
 ### Pieczone jabłka
 
-W sierpniu 1900 roku dzieci wdowy Kolacki zostały same w domu. Piekły jabłka przy palenisku. Od ognia zajęło się ubranie jej pięcioletniego syna. Trafił do szpitala w Człuchowie. Gazeta pisała, że nie ma nadziei. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_197_260873) Co było dalej, nie wiemy.
+W sierpniu 1900 roku wdowy Kolacki nie było w domu. Jej pięcioletni syn i dzieci sąsiadów piekli jabłka przy palenisku. Od ognia zajęło się ubranie chłopca. Trafił do szpitala w Człuchowie. Gazeta pisała, że nie ma nadziei. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_197_260873) Co było dalej, nie wiemy.
 
 ### Pięćset lat na jednym miejscu?
 
@@ -220,7 +220,7 @@ W czasie wojny w okolicy pracowali Polacy przywiezieni do przymusowej pracy. W
 
 Komunikat wymienia jednego zabitego, Władysława Wojtczyka. Nie mówi, w której miejscowości zginął. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70626) Czy śledztwo coś wyjaśniło, nie wiemy.
 
-Nie znaleźliśmy też żadnej relacji o tym, jak w 1945 roku do wsi wszedł front.
+Nie znaleźliśmy też żadnej relacji o tym, jak w 1945 roku do wsi wszedł front. Sąsiednie wsie, Gwieździn, Pawłówko i Grodzisko, zajęto 26 lutego. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 ## Od 1945 · „Pokój i wolność na zawsze”
 
@@ -230,21 +230,21 @@ We wrześniu 1947 roku we wsi mieszkały 53 rodziny polskie i jedna ukraińska
 
 ### Największa w województwie
 
-W Krępsku była spółdzielnia produkcyjna. Rozwiązała się i zostały po niej niszczejące obory. Pod koniec 1966 roku urządzono w nich bazę, w której tuczono bydło na eksport. Dobudowano oborę na 400 sztuk i wielkie silosy. Gazeta nazwała bazę największą w województwie. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66732) W sierpniu 1967 roku przyjechał ją obejrzeć wicepremier Stefan Ignar. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66710)
+W Krępsku była spółdzielnia produkcyjna. Rozwiązała się i zostały po niej niszczejące obory. Pod koniec 1966 roku urządzono w nich bazę, w której tuczono bydło na eksport. Dobudowano oborę na 400 sztuk i wielkie silosy. Gazeta nazwała bazę największą w województwie. Rocznie miało stąd wyjeżdżać ponad 800 ton bydła na eksport. Pracowało w niej tylko dziesięć osób. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66732) W sierpniu 1967 roku przyjechał ją obejrzeć wicepremier Stefan Ignar. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66710)
 
 ### Kierowniczka szkoły
 
-19 kwietnia 1971 roku zmarła Bogumiła Gierszewska, kierowniczka szkoły w Krępsku. Miała 61 lat. Koledzy napisali o niej: „długoletni i zasłużony wychowawca młodzieży”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71006) W marcu tego roku we wsi spłonął dom kryty słomą. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70811) W czerwcu gazeta polecała Krępsk turystom. „Chaty przeważnie drewniane”, pisała. W kościele kazała obejrzeć ambonę, która kiedyś stała na zamku w Człuchowie. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
+19 kwietnia 1971 roku zmarła Bogumiła Gierszewska, kierowniczka szkoły w Krępsku. Miała 61 lat. Koledzy napisali o niej: „długoletni i zasłużony wychowawca młodzieży”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71006) W marcu tego roku w jednym z domów spłonął słomiany dach. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70811) W czerwcu gazeta polecała Krępsk turystom. „Chaty przeważnie drewniane”, pisała. W kościele kazała obejrzeć ambonę, która kiedyś stała na zamku w Człuchowie. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
 
 ### Tysiąc samochodów
 
-Latem 1973 roku urzędnicy chcieli wiedzieć, ilu turystów biwakuje nad jeziorami Krępsko i Szczytno. Z drogi nie było ich widać. Wsiedli więc do łodzi i popłynęli wzdłuż brzegów. Naliczyli około tysiąca samochodów, głównie z Warszawy, Łodzi i z NRD. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73076)
+Do lata 1973 roku nikt nie wiedział, ilu turystów biwakuje nad jeziorami Krępsko i Szczytno. Z dróg niewiele było widać. Dopiero gdy przepłynięto wzdłuż brzegów, oceniono, że samych samochodów jest około tysiąca. Głównie z Warszawy, Łodzi i z NRD. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73076)
 
-W lesie wisiały własnoręcznie zbudowane wędzarnie. Młode drzewka szły na ognisko. Niektórzy myli auta w jeziorze. Planowano motel, pola namiotowe i porządne kąpieliska. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73076) W 2010 roku sołtys powiedział krótko: „Mamy Jezioro Krępskie, ale nie mamy plaży”. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620)
+Nad wodą stały prowizoryczne pomosty i wędzarnie. Młode drzewka szły na opał. Setki aut myto w jeziorze. W wiejskich sklepach turyści wykupywali prawie cztery piąte konserw. Planowano motel, pola namiotowe i porządne kąpieliska. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73076) W 2010 roku sołtys powiedział krótko: „Mamy Jezioro Krępskie, ale nie mamy plaży”. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620)
 
 ### Dzwon
 
-W lipcu 2001 roku w Krępsku poświęcono nowy dzwon. Podarowały go rodziny Korsanke i Poeplau, które mieszkały tu do końca wojny. Dzwon odlano w Gliwicach. Dwóch kierowców wiozło go stamtąd na zmianę przez całą noc. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
+Latem 2001 roku w Krępsku poświęcono nowy dzwon. Podarowały go rodziny Korsanke i Poeplau, które mieszkały tu do końca wojny. Dzwon odlano w Gliwicach. Dwóch kierowców wiozło go stamtąd na zmianę przez całą noc. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
 
 Na dzwonnicę złożyli się mieszkańcy Krępska, Stołczna i Dobojewa. Sami kopali i lali fundament. Zajęło to tydzień. Konstrukcję zespawał Czesław Skorup z Dobojewa. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
 
@@ -256,13 +256,13 @@ Na wieżyczce małego budynku widać bocianie gniazdo. Zdjęcie: geo573, CC BY 3
 
 ### Metr po metrze
 
-Kościół groził zawaleniem. Mieszkańcy sami zaczęli zrywać w środku odpadające tynki i zobaczyli, że dolne belki są spróchniałe. „Wymienialiśmy je z mieszkańcami metr po metrze”, opowiadał radny z Krępska. W październiku 2010 roku gmina dała 123 tysiące złotych na dach. Gont robili górale. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
+Kościół groził zawaleniem. Mieszkańcy sami zaczęli zrywać w środku odpadające tynki i zobaczyli, że dolne belki są spróchniałe. „Wymienialiśmy je z mieszkańcami metr po metrze”, opowiadał radny z Krępska. W październiku 2010 roku gmina dała 123 tysiące złotych na remont. Gont robili górale. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
 
 „To perełka naszej gminy”, powiedział wójt. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
 
 ### Dziś
 
-W 2010 roku w Krępsku mieszkało 180 osób. Więcej, bo 223, było w Kujankach, w dawnym Marienhofie. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620) [3](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173) W dni robocze przyjeżdżały cztery autobusy, w weekend żaden. Sołtys Zbigniew Kiedrowicz mówił, że na tutejszych drogach stracił chyba ze trzy opony. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620) Oba grodziska i kościół są zabytkami. [8](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60) [1](https://pl.wikipedia.org/wiki/Kr%C4%99psk) Pod wsią dalej płynie strumień, którego nazwę pisarz komtura znał już w 1351 roku.
+W 2010 roku w Krępsku mieszkało 180 osób. Więcej, bo 223, było w Kujankach, w dawnym Marienhofie. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620) [3](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173) „Krępsk był kiedyś w stu procentach rolniczą wioską, dziś gospodarstw jest raptem kilka”, mówił sołtys Zbigniew Kiedrowicz. W dni robocze przyjeżdżały cztery autobusy, w weekend żaden. Na tutejszych drogach sołtys stracił chyba ze trzy opony. Obie wsie miały latarnie, ale na kilometrze drogi między nimi było ciemno. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620) Oba grodziska i kościół są zabytkami. [8](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60) [1](https://pl.wikipedia.org/wiki/Kr%C4%99psk) Pod wsią dalej płynie strumień, którego nazwę pisarz komtura znał już w 1351 roku.
 
 ## Kalendarium
 
@@ -288,7 +288,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **ok. 1750** — Staje dzisiejszy kościół. [31](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
 
-**1823** — Szkoła zamawia kronikę Jana z Posilge. [21](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
+**1823** — Szkoła w Kramsku, najpewniej naszym, zamawia kronikę Jana z Posilge. [21](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
 **1828** — Licytacja pola geometry Hassego. [22](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=24)
 
@@ -330,7 +330,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 2001** — Poświęcenie dzwonu. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
 
-**X 2010** — Pieniądze na dach kościoła. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
+**X 2010** — Pieniądze na remont kościoła. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
 
 ## Liczby, nazwy, osoby
 
@@ -341,7 +341,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1846 | 360 | 47 domów. [25](https://www.digitale-sammlungen.de/de/view/bsb11121974?page=827) |
-| 1868 | 630 | 65 domów. 480 katolików, 137 ewangelików. W młynie osobno 15 osób. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n219/mode/1up) |
+| przed 1867 | 630 | Druk z 1868 roku. 65 domów. 480 katolików, 137 ewangelików. W młynie osobno 15 osób. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n219/mode/1up) |
+| 1867 | 693 | Spis powszechny. [70](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 677 | 73 domy. 537 katolików, 134 ewangelików, 6 Żydów. [70](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 672 | 77 domów. 535 katolików, 130 ewangelików, 7 Żydów. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
 | 1895 | 713 | 74 domy. 552 katolików, 161 ewangelików. [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 655 | 85 domów. 530 katolików, 125 ewangelików. [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
@@ -381,9 +383,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 W niemieckich wykazach szukaj zestawu *Kramsk, Kreis Schlochau*. Uwaga: Kramske w powiecie Wałcz to inna wieś, dziś Krępsko. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up) Jest też Kramsk koło Konina. W starych papierach są Crampczk, Krampsk i Krambsk.
 
-Urząd stanu cywilnego był w Stołcznie, po niemiecku Stolzenfelde. Katolicy mieli własny kościół, ale jako filię Gwieździna, po niemiecku Förstenau. Szukaj więc w obu miejscach. Ewangelicy należeli w 1910 roku do parafii w Olszanowie (Elsenau) i Człuchowie (Schlochau). [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [18](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
+Urząd stanu cywilnego był w Stołcznie, po niemiecku Stolzenfelde. Katolicy mieli własny kościół, przez długi czas jako filię Gwieździna, po niemiecku Förstenau. W spisie z 1910 roku Krępsk jest już osobną parafią. Szukaj więc w obu miejscach. Ewangelicy należeli w 1910 roku do parafii w Olszanowie (Elsenau) i Człuchowie (Schlochau). [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [18](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [70](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [72](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -399,7 +401,7 @@ Wieś przy skrzyżowaniu dwóch dróg. [52](http://maps.mapywig.org/m/German_map
 
 ### Jezioro Krępsko (Kramsker See)
 
-W 1973 roku urzędnicy liczyli tu z łodzi samochody turystów. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73076)
+W 1973 roku stało nad jeziorami około tysiąca samochodów turystów. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73076)
 
 ### Grodzisko na półwyspie (Burgwall)
 
@@ -475,9 +477,9 @@ Sam koniec półwyspu, z wodą po trzech stronach. [5](https://www.digitale-sam
 
 Krępsk, bis 1945 Kramsk, wird um 1344 zuerst erwähnt. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1351 erhielt der Müller Bernhard die Erlaubnis, eine Mühle „super tribus rivulis“ zu bauen. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1382 verlieh Komtur Konrad von Wallenrode dem Schulzen Claws Vyrchow sieben Hufen. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-1719 baten die Schulzen Jakub Korzanka und Paweł Knut um eine Abschrift dieser verbrannten Handfeste. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Die Familie Korsanke lebte bis 1945 im Dorf. 2001 stifteten die Familien Korsanke und Poeplau eine neue Glocke. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
+1719 baten die Schulzen Jakub Korzanka und Paweł Knut um eine Abschrift dieser verbrannten Handfeste. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Die Familie Korsanke lebte bis zum Kriegsende im Dorf. 2001 stifteten die Familien Korsanke und Poeplau eine neue Glocke. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
 
-Einwohner: 630 im Jahr 1868, 672 im Jahr 1885, 713 im Jahr 1895, 636 im Jahr 1910. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n219/mode/1up) [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+Einwohner: 677 im Jahr 1871, 672 im Jahr 1885, 713 im Jahr 1895, 636 im Jahr 1910. [70](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 Zur Familienforschung: Standesamt Stolzenfelde, katholische Filialkirche Kramsk (Pfarrei Förstenau), evangelisch Elsenau und Schlochau. [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [18](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) Nicht verwechseln mit Kramske, Kreis Deutsch Krone.
 
@@ -692,7 +694,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 69. [We wsi Krępsk, fotografia, 3 V 2008](https://commons.wikimedia.org/wiki/File:We_wsi_Kr%C4%99psk_-_panoramio.jpg) · PL  
    Autor: geo573, licencja CC BY 3.0. — Sprawdzono ze źródłem · XII 2026
 
-70. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+70. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   S. 484–485, nr 50 „Kramsk”: 677 osób, 73 domy, 134 ewangelików, 537 katolików, 6 Żydów; w 1867 roku 693 osoby. — Sprawdzono na skanie · XII 2026
+
+71. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Kalendarz walk z 1945 roku: miejscowości i dni ich zajęcia. — Tekst rozpoznany maszynowo · XII 2026
+
+72. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
