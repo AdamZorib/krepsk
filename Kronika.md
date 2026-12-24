@@ -44,7 +44,7 @@ Na mapie z 1935 roku pod wsią płynie Zillnitz-Fließ. [52](http://maps.mapyw
 
 ### Za wysoki czynsz
 
-Dziewięć lat później młynarzem był Radeko. Komtur przyznał, że czynsz jest za wysoki. Nie obniżył go. Dodał za to dwa [łany](https://adamzorib.github.io/czarne/slownik.html#lan) we wsi, za które młynarz nic nie płacił. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1360 roku młynarzem był Radeko. Komtur przyznał, że czynsz jest za wysoki. Nie obniżył go. Dodał za to dwa [łany](https://adamzorib.github.io/czarne/slownik.html#lan) we wsi, za które młynarz nic nie płacił. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Claws Vyrchow
 
@@ -440,7 +440,7 @@ Opis jego granic jest najstarszym śladem Krępska. [9](https://polona.pl/previe
 
 Na drodze do niej w maju 1900 roku dwaj chłopcy ciężko pobili trzeciego. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_198_260874) Ma [własną kronikę](https://adamzorib.github.io/biskupnica/).
 
-**Kroniki okolicy** [Stołczno](https://adamzorib.github.io/stolczno/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Stołczno](https://adamzorib.github.io/stolczno/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Krępsku z mapy
 
