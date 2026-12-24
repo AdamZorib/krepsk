@@ -26,7 +26,7 @@ Słowo Burgwall na końcu półwyspu oznacza stary wał. [52](http://maps.mapywi
 
 ### Wieś, która się przeniosła
 
-Około 1344 roku opisano granicę Pawłówka. Biegła od „dawnego miejsca wsi Krępsk”. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Krępsk leżał więc wcześniej gdzie indziej. Miał też już wtedy stary młyn. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Około 1344 roku opisano granicę [Pawłówka](https://adamzorib.github.io/pawlowko/). Biegła od „dawnego miejsca wsi Krępsk”. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Krępsk leżał więc wcześniej gdzie indziej. Miał też już wtedy stary młyn. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Ten młyn wzięli Myrusch i Nedan. Oddali za niego pięćdziesiąt barci, czyli dziupli z dzikimi pszczołami. Inne barcie im zostały. Dokument podkreśla, że nikt ich nie zmuszał. Czynsz mieli dalej płacić jak dawniej, miodowy. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -440,7 +440,7 @@ Opis jego granic jest najstarszym śladem Krępska. [9](https://polona.pl/previe
 
 Na drodze do niej w maju 1900 roku dwaj chłopcy ciężko pobili trzeciego. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_198_260874) Ma [własną kronikę](https://adamzorib.github.io/biskupnica/).
 
-**Kroniki okolicy** [Stołczno](https://adamzorib.github.io/stolczno/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Łoża](https://adamzorib.github.io/loza/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Stołczno](https://adamzorib.github.io/stolczno/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Krępsku z mapy
 
