@@ -244,7 +244,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **4 V 1719** — Sołtysi Korzanka i Knut dostają odpis przywileju. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**poł. XVIII w.** — Staje dzisiejszy kościół. [27](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
+**ok. 1750** — Staje dzisiejszy kościół. [27](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
 
 **1823** — Szkoła zamawia kronikę Jana z Posilge. [19](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
