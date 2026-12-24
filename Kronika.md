@@ -220,7 +220,7 @@ W czasie wojny w okolicy pracowali Polacy przywiezieni do przymusowej pracy. W
 
 Komunikat wymienia jednego zabitego, Władysława Wojtczyka. Nie mówi, w której miejscowości zginął. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70626) Czy śledztwo coś wyjaśniło, nie wiemy.
 
-Nie znaleźliśmy też żadnej relacji o tym, jak w 1945 roku do wsi wszedł front. Sąsiednie wsie, Gwieździn, Pawłówko i Grodzisko, zajęto 26 lutego. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+Nie znaleźliśmy też żadnej relacji o tym, jak w 1945 roku do wsi wszedł front. Radzieckie studium z 1960 roku podaje, że piechota doszła na linię Krępska 25 lutego wieczorem. [75](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Sąsiednie wsie, Gwieździn, Pawłówko i Grodzisko, zajęto 26 lutego. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 ## Od 1945 · „Pokój i wolność na zawsze”
 
@@ -713,6 +713,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 74. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+75. [A. S. Zawjałow, T. J. Kaladin, radzieckie studium o walkach na Pomorzu, Moskwa 1960](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · RU  
+   S. 117–118: 25 lutego 1945 roku wieczorem wojska 19. armii na linii, na której wymieniono Kramsk. — Przeczytane po rosyjsku · XII 2026
 
 ## O opracowaniu
 
