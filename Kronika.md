@@ -336,7 +336,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Ile osób mieszkało w Krępsku?
 
-*Cała gmina wiejska z wybudowaniami, w 2010 roku sam Krępsk*
+*Cała gmina wiejska z wybudowaniami, chyba że zaznaczono inaczej*
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
@@ -352,7 +352,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1933 | 601 | Spis powszechny. Cała gmina. [72](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 537 | Spis powszechny. Cała gmina. [72](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1947 | 63 rodziny | We wsi 54, w majątku państwowym 9. [57](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) |
-| 2010 | 180 | Według sołtysa. W Kujankach 223. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620) |
+| 2002 | 395 | Spis powszechny, najpewniej razem z Kujankami. [73](https://www.polskawliczbach.pl/wies_Krepsk) |
+| 2010 | 180 | Sam Krępsk, według sołtysa. W Kujankach 223. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620) |
+| 2021 | 389 | Spis powszechny, najpewniej razem z Kujankami. [73](https://www.polskawliczbach.pl/wies_Krepsk) |
 
 ### Imiona i nazwiska
 
@@ -388,7 +390,7 @@ W niemieckich wykazach szukaj zestawu *Kramsk, Kreis Schlochau*. Uwaga: Kramske
 
 Urząd stanu cywilnego był w Stołcznie, po niemiecku Stolzenfelde. Katolicy mieli własny kościół, przez długi czas jako filię Gwieździna, po niemiecku Förstenau. W spisie z 1910 roku Krępsk jest już osobną parafią. Szukaj więc w obu miejscach. Ewangelicy należeli w 1910 roku do parafii w Olszanowie (Elsenau) i Człuchowie (Schlochau). [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [18](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [73](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [74](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -706,7 +708,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 72. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Kramsk: 1925: 710, 1933: 601, 1939: 537. — Sprawdzono ze źródłem · XII 2026
 
-73. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+73. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Krepsk) · PL  
+   Mieszkańcy w spisach powszechnych: 395 w 2002 roku i 389 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
+
+74. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
