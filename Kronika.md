@@ -144,6 +144,8 @@ Prillowie jednak zostali. Około 1870 roku F. Prill z Krępska kupował udzia�
 
 Ogłoszenie gospodarza Prilla w dzienniku urzędowym. [24](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=610)
 
+Chłopcy z Krępska chodzili do gimnazjum w Chojnicach. W 1834 roku uczył się tam osiemnastoletni Franz Prill. W 1858 roku maturę zdali Georg Konitzer i Joseph Semrau. Osiem lat później Georg uczył religii, a Joseph zarządzał parafią. [79](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n22) [80](https://archive.org/details/kpbc.umk.pl.552_konitz_jahresberichtuber_1858_001_211496/page/n42) [81](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n33)
+
 ### Kanonier Schütt
 
 W 1866 roku Prusy walczyły z Austrią. Kanonier Franz Schütt z Krępska dostał odłamkiem granatu w nogę. Leżał w lazarecie w Sadowej, w dzisiejszych Czechach. [26](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=174)
@@ -161,6 +163,12 @@ W 1887 roku urzędnik spisujący zabytki obejrzał kościelne dzwony. Na jedny
 ![„Prawdopodobnie jeszcze ze średniowiecza”](assets/dzwony1887.webp)
 
 Opis kościoła i dwóch dzwonów w spisie zabytków. [31](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
+
+### Jezioro po rybakach
+
+Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. W drugiej połowie sierpnia mieszkał w majątku w [Bińczu](https://adamzorib.github.io/bincze/). 19 i 20 sierpnia badał Jezioro Krępskie. Zapisał, że rybołówstwo bardzo zaszkodziło tutejszym roślinom. [84](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+
+Na północnym końcu jeziora rosła moczarka, przybysz z Ameryki. Była tam dopiero od tego roku. Na północnej wyspie znalazł skalnicę torfowiskową, a w stawie przy młynie białe lilie wodne z owocami koloru ciemnej czerwieni. [84](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) Miesiąc później Caspary zginął w wypadku. [85](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3)
 
 ### Ogień w Marienhofie
 
@@ -201,6 +209,10 @@ Początek zeznania Franza Korsankego w zapisie z sali sądowej. [44](https://w
 ### Pan Ostrowitzki
 
 W 1887 roku do szkoły chodziło 141 dzieci. Uczyli je Johann Ostrowitzki, katolik, i Leopold Taube, ewangelik. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Ostrowitzkiego gazeta wymienia jeszcze w 1910 roku. [47](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_203_165330) Najwięcej ludzi we wsi naliczono w 1895 roku, 713. [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+
+### Lekarz od zwierząt
+
+Paul i Martin Korsanke, synowie właściciela majątku, urodzili się w Krępsku w 1888 i 1892 roku. Paul zdał maturę w Chojnicach w 1907 roku i chciał leczyć zwierzęta. Martin zdał ją w Szczecinku jesienią 1913 roku. [82](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21) [83](https://archive.org/details/kpbc.umk.pl.1695_Neustettin_programm_1913_001_236851/page/n34) Rok później wybuchła wojna.
 
 ### Pierwsza wojna
 
@@ -738,6 +750,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 78. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+79. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1834](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n22) · DE  
+   S. 23: spis wszystkich uczniów gimnazjum, 1834. — Odczyt ze skanu · XII 2026
+
+80. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1858](https://archive.org/details/kpbc.umk.pl.552_konitz_jahresberichtuber_1858_001_211496/page/n42) · DE  
+   S. 19: maturzyści z 1858 roku. — Odczyt ze skanu · XII 2026
+
+81. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1866](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n33) · DE  
+   S. 34: spis dawnych maturzystów z zawodami. — Odczyt ze skanu · XII 2026
+
+82. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1907](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21) · DE  
+   S. 22: maturzyści, marzec 1907. — Odczyt ze skanu · XII 2026
+
+83. [Program gimnazjum w Szczecinku (Neustettin), 1913](https://archive.org/details/kpbc.umk.pl.1695_Neustettin_programm_1913_001_236851/page/n34) · DE  
+   S. 35: maturzyści, jesień 1913 (dokończenie tabeli). — Odczyt ze skanu · XII 2026
+
+84. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) · DE  
+   S. 89: 19 i 20 VIII 1887: Kramsker See i staw młyński. — Odczyt ze skanu · XII 2026
+
+85. [Praetorius, spis roślin okolic Chojnic, program gimnazjum w Chojnicach (Konitz), 1889](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3) · DE  
+   Wstęp: Caspary w 1887 roku zbadał wody powiatu człuchowskiego; 18 września zginął nagle w wypadku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
