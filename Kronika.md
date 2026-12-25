@@ -102,6 +102,10 @@ Pisarz otworzył księgę i znalazł tekst z 1382 roku. Ten sam, który dosta
 
 Zapis z księgi zamkowej w druku z 1935 roku. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
+### Nie wolno sprzedać szlachcicowi
+
+2 września 1757 roku Jan Hoffmann i Krystian Semrau dostali puste gospodarstwo. Dokument wystawiono daleko stąd, w zamku Radziwiłłów w Nieświeżu. Mogli je kiedyś sprzedać, ale nie szlachcicowi i nie księdzu, „tylko inszemu uczciwemu człowiekowi”. [74](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Szlachcic i ksiądz nie płacili czynszu i nie pracowali dla zamku. [74](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+
 ### Drewniany kościół
 
 Dzisiejszy kościół stanął w połowie XVIII wieku. [31](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Jedni podają lata 1737–1741, spis zabytków z 1887 roku mówi o 1756 roku. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650) [31](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Ma drewniany szkielet obity deskami i wieżę z dwoma baniastymi hełmami. [68](https://commons.wikimedia.org/wiki/File:Saint_James_church_in_Kr%C4%99psk,_Poland.jpg)
@@ -220,7 +224,7 @@ W czasie wojny w okolicy pracowali Polacy przywiezieni do przymusowej pracy. W
 
 Komunikat wymienia jednego zabitego, Władysława Wojtczyka. Nie mówi, w której miejscowości zginął. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70626) Czy śledztwo coś wyjaśniło, nie wiemy.
 
-Nie znaleźliśmy też żadnej relacji o tym, jak w 1945 roku do wsi wszedł front. Radzieckie studium z 1960 roku podaje, że piechota doszła na linię Krępska 25 lutego wieczorem. [75](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Sąsiednie wsie, Gwieździn, Pawłówko i Grodzisko, zajęto 26 lutego. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+Nie znaleźliśmy też żadnej relacji o tym, jak w 1945 roku do wsi wszedł front. Radzieckie studium z 1960 roku podaje, że piechota doszła na linię Krępska 25 lutego wieczorem. [76](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Sąsiednie wsie, Gwieździn, Pawłówko i Grodzisko, zajęto 26 lutego. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 ## Od 1945 · „Pokój i wolność na zawsze”
 
@@ -285,6 +289,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1664** — Zostało trzech gburów z dwudziestu dwóch. [16](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 **4 V 1719** — Sołtysi Korzanka i Knut dostają odpis przywileju. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**2 IX 1757** — Hoffmann i Semrau biorą puste gospodarstwo. [74](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
 
 **ok. 1750** — Staje dzisiejszy kościół. [31](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
 
@@ -368,6 +374,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Jakub Korzanka i Paweł Knut** — sołtysi w 1719 roku
 
+**Jan Hoffmann i Krystian Semrau** — gospodarze od 1757 roku
+
 **Myrusch i Nedan** — zamienili barcie na młyn, ok. 1344 roku
 
 **Georg Kreizer** — syn sołtysa, nauczyciel i organista
@@ -390,7 +398,7 @@ W niemieckich wykazach szukaj zestawu *Kramsk, Kreis Schlochau*. Uwaga: Kramske
 
 Urząd stanu cywilnego był w Stołcznie, po niemiecku Stolzenfelde. Katolicy mieli własny kościół, przez długi czas jako filię Gwieździna, po niemiecku Förstenau. W spisie z 1910 roku Krępsk jest już osobną parafią. Szukaj więc w obu miejscach. Ewangelicy należeli w 1910 roku do parafii w Olszanowie (Elsenau) i Człuchowie (Schlochau). [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [18](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [74](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [75](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -711,10 +719,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 73. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Krepsk) · PL  
    Mieszkańcy w spisach powszechnych: 395 w 2002 roku i 389 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-74. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+74. [Konstanty Kościński, Człuchów. Obrazek historyczno-statystyczny z przeszłości Pomorza, Roczniki Towarzystwa Naukowego w Toruniu 14, 1907](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) · PL  
+   S. 137–138: ziemi w Dębnicy (1742) i Krępsku (1757) nie wolno oddać szlachcie ani duchownym. — Tekst rozpoznany maszynowo · XII 2026
+
+75. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-75. [A. S. Zawjałow, T. J. Kaladin, radzieckie studium o walkach na Pomorzu, Moskwa 1960](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · RU  
+76. [A. S. Zawjałow, T. J. Kaladin, radzieckie studium o walkach na Pomorzu, Moskwa 1960](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · RU  
    S. 117–118: 25 lutego 1945 roku wieczorem wojska 19. armii na linii, na której wymieniono Kramsk. — Przeczytane po rosyjsku · XII 2026
 
 ## O opracowaniu
