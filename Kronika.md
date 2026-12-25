@@ -18,11 +18,13 @@ Rysunek w skali trzech czwartych. Podpis dziękuje inspektorowi Lettauowi za da
 
 W jezioro wchodzi wąski półwysep. Na jego końcu, wysoko nad wodą, stoi stary ziemny wał. Drugi leży w dole, między jeziorem a małym jeziorkiem Wurchow. W 1875 roku opisał je badacz Kasiski. Pierwszy ma 340 kroków dookoła, drugi 440. [5](https://www.digitale-sammlungen.de/de/view/bsb11313986?page=56)
 
-Ludzie nazwali je Szwedzkim Szańcem i Polskim Szańcem. [5](https://www.digitale-sammlungen.de/de/view/bsb11313986?page=56) Są jednak dużo starsze niż wojny ze Szwedami. Archeolodzy uważają je za średniowieczne grodziska. [4](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=896) Wokół jeziora Kasiski widział też „wielką liczbę” kurhanów, wtedy w większości nietkniętych. Przy orce wyszły tam kiedyś dwa małe toporki. Gdy Kasiski o nie zapytał, już ich nie było. [5](https://www.digitale-sammlungen.de/de/view/bsb11313986?page=56)
+Ludzie nazwali je Szwedzkim Szańcem i Polskim Szańcem. [5](https://www.digitale-sammlungen.de/de/view/bsb11313986?page=56) Są jednak dużo starsze niż wojny ze Szwedami. Archeolodzy uważają je za średniowieczne grodziska. [4](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=896) Konserwator datuje je na VIII–IX wiek. Do rejestru zabytków trafiły w 1966 roku. [77](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Wokół jeziora Kasiski widział też „wielką liczbę” kurhanów, wtedy w większości nietkniętych. Przy orce wyszły tam kiedyś dwa małe toporki. Gdy Kasiski o nie zapytał, już ich nie było. [5](https://www.digitale-sammlungen.de/de/view/bsb11313986?page=56)
 
 ![Półwysep z wałem](assets/mapa1935.webp)
 
 Słowo Burgwall na końcu półwyspu oznacza stary wał. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+
+Nad jeziorem mieszkano prawie bez przerwy od epoki kamienia. Wykaz zabytków gminy wymienia w Krępsku około dziewięćdziesięciu stanowisk archeologicznych, najwięcej w całej gminie. Pod koniec listy zapisano sześć kurhanów, a przy nich znak zapytania. [77](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 ### Wieś, która się przeniosła
 
@@ -268,6 +270,8 @@ Kościół groził zawaleniem. Mieszkańcy sami zaczęli zrywać w środku odpa
 
 W 2010 roku w Krępsku mieszkało 180 osób. Więcej, bo 223, było w Kujankach, w dawnym Marienhofie. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620) [3](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173) „Krępsk był kiedyś w stu procentach rolniczą wioską, dziś gospodarstw jest raptem kilka”, mówił sołtys Zbigniew Kiedrowicz. W dni robocze przyjeżdżały cztery autobusy, w weekend żaden. Na tutejszych drogach sołtys stracił chyba ze trzy opony. Obie wsie miały latarnie, ale na kilometrze drogi między nimi było ciemno. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620) Oba grodziska i kościół są zabytkami. [8](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60) [1](https://pl.wikipedia.org/wiki/Kr%C4%99psk) Pod wsią dalej płynie strumień, którego nazwę pisarz komtura znał już w 1351 roku.
 
+W wykazie zabytków gminy jest dawna szkoła z 1907 roku, dziś dom, i kilka domów z tamtych lat. Najstarszy, spod numeru 27, zbudowano w drugiej połowie XIX wieku. [77](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+
 ## Kalendarium
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
@@ -361,6 +365,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 2002 | 395 | Spis powszechny, najpewniej razem z Kujankami. [73](https://www.polskawliczbach.pl/wies_Krepsk) |
 | 2010 | 180 | Sam Krępsk, według sołtysa. W Kujankach 223. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620) |
 | 2021 | 389 | Spis powszechny, najpewniej razem z Kujankami. [73](https://www.polskawliczbach.pl/wies_Krepsk) |
+| 2025 | 184 | Sam Krępsk. Kujanki osobno: 199. Zameldowani na stałe, dane gminy. [78](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
@@ -727,6 +732,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 76. [A. S. Zawjałow, T. J. Kaladin, radzieckie studium o walkach na Pomorzu, Moskwa 1960](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · RU  
    S. 117–118: 25 lutego 1945 roku wieczorem wojska 19. armii na linii, na której wymieniono Kramsk. — Przeczytane po rosyjsku · XII 2026
+
+77. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
+   Wykaz starych domów, cmentarzy i parków oraz 630 stanowisk archeologicznych w całej gminie. Skan, liczby stanowisk policzyliśmy sami. — Sprawdzono ze źródłem · XII 2026
+
+78. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
+   Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
