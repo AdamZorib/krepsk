@@ -364,9 +364,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **4 V 1719** — Sołtysi Korzanka i Knut dostają odpis przywileju. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**2 IX 1757** — Hoffmann i Semrau biorą puste gospodarstwo. [74](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
-
 **ok. 1750** — Staje dzisiejszy kościół. [31](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
+
+**2 IX 1757** — Hoffmann i Semrau biorą puste gospodarstwo. [74](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
 
 **1823** — Szkoła w Kramsku, najpewniej naszym, zamawia kronikę Jana z Posilge. [21](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
