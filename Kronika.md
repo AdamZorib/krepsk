@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Trzy strumyki, jedna nazwa
 
-Krępsk leży w gminie Człuchów, na wschód od długiego jeziora. Do 1945 roku nazywał się Kramsk. Jezioro dalej nosi imię wsi. [1](https://pl.wikipedia.org/wiki/Kr%C4%99psk) [2](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+Krępsk leży w gminie [Człuchów](https://adamzorib.github.io/czluchow/), na wschód od długiego jeziora. Do 1945 roku nazywał się Kramsk. Jezioro dalej nosi imię wsi. [1](https://pl.wikipedia.org/wiki/Kr%C4%99psk) [2](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
 ### Naszyjniki z brązu
 
