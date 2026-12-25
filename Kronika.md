@@ -26,6 +26,10 @@ Słowo Burgwall na końcu półwyspu oznacza stary wał. [52](http://maps.mapywi
 
 Nad jeziorem mieszkano prawie bez przerwy od epoki kamienia. Wykaz zabytków gminy wymienia w Krępsku około dziewięćdziesięciu stanowisk archeologicznych, najwięcej w całej gminie. Pod koniec listy zapisano sześć kurhanów, a przy nich znak zapytania. [77](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
+### Dom za wałem
+
+W 1972 roku na półwyspie kopali archeolodzy z Torunia. Za wałem znaleźli ślady domu, a w nim palenisko z kamieni. Plac w środku grodu miał trzydzieści na sześćdziesiąt metrów. Wał był na początku szeroki na jakieś piętnaście metrów. Są tam też ślady zniszczenia. [96](https://bazhum.muzhp.pl/media/texts/informator-archeologiczny-badania/1972-tom-6/informator_archeologiczny_badania-r1972-t6-s195-196.pdf) Kto lub co zniszczyło gród, nie wiemy.
+
 ### Wieś, która się przeniosła
 
 Około 1344 roku opisano granicę [Pawłówka](https://adamzorib.github.io/pawlowko/). Biegła od „dawnego miejsca wsi Krępsk”. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Krępsk leżał więc wcześniej gdzie indziej. Miał też już wtedy stary młyn. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -64,7 +68,7 @@ Przywilej sołtysa Clawsa Vyrchowa w dawnym języku niemieckim. Druk z 1921 r
 
 15 listopada 1521 roku do [starosty](https://adamzorib.github.io/czarne/slownik.html#starosta) Jana Zaremby przyszedł młynarz Marcin Zubernak. Przyprowadził starych, uczciwych ludzi na świadków. Powiedział, że w czasie wojny jego dokumenty spłonęły. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Starosta uwierzył i kazał spisać nowy. Młyn wolno było sprzedać albo zamienić. Należały do niego dwa łany, ogród i łąki, jedna koło [Grodziska](https://adamzorib.github.io/grodzisko/), druga przy granicy Garska. Małą siecią młynarz mógł łowić ryby „na własną miskę”. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Starosta uwierzył i kazał spisać nowy. Młyn wolno było sprzedać albo zamienić. Należały do niego dwa łany, ogród i łąki, jedna koło Grodziska, druga przy granicy Garska. Małą siecią młynarz mógł łowić ryby „na własną miskę”. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ![Nowy dokument młynarza](assets/zubernak1521.webp)
 
@@ -72,7 +76,7 @@ Nazwisko Zubernak jest w szóstym wierszu od góry. [13](https://polona.pl/prev
 
 ### Sześćdziesiąt łanów
 
-W 1570 roku Krępsk miał kościół, 60 łanów, dwie karczmy i młyn. Proboszcz miał cztery łany. [Stołczno](https://adamzorib.github.io/stolczno/) należało wtedy do parafii w Krępsku. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n246/mode/1up) Później Krępsk stracił samodzielność i został filią [Gwieździna](https://adamzorib.github.io/gwiezdzin/). [18](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
+W 1570 roku Krępsk miał kościół, 60 łanów, dwie karczmy i młyn. Proboszcz miał cztery łany. [Stołczno](https://adamzorib.github.io/stolczno/) należało wtedy do parafii w Krępsku. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n246/mode/1up) Później Krępsk stracił samodzielność i został filią Gwieździna. [18](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
 
 ### Wapno z jeziora
 
@@ -146,6 +150,16 @@ Ogłoszenie gospodarza Prilla w dzienniku urzędowym. [24](https://www.digitale
 
 Chłopcy z Krępska chodzili do gimnazjum w Chojnicach. W 1834 roku uczył się tam osiemnastoletni Franz Prill. W 1858 roku maturę zdali Georg Konitzer i Joseph Semrau. Osiem lat później Georg uczył religii, a Joseph zarządzał parafią. [79](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n22) [80](https://archive.org/details/kpbc.umk.pl.552_konitz_jahresberichtuber_1858_001_211496/page/n42) [81](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n33)
 
+### List w sprawie kolei
+
+W 1848 roku w Berlinie obradowało zgromadzenie, które miało ułożyć konstytucję Prus. Ludzie z całego kraju słali do niego prośby. Prośbę numer 9116 wysłały razem dwie wsie, Krępsk i [Gwieździn](https://adamzorib.github.io/gwiezdzin/). Chodziło o to, którędy pobiegnie Kolej Wschodnia, czyli linia z Berlina do Królewca. Podał ją poseł Semrau. [89](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319)
+
+![Prośba numer 9116](assets/u_kolej1848.webp)
+
+Wpis w wykazie próśb do zgromadzenia w Berlinie: gminy Gwieździn (Forstenau) i Krępsk (Kramsk) w sprawie Kolei Wschodniej. [89](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319)
+
+Samego listu nie znamy. Wsie najpewniej chciały mieć tory blisko siebie.
+
 ### Kanonier Schütt
 
 W 1866 roku Prusy walczyły z Austrią. Kanonier Franz Schütt z Krępska dostał odłamkiem granatu w nogę. Leżał w lazarecie w Sadowej, w dzisiejszych Czechach. [26](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=174)
@@ -186,6 +200,16 @@ W 1893 roku Anton Spors z Człuchowa sprzedawał we wsi gospodę. [35](https:
 
 27 stycznia 1897 roku około czwartej po południu gospodarz Korsanke wrócił saniami z polowania. Kazał owczarzowi zanieść do domu strzelbę i resztę rzeczy. Owczarz zawiesił ją na ramieniu i narzucił na nią koc. Strzelba wypaliła. Cztery kroki dalej stał szesnastoletni parobek Martin Hinz. Zginął na miejscu. [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77446028)
 
+### Prosię, które dawało się głaskać
+
+Państwo Steinke, robotnicy z osady Rittersberger Hütte, najpewniej koło [Grodziska](https://adamzorib.github.io/grodzisko/#prosie1898), mieli oswojone prosię. Jadło z ręki, dawało się głaskać i nosić bez kwiku. Chodziło za swoją panią. Wieczorem 9 czerwca 1898 roku zniknęło. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
+
+Następnego dnia rybaczka Günther z Krępska kupiła na targu w Człuchowie prosię od dwóch braci z [Olszanowa](https://adamzorib.github.io/olszanowo/). Było dziwnie łagodne. Bracia mówili przed sądem w Chojnicach, że to jedno z sześciu, które sami kupili. Sąd im nie uwierzył. Kiedy wyliczano, co prosię umie, „zwykle tak poważni sędziowie” nie mogli powstrzymać uśmiechu. Bracia dostali po trzy tygodnie więzienia. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
+
+![Sprawa oswojonego prosięcia](assets/u_prosie1898.webp)
+
+Cała historia z „Thorner Zeitung”. W pierwszym wierszu: „An einem zahmen Schweinchen”, czyli o oswojonym prosiątku. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
+
 ### Pieczone jabłka
 
 W sierpniu 1900 roku wdowy Kolacki nie było w domu. Jej pięcioletni syn i dzieci sąsiadów piekli jabłka przy palenisku. Od ognia zajęło się ubranie chłopca. Trafił do szpitala w Człuchowie. Gazeta pisała, że nie ma nadziei. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_197_260873) Co było dalej, nie wiemy.
@@ -195,6 +219,12 @@ W sierpniu 1900 roku wdowy Kolacki nie było w domu. Jej pięcioletni syn i 
 We wrześniu 1898 roku gazety napisały, że na jednym z dwóch sołectw w Krępsku od ponad 500 lat siedzi ta sama rodzina. [41](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72276892) Chodziło najpewniej o Korsanków, choć w druku nazwisko przekręcono.
 
 Dowodem miał być stary przywilej. My znamy tekst z 1382 roku i jest w nim tylko Claws Vyrchow. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Korzankowie są pewni od 1719 roku. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) To i tak bardzo długo.
+
+### Stare prawo na sprzedaż
+
+W 1382 roku sołtys Krępska dostał prawo do łowienia ryb. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Ponad pięćset lat później dwaj wolni sołtysi z Krępska wciąż mogli łowić w jeziorach Szczytno i Krępskim. Takie samo prawo miały młyny w Krępsku i [Rzeczenicy](https://adamzorib.github.io/rzeczenica/), proboszcz z Gwieździna, piętnastu gospodarzy i dwa majątki. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4)
+
+W grudniu 1900 roku urzędnicy spotkali się z nimi w [Gwieździnie](https://adamzorib.github.io/gwiezdzin/#rybolowstwo). Stare prawo miało zniknąć za pieniądze. Tamtejszym gospodarzom proponowano od 450 do 2100 marek, zależnie od wielkości ziemi. Kilku uznało, że to za mało, i chciało iść do sądu. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4) Ile proponowano sołtysom z Krępska, gazeta nie podała.
 
 ### Świadek, który się zawahał
 
@@ -206,6 +236,16 @@ Zeznawał wtedy gospodarz Franz Korsanke z Krępska. Wydawało mu się, że wid
 
 Początek zeznania Franza Korsankego w zapisie z sali sądowej. [44](https://www.digitale-sammlungen.de/de/view/bsb12070605?page=161)
 
+### Znowu wapno
+
+W maju 1903 roku na ziemi pana von Lieres, przy młynie Krępsk, odkryto dużo wapna. Izba rolnicza we Wrocławiu uznała, że jest tak dobre jak wapno z Gogolina na Śląsku. O wydobycie starały się już trzy wrocławskie firmy. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_113_164300/page/n4) Prawie trzysta lat wcześniej wypalano wapno nad tutejszym jeziorem. [15](https://parafiagwiezdzin.pl/nota-historyczna) Czy firmy zaczęły kopać, nie wiemy.
+
+### Dwadzieścia marek za życie
+
+23 grudnia 1909 roku, dzień przed Wigilią, właściciel majątku Franz Korsanke znalazł się w wodzie Jeziora Krępskiego. Wyciągnęli go dwaj robotnicy z Krępska, Johann Konitzer i Adolf Schucht. W kwietniu gazeta napisała, że obaj dostaną nagrodę, po dwadzieścia marek. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_088_165113/page/n6)
+
+To najpewniej ten sam Korsanke, który prawie dziewięć lat wcześniej zeznawał w Chojnicach. Jak wpadł do jeziora, gazeta nie napisała.
+
 ### Pan Ostrowitzki
 
 W 1887 roku do szkoły chodziło 141 dzieci. Uczyli je Johann Ostrowitzki, katolik, i Leopold Taube, ewangelik. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Ostrowitzkiego gazeta wymienia jeszcze w 1910 roku. [47](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_203_165330) Najwięcej ludzi we wsi naliczono w 1895 roku, 713. [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
@@ -214,11 +254,29 @@ W 1887 roku do szkoły chodziło 141 dzieci. Uczyli je Johann Ostrowitzki, kat
 
 Paul i Martin Korsanke, synowie właściciela majątku, urodzili się w Krępsku w 1888 i 1892 roku. Paul zdał maturę w Chojnicach w 1907 roku i chciał leczyć zwierzęta. Martin zdał ją w Szczecinku jesienią 1913 roku. [82](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21) [83](https://archive.org/details/kpbc.umk.pl.1695_Neustettin_programm_1913_001_236851/page/n34) Rok później wybuchła wojna.
 
+Paulowi się udało. W 1914 roku był już doktorem i asystentem w berlińskiej klinice dla zwierząt. [95](https://archive.org/details/dtw-22/page/n271)
+
+### Łódź z jednego pnia
+
+Pod koniec lata 1913 roku dzierżawca połowów Korsanke łowił ryby na jeziorze w Krępsku. Z wody wyszła łódź. Miała około pięciu metrów i była wydłubana z jednego pnia dębu. Gazeta pisała, że zrobiono ją „kunsztownie” i że dobrze się zachowała. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_206_168452/page/n5)
+
+![Łódź z jednego pnia](assets/u_czolno1913.webp)
+
+Notatka z toruńskiej gazety. W trzecim wierszu stoi „Kramsk”, czyli Krępsk. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_206_168452/page/n5)
+
+Takie łodzie nazywa się [dłubankami](https://adamzorib.github.io/czarne/slownik.html#dlubanka). Ile lat miała ta z Krępska, gazeta nie podała. Korsanke chciał ją oddać do muzeum. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_206_168452/page/n5) Czy tam trafiła, nie wiemy.
+
 ### Pierwsza wojna
 
 We wrześniu 1914 roku na liście strat był rezerwista Franz Wollenberg z Krępska. Przy nazwisku stało: zaginiony. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069242) Tej samej jesieni trafił na listę sierżant Amandus Wendt. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069369)
 
 ## 1918–1945 · Telefon do Polski
+
+### Owce w komorze
+
+Weterynarzem był też Felix Korsanke z Krępska, najpewniej z tej samej rodziny. W 1919 roku został w Berlinie doktorem. Pisał o tym, jak gazem leczyć owce ze świerzbu, choroby skóry od maleńkich roztoczy. [92](https://archive.org/details/tierarztliche-rundschau-25.1919)
+
+Berlińska firma zbudowała według jego wskazówek podwójne komory z betonu. Wchodziły do nich owce, psy, kozy i cielęta. Głowę trzeba było leczyć osobno. Psów nie wolno było przywiązywać. „Stoją wtedy zupełnie spokojnie”, pisał. [93](https://archive.org/details/tierarztliche-rundschau-26.1920) W 1924 roku, już we Frankfurcie nad Odrą, zgłosił patent na lek przeciw nosówce, groźnej chorobie psów. [94](https://archive.org/details/ctue-50/page/n183)
 
 ### Jedna szkoła dla wszystkich
 
@@ -316,6 +374,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 VIII 1844** — Prill ogłasza sprzedaż majątku. [24](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=610)
 
+**1848** — Prośba Krępska i Gwieździna w sprawie kolei. [89](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319)
+
 **1866** — Franz Schütt ranny na wojnie z Austrią. [26](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=174)
 
 **IX 1886** — W jeziorze tonie córka gospodarza Sporsa. [30](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_215_139724)
@@ -330,11 +390,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **27 I 1897** — Przypadkowy strzał zabija Martina Hinza. [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77446028)
 
+**9 VI 1898** — Znika oswojone prosię, a z nim zaczyna się proces. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
+
 **IX 1898** — Gazety piszą o rodzinie sołtysów. [41](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72276892)
 
 **VIII 1900** — Wypadek przy pieczeniu jabłek. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_197_260873)
 
+**XII 1900** — Rozmowy o wykupie prawa do połowu. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4)
+
 **II 1901** — Franz Korsanke zeznaje w Chojnicach. [44](https://www.digitale-sammlungen.de/de/view/bsb12070605?page=161)
+
+**V 1903** — Złoże wapna przy młynie. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_113_164300/page/n4)
+
+**23 XII 1909** — Dwaj robotnicy ratują Franza Korsanke z jeziora. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_088_165113/page/n6)
 
 **IX 1914** — Franz Wollenberg zaginiony na wojnie. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069242)
 
@@ -404,6 +472,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Martin Hinz** — szesnastoletni parobek, zginął w 1897 roku
 
 **Franz Korsanke** — gospodarz, świadek w 1901 roku
+
+**Johann Konitzer i Adolf Schucht** — robotnicy, uratowali Korsankego z jeziora w 1909 roku
 
 **Bogumiła Gierszewska** — kierowniczka szkoły, zmarła w 1971 roku
 
@@ -771,6 +841,39 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 85. [Praetorius, spis roślin okolic Chojnic, program gimnazjum w Chojnicach (Konitz), 1889](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3) · DE  
    Wstęp: Caspary w 1887 roku zbadał wody powiatu człuchowskiego; 18 września zginął nagle w wypadku. — Odczyt ze skanu · XII 2026
+
+86. [„Die Presse” (Toruń), nr 88, 16 kwietnia 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_088_165113/page/n6) · DE  
+   Nagrody po 20 marek dla Johanna Konitzera i Adolfa Schuchta za uratowanie Franza Korsanke z jeziora 23 grudnia 1909 roku. — Odczyt ze skanu · XII 2026
+
+87. [„Die Presse” (Toruń), nr 206, wrzesień 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_206_168452/page/n5) · DE  
+   Dzierżawca połowów Korsanke wyłowił pięciometrową łódź z jednego pnia dębu. — Odczyt ze skanu · XII 2026
+
+88. [„Thorner Zeitung”, nr 252, 27 października 1898, s. 2](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1) · DE  
+   Proces o oswojone prosię, które rybaczka z Krępska kupiła na targu w Człuchowie. — Odczyt ze skanu · XII 2026
+
+89. [Verhandlungen der Versammlung zur Vereinbarung der Preußischen Staats-Verfassung, t. 2, 1848, s. 313, nr 9116](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319) · DE  
+   Wykaz petycji: Gwieździn i Krępsk piszą w sprawie przebiegu Kolei Wschodniej. — Odczyt ze skanu · XII 2026
+
+90. [„Der Gesellige”, nr 299, 22 grudnia 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4) · DE  
+   Wykup prawa do połowu na Szczytnie i Jeziorze Krępskim. Niżej wiadomość o przesłuchaniu Korsankego w sprawie Lewego. — Odczyt ze skanu · XII 2026
+
+91. [„Thorner Presse”, nr 113, 15 maja 1903, dodatek](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_113_164300/page/n4) · DE  
+   Odkrycie złoża wapna na ziemi von Lieresa przy młynie Krępsk. — Odczyt ze skanu · XII 2026
+
+92. [„Tierärztliche Rundschau”, rocznik 25, 1919](https://archive.org/details/tierarztliche-rundschau-25.1919) · DE  
+   Doktorat Felixa Korsanke z Krępska o leczeniu świerzbu owiec gazem. — Tekst rozpoznany maszynowo · XII 2026
+
+93. [„Tierärztliche Rundschau”, rocznik 26, 1920, odpowiedź nr 236](https://archive.org/details/tierarztliche-rundschau-26.1920) · DE  
+   Felix Korsanke opisuje betonowe komory do leczenia owiec, psów, kóz i cieląt. — Tekst rozpoznany maszynowo · XII 2026
+
+94. [„Chemisch-Technische Übersicht”, rocznik 50, 1926](https://archive.org/details/ctue-50/page/n183) · DE  
+   Patent nr 430446 Felixa Korsanke na surowicę przeciw nosówce psów, zgłoszony 7 sierpnia 1924 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+95. [„Deutsche Tierärztliche Wochenschrift”, rocznik 22, 1914](https://archive.org/details/dtw-22/page/n271) · DE  
+   Dr Paul Korsanke z Krępska zostaje asystentem berlińskiej kliniki. — Tekst rozpoznany maszynowo · XII 2026
+
+96. [G. Wilke, Krępsk, pow. Człuchów. Stanowisko 1, „Informator Archeologiczny. Badania” 6, 1972, s. 195–196](https://bazhum.muzhp.pl/media/texts/informator-archeologiczny-badania/1972-tom-6/informator_archeologiczny_badania-r1972-t6-s195-196.pdf) · PL  
+   Wyniki pierwszego sezonu wykopalisk na grodzisku. — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
