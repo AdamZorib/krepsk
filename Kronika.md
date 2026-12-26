@@ -262,15 +262,15 @@ Następnego dnia rybaczka Günther z Krępska kupiła na targu w Człuchowie p
 
 Cała historia z „Thorner Zeitung”. W pierwszym wierszu: „An einem zahmen Schweinchen”, czyli o oswojonym prosiątku. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
 
-### Pieczone jabłka
-
-W sierpniu 1900 roku wdowy Kolacki nie było w domu. Jej pięcioletni syn i dzieci sąsiadów piekli jabłka przy palenisku. Od ognia zajęło się ubranie chłopca. Trafił do szpitala w Człuchowie. Gazeta pisała, że nie ma nadziei. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_197_260873) Co było dalej, nie wiemy.
-
 ### Pięćset lat na jednym miejscu?
 
 We wrześniu 1898 roku gazety napisały, że na jednym z dwóch sołectw w Krępsku od ponad 500 lat siedzi ta sama rodzina. [41](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72276892) Chodziło najpewniej o Korsanków, choć w druku nazwisko przekręcono.
 
 Dowodem miał być stary przywilej. My znamy tekst z 1382 roku i jest w nim tylko Claws Vyrchow. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Korzankowie są pewni od 1719 roku. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) To i tak bardzo długo.
+
+### Pieczone jabłka
+
+W sierpniu 1900 roku wdowy Kolacki nie było w domu. Jej pięcioletni syn i dzieci sąsiadów piekli jabłka przy palenisku. Od ognia zajęło się ubranie chłopca. Trafił do szpitala w Człuchowie. Gazeta pisała, że nie ma nadziei. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_197_260873) Co było dalej, nie wiemy.
 
 ### Stare prawo na sprzedaż
 
@@ -323,6 +323,16 @@ Takie łodzie nazywa się [dłubankami](https://adamzorib.github.io/czarne/slown
 ### Pierwsza wojna
 
 We wrześniu 1914 roku na liście strat był rezerwista Franz Wollenberg z Krępska. Przy nazwisku stało: zaginiony. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069242) Tej samej jesieni trafił na listę sierżant Amandus Wendt. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069369)
+
+### Pocisk do rzeki
+
+W styczniu 1916 roku kilkanaście niemieckich gazet wydrukowało tę samą opowieść z frontu. Jej bohaterem był podoficer Rook z Krępska. Pocisk wroga, kalibru 28 centymetrów, upadł tuż za działem i nie wybuchł. Następny mógł w niego trafić. Rook był bardzo silny. Miał wziąć pocisk na ramię, pobiec nad pobliską rzekę i wrzucić go do wody. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/63A7MN7A3POSVCZPOEXWZWQFKH2XKDFP?issuepage=18)
+
+![„Eine mutige Tat”](assets/u_rook1916r.webp)
+
+Po polsku: odważny czyn. Tak gazeta z Hamburga zatytułowała historię Rooka, styczeń 1916 roku. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/63A7MN7A3POSVCZPOEXWZWQFKH2XKDFP?issuepage=18)
+
+Taki pocisk był bardzo ciężki, więc trudno uwierzyć, że jeden człowiek z nim biegł. W czasie wojny gazety chętnie drukowały historie o bohaterach. Imienia Rooka nie podały. Na listach strat są Martin Rook i Franz Rook z Krępska. [99](https://doi.org/10.5281/zenodo.18330751) Czy to któryś z nich, nie wiemy.
 
 ### Listy strat
 
@@ -532,6 +542,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 20 nazwiskach słowo „nie żyje”. [99](https://doi.org/10.5281/zenodo.18330751)
 
+**I 1916** — Gazety piszą o podoficerze Rooku i pocisku. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/63A7MN7A3POSVCZPOEXWZWQFKH2XKDFP?issuepage=18)
+
 **I 1919** — Robotnik rolny z Krępska na liście kandydatów. [106](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77601452/page/n4)
 
 **27 VIII 1920** — Statut spółdzielni elektrycznej. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45)
@@ -562,7 +574,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 2000** — Zerówka z Krępska dojeżdża do Biskupnicy. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59933)
 
-**VII 2001** — Poświęcenie dzwonu. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
+**lato 2001** — Poświęcenie dzwonu. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
 
 **IV 2006** — Konkurs wielkanocnych palm w świetlicy. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578)
 
@@ -576,6 +588,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
+| 1822 | 327 | Rok wydania książki. W młynie osobno 12 osób. [20](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=6) |
 | 1846 | 360 | 47 domów. [25](https://www.digitale-sammlungen.de/de/view/bsb11121974?page=827) |
 | przed 1867 | 630 | Druk z 1868 roku. 65 domów. 480 katolików, 137 ewangelików. W młynie osobno 15 osób. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n219/mode/1up) |
 | 1867 | 693 | Spis powszechny. [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
@@ -620,6 +633,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Franz Korsanke** — gospodarz, świadek w 1901 roku
 
 **Johann Konitzer i Adolf Schucht** — robotnicy, uratowali Korsankego z jeziora w 1909 roku
+
+**Rook** — podoficer, bohater opowieści z gazet z 1916 roku
 
 **Bogumiła Gierszewska** — kierowniczka szkoły, zmarła w 1971 roku
 
@@ -1122,6 +1137,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 130. [Hallische Zeitung, 6 VI 1882](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7KQD7ZVA34UWKPWQ5LYAEW2EIDGEADPZ?issuepage=4) · DE  
    S. 4: ogłoszenie o zaręczynach Laury Schemel z Marienhofu. — Tekst rozpoznany maszynowo · XII 2026
+
+131. [Hamburger Fremdenblatt, wydanie wieczorne, 22 I 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/63A7MN7A3POSVCZPOEXWZWQFKH2XKDFP?issuepage=18) · DE  
+   S. 18: „Eine mutige Tat”, podoficer Rook z Krępska i niewybuch. To samo wydrukowało wtedy kilkanaście innych gazet — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
