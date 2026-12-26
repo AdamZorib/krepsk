@@ -446,6 +446,12 @@ W kwietniu 2006 roku do świetlicy w Krępsku przyjechały koła gospodyń z�
 
 W 2007 roku mieszkał w Krępsku dawny akademicki mistrz kraju w skokach konnych przez przeszkody. Według gazety to on, dwadzieścia jeden lat wcześniej, wprowadził ten sport do powiatu. Najpierw poszedł z pomysłem do ratusza w Człuchowie. Usłyszał, że „na konie nikt nie przyjdzie”. Poparł go za to późniejszy wójt [Przechlewa](https://adamzorib.github.io/przechlewo/). Zawody w Przechlewie oglądały potem setki ludzi. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82256)
 
+### Kredyt pogania kredyt
+
+Na początku czerwca 2008 roku gazeta pisała, że od prawie dwóch miesięcy w powiecie nie spadła kropla deszczu. Wiosną było odwrotnie: maszyny topiły się w mokrych polach. Gdyby władze uznały klęskę, rolnicy mogliby starać się o umorzenie podatków i tańsze kredyty. Rolnik z Krępska nie był zadowolony. „Co nam po tym, że uznają klęskę żywiołową”, mówił. „Wszystko jest tak drogie, że kredyt musi poganiać kredyt”. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82513)
+
+W tym samym numerze gazeta opisała Dzień Dziecka na boisku w Krępsku. Strażacy zrobili pokaz, a dzieci jeździły na kucykach. Na koniec była dyskoteka. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82513)
+
 ### Metr po metrze
 
 Kościół groził zawaleniem. Mieszkańcy sami zaczęli zrywać w środku odpadające tynki i zobaczyli, że dolne belki są spróchniałe. „Wymienialiśmy je z mieszkańcami metr po metrze”, opowiadał radny z Krępska. W październiku 2010 roku gmina dała 123 tysiące złotych na remont. Gont robili górale. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
@@ -583,6 +589,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **lato 2001** — Poświęcenie dzwonu. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
 
 **IV 2006** — Konkurs wielkanocnych palm w świetlicy. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578)
+
+**VI 2008** — Gazeta pisze o suszy i rozmawia z rolnikiem z Krępska. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82513)
 
 **X 2010** — Pieniądze na remont kościoła. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
 
@@ -1152,6 +1160,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 133. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
    Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. Zastępcą przewodniczącego związku Rzeczenicy, Gwieździna i Krępska jest nauczyciel Ostrowitzki. — Odczyt ze skanu · XII 2026
+
+134. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 6 VI 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82513) · PL  
+   S. 1: „Susza wykańcza rolników”, s. 8: Dzień Dziecka w Krępsku. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
