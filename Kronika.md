@@ -18,17 +18,17 @@ Rysunek w skali trzech czwartych. Podpis dziękuje inspektorowi Lettauowi za da
 
 W jezioro wchodzi wąski półwysep. Na jego końcu, wysoko nad wodą, stoi stary ziemny wał. Drugi leży w dole, między jeziorem a małym jeziorkiem Wurchow. W 1875 roku opisał je badacz Kasiski. Pierwszy ma 340 kroków dookoła, drugi 440. [5](https://www.digitale-sammlungen.de/de/view/bsb11313986?page=56)
 
-Ludzie nazwali je Szwedzkim Szańcem i Polskim Szańcem. [5](https://www.digitale-sammlungen.de/de/view/bsb11313986?page=56) Są jednak dużo starsze niż wojny ze Szwedami. Archeolodzy uważają je za średniowieczne grodziska. [4](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=896) Konserwator datuje je na VIII–IX wiek. Do rejestru zabytków trafiły w 1966 roku. [77](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Wokół jeziora Kasiski widział też „wielką liczbę” kurhanów, wtedy w większości nietkniętych. Przy orce wyszły tam kiedyś dwa małe toporki. Gdy Kasiski o nie zapytał, już ich nie było. [5](https://www.digitale-sammlungen.de/de/view/bsb11313986?page=56)
+Ludzie nazwali je Szwedzkim Szańcem i Polskim Szańcem. [5](https://www.digitale-sammlungen.de/de/view/bsb11313986?page=56) Są jednak dużo starsze niż wojny ze Szwedami. Archeolodzy uważają je za średniowieczne grodziska. [4](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=896) Konserwator datuje je na VIII–IX wiek. Do rejestru zabytków trafiły w 1966 roku. [78](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Wokół jeziora Kasiski widział też „wielką liczbę” kurhanów, wtedy w większości nietkniętych. Przy orce wyszły tam kiedyś dwa małe toporki. Gdy Kasiski o nie zapytał, już ich nie było. [5](https://www.digitale-sammlungen.de/de/view/bsb11313986?page=56)
 
 ![Półwysep z wałem](assets/mapa1935.webp)
 
 Słowo Burgwall na końcu półwyspu oznacza stary wał. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
-Nad jeziorem mieszkano prawie bez przerwy od epoki kamienia. Wykaz zabytków gminy wymienia w Krępsku około dziewięćdziesięciu stanowisk archeologicznych, najwięcej w całej gminie. Pod koniec listy zapisano sześć kurhanów, a przy nich znak zapytania. [77](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+Nad jeziorem mieszkano prawie bez przerwy od epoki kamienia. Wykaz zabytków gminy wymienia w Krępsku około dziewięćdziesięciu stanowisk archeologicznych, najwięcej w całej gminie. Pod koniec listy zapisano sześć kurhanów, a przy nich znak zapytania. [78](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 ### Dom za wałem
 
-W 1972 roku na półwyspie kopali archeolodzy z Torunia. Za wałem znaleźli ślady domu, a w nim palenisko z kamieni. Plac w środku grodu miał trzydzieści na sześćdziesiąt metrów. Wał był na początku szeroki na jakieś piętnaście metrów. Są tam też ślady zniszczenia. [96](https://bazhum.muzhp.pl/media/texts/informator-archeologiczny-badania/1972-tom-6/informator_archeologiczny_badania-r1972-t6-s195-196.pdf) Kto lub co zniszczyło gród, nie wiemy.
+W 1972 roku na półwyspie kopali archeolodzy z Torunia. Za wałem znaleźli ślady domu, a w nim palenisko z kamieni. Plac w środku grodu miał trzydzieści na sześćdziesiąt metrów. Wał był na początku szeroki na jakieś piętnaście metrów. Są tam też ślady zniszczenia. [97](https://bazhum.muzhp.pl/media/texts/informator-archeologiczny-badania/1972-tom-6/informator_archeologiczny_badania-r1972-t6-s195-196.pdf) Kto lub co zniszczyło gród, nie wiemy.
 
 ### Wieś, która się przeniosła
 
@@ -110,15 +110,15 @@ Zapis z księgi zamkowej w druku z 1935 roku. [17](https://polona.pl/preview
 
 ### Nie wolno sprzedać szlachcicowi
 
-2 września 1757 roku Jan Hoffmann i Krystian Semrau dostali puste gospodarstwo. Dokument wystawiono daleko stąd, w zamku Radziwiłłów w Nieświeżu. Mogli je kiedyś sprzedać, ale nie szlachcicowi i nie księdzu, „tylko inszemu uczciwemu człowiekowi”. [74](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Szlachcic i ksiądz nie płacili czynszu i nie pracowali dla zamku. [74](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+2 września 1757 roku Jan Hoffmann i Krystian Semrau dostali puste gospodarstwo. Dokument wystawiono daleko stąd, w zamku Radziwiłłów w Nieświeżu. Mogli je kiedyś sprzedać, ale nie szlachcicowi i nie księdzu, „tylko inszemu uczciwemu człowiekowi”. [75](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Szlachcic i ksiądz nie płacili czynszu i nie pracowali dla zamku. [75](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
 
 ### Drewniany kościół
 
-Dzisiejszy kościół stanął w połowie XVIII wieku. [31](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Jedni podają lata 1737–1741, spis zabytków z 1887 roku mówi o 1756 roku. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650) [31](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Ma drewniany szkielet obity deskami i wieżę z dwoma baniastymi hełmami. [68](https://commons.wikimedia.org/wiki/File:Saint_James_church_in_Kr%C4%99psk,_Poland.jpg)
+Dzisiejszy kościół stanął w połowie XVIII wieku. [31](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Jedni podają lata 1737–1741, spis zabytków z 1887 roku mówi o 1756 roku. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650) [31](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Ma drewniany szkielet obity deskami i wieżę z dwoma baniastymi hełmami. [69](https://commons.wikimedia.org/wiki/File:Saint_James_church_in_Kr%C4%99psk,_Poland.jpg)
 
 ![Czarne deski i gont](assets/kosciol2007.webp)
 
-Kościół w Krępsku trzy lata przed remontem dachu. Zdjęcie: Gdaniec, CC BY-SA 3.0, Wikimedia Commons, pomniejszone. [68](https://commons.wikimedia.org/wiki/File:Saint_James_church_in_Kr%C4%99psk,_Poland.jpg)
+Kościół w Krępsku trzy lata przed remontem dachu. Zdjęcie: Gdaniec, CC BY-SA 3.0, Wikimedia Commons, pomniejszone. [69](https://commons.wikimedia.org/wiki/File:Saint_James_church_in_Kr%C4%99psk,_Poland.jpg)
 
 ## 1772–1871 · Pszenica, cegły i konie
 
@@ -128,13 +128,13 @@ Jasny pas to miejsce, w którym złożono mapę. [19](http://maps.mapywig.org/m
 
 ### Piorun u Prilla
 
-W czerwcu 1817 roku nad Prusami przechodziły burze. 14 czerwca spadł grad wielki jak orzechy włoskie, a w Krępsku piorun zapalił dom gospodarza Prilla. Spłonął dom i zagroda sąsiada. Prilla piorun poranił na plecach, brzuchu i udach, tak że bano się o jego życie. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KJASW5H5AX6TJJ3DYUQINVI3DIAZVCNW?issuepage=6)
+W czerwcu 1817 roku nad Prusami przechodziły burze. 14 czerwca spadł grad wielki jak orzechy włoskie, a w Krępsku piorun zapalił dom gospodarza Prilla. Spłonął dom i zagroda sąsiada. Prilla piorun poranił na plecach, brzuchu i udach, tak że bano się o jego życie. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KJASW5H5AX6TJJ3DYUQINVI3DIAZVCNW?issuepage=6)
 
 ![„In dem Dorfe Kramsk”](assets/u_piorun1817.webp)
 
-Berlińska gazeta z 10 lipca 1817 roku. Kramsk to najpewniej nasz Krępsk. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KJASW5H5AX6TJJ3DYUQINVI3DIAZVCNW?issuepage=6)
+Berlińska gazeta z 10 lipca 1817 roku. Kramsk to najpewniej nasz Krępsk. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KJASW5H5AX6TJJ3DYUQINVI3DIAZVCNW?issuepage=6)
 
-Gazeta z Berlina nie podała powiatu, a o burzy pisze przy okolicach Świecia. Zaraz potem wspomina jednak Kamień Krajeński. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KJASW5H5AX6TJJ3DYUQINVI3DIAZVCNW?issuepage=6) Prillowie są też znani z Krępska z późniejszych lat. [24](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=610) Najpewniej więc to nasza wieś. Czy gospodarz przeżył, nie wiemy.
+Gazeta z Berlina nie podała powiatu, a o burzy pisze przy okolicach Świecia. Zaraz potem wspomina jednak Kamień Krajeński. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KJASW5H5AX6TJJ3DYUQINVI3DIAZVCNW?issuepage=6) Prillowie są też znani z Krępska z późniejszych lat. [24](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=610) Najpewniej więc to nasza wieś. Czy gospodarz przeżył, nie wiemy.
 
 ### Szkoła na liście
 
@@ -152,31 +152,31 @@ Georg Kreizer urodził się tu w 1803 roku jako syn wolnego sołtysa. Nie zost
 
 15 sierpnia 1844 roku gospodarz Prill ogłosił, że sprzedaje swoje dobra. Miał 566 mórg, z tego 300 dobrych pod pszenicę. Budynki były prawie nowe. Cegielnia dawała, według ogłoszenia, najmniej 600 talarów zysku rocznie. [24](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=610)
 
-Prillowie jednak zostali. Około 1870 roku F. Prill z Krępska zapisał się na udziały w kolei z Węgorzyna do Chojnic. Obok niego wpisał się wolny sołtys M. Korsanke, każdy po 200 talarów. [28](https://www.digitale-sammlungen.de/de/view/bsb11177524?page=224) Na tej samej liście jest drugi wolny sołtys, F. von Leszczynski, i A. von Zanthier z majątku Peterhof. Oni też zapisali się na 200 talarów. [99](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) Czy ktoś z nich zapłacił, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [99](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
+Prillowie jednak zostali. Około 1870 roku F. Prill z Krępska zapisał się na udziały w kolei z Węgorzyna do Chojnic. Obok niego wpisał się wolny sołtys M. Korsanke, każdy po 200 talarów. [28](https://www.digitale-sammlungen.de/de/view/bsb11177524?page=224) Na tej samej liście jest drugi wolny sołtys, F. von Leszczynski, i A. von Zanthier z majątku Peterhof. Oni też zapisali się na 200 talarów. [100](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) Czy ktoś z nich zapłacił, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [100](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
 ![566 mórg na sprzedaż](assets/prill1844.webp)
 
 Ogłoszenie gospodarza Prilla w dzienniku urzędowym. [24](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=610)
 
-Chłopcy z Krępska chodzili do gimnazjum w Chojnicach. W 1834 roku uczył się tam osiemnastoletni Franz Prill. W 1858 roku maturę zdali Georg Konitzer i Joseph Semrau. Osiem lat później Georg uczył religii, a Joseph zarządzał parafią. [79](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n22) [80](https://archive.org/details/kpbc.umk.pl.552_konitz_jahresberichtuber_1858_001_211496/page/n42) [81](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n33)
+Chłopcy z Krępska chodzili do gimnazjum w Chojnicach. W 1834 roku uczył się tam osiemnastoletni Franz Prill. W 1858 roku maturę zdali Georg Konitzer i Joseph Semrau. Osiem lat później Georg uczył religii, a Joseph zarządzał parafią. [80](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n22) [81](https://archive.org/details/kpbc.umk.pl.552_konitz_jahresberichtuber_1858_001_211496/page/n42) [82](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n33)
 
 ### Porucznik od ubezpieczeń
 
-W lutym 1846 roku urząd w Kwidzynie ogłosił, że porucznik Frost, właściciel folwarku Kramsk, został jednym z dyrektorów towarzystwa ubezpieczeń. Ubezpieczało ono od ognia dobytek mieszkańców wsi w prowincji Prusy. [100](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167) Druk nie podaje powiatu, ale to najpewniej nasz Krępsk.
+W lutym 1846 roku urząd w Kwidzynie ogłosił, że porucznik Frost, właściciel folwarku Kramsk, został jednym z dyrektorów towarzystwa ubezpieczeń. Ubezpieczało ono od ognia dobytek mieszkańców wsi w prowincji Prusy. [101](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167) Druk nie podaje powiatu, ale to najpewniej nasz Krępsk.
 
 ### List w sprawie kolei
 
-W 1848 roku w Berlinie obradowało zgromadzenie, które miało ułożyć konstytucję Prus. Ludzie z całego kraju słali do niego prośby. Prośbę numer 9116 wysłały razem dwie wsie, Krępsk i [Gwieździn](https://adamzorib.github.io/gwiezdzin/). Chodziło o to, którędy pobiegnie Kolej Wschodnia, czyli linia z Berlina do Królewca. Podał ją poseł Semrau. [89](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319)
+W 1848 roku w Berlinie obradowało zgromadzenie, które miało ułożyć konstytucję Prus. Ludzie z całego kraju słali do niego prośby. Prośbę numer 9116 wysłały razem dwie wsie, Krępsk i [Gwieździn](https://adamzorib.github.io/gwiezdzin/). Chodziło o to, którędy pobiegnie Kolej Wschodnia, czyli linia z Berlina do Królewca. Podał ją poseł Semrau. [90](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319)
 
 ![Prośba numer 9116](assets/u_kolej1848.webp)
 
-Wpis w wykazie próśb do zgromadzenia w Berlinie: gminy Gwieździn (Forstenau) i Krępsk (Kramsk) w sprawie Kolei Wschodniej. [89](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319)
+Wpis w wykazie próśb do zgromadzenia w Berlinie: gminy Gwieździn (Forstenau) i Krępsk (Kramsk) w sprawie Kolei Wschodniej. [90](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319)
 
 Samego listu nie znamy. Wsie najpewniej chciały mieć tory blisko siebie.
 
 ### Młyn nad Brdą
 
-W listopadzie 1858 roku gazeta z Berlina wydrukowała ogłoszenie o sprzedaży dużego majątku nad Brdą. Po szczegóły odsyłała do Prilla z Krępska. Były tam młyn, tartak i 1340 mórg, z tego ponad pięćset lasu. Drewno można było spławiać rzeką. Cena: 26 tysięcy talarów. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OX6VH6UXQV6OJF2PQACMX3X3BMRDNWLI?issuepage=7) Który to majątek i czy należał do Prilla, ogłoszenie nie mówi.
+W listopadzie 1858 roku gazeta z Berlina wydrukowała ogłoszenie o sprzedaży dużego majątku nad Brdą. Po szczegóły odsyłała do Prilla z Krępska. Były tam młyn, tartak i 1340 mórg, z tego ponad pięćset lasu. Drewno można było spławiać rzeką. Cena: 26 tysięcy talarów. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OX6VH6UXQV6OJF2PQACMX3X3BMRDNWLI?issuepage=7) Który to majątek i czy należał do Prilla, ogłoszenie nie mówi.
 
 ### Kanonier Schütt
 
@@ -184,7 +184,7 @@ W 1866 roku Prusy walczyły z Austrią. Kanonier Franz Schütt z Krępska do
 
 ### Coraz więcej domów
 
-W 1846 roku wieś miała 360 mieszkańców, a w 1867 roku już 693. [25](https://www.digitale-sammlungen.de/de/view/bsb11121974?page=827) [70](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Cztery lata później było ich 677. Czterech na pięciu było katolikami. W 73 domach żyło więc przeciętnie po dziewięć osób. [70](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+W 1846 roku wieś miała 360 mieszkańców, a w 1867 roku już 693. [25](https://www.digitale-sammlungen.de/de/view/bsb11121974?page=827) [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Cztery lata później było ich 677. Czterech na pięciu było katolikami. W 73 domach żyło więc przeciętnie po dziewięć osób. [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
 ## 1871–1918 · Trzecia stodoła
 
@@ -198,9 +198,9 @@ Opis kościoła i dwóch dzwonów w spisie zabytków. [31](https://polona.pl/p
 
 ### Jezioro po rybakach
 
-Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. W drugiej połowie sierpnia mieszkał w majątku w [Bińczu](https://adamzorib.github.io/bincze/). 19 i 20 sierpnia badał Jezioro Krępskie. Zapisał, że rybołówstwo bardzo zaszkodziło tutejszym roślinom. [84](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. W drugiej połowie sierpnia mieszkał w majątku w [Bińczu](https://adamzorib.github.io/bincze/). 19 i 20 sierpnia badał Jezioro Krępskie. Zapisał, że rybołówstwo bardzo zaszkodziło tutejszym roślinom. [85](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
 
-Na północnym końcu jeziora rosła moczarka, przybysz z Ameryki. Była tam dopiero od tego roku. Na północnej wyspie znalazł skalnicę torfowiskową, a w stawie przy młynie białe lilie wodne z owocami koloru ciemnej czerwieni. [84](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) Miesiąc później Caspary zginął w wypadku. [85](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3)
+Na północnym końcu jeziora rosła moczarka, przybysz z Ameryki. Była tam dopiero od tego roku. Na północnej wyspie znalazł skalnicę torfowiskową, a w stawie przy młynie białe lilie wodne z owocami koloru ciemnej czerwieni. [85](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) Miesiąc później Caspary zginął w wypadku. [86](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3)
 
 ### Ogień w Marienhofie
 
@@ -216,19 +216,19 @@ W 1893 roku Anton Spors z Człuchowa sprzedawał we wsi gospodę. [35](https:
 
 ### Ziemia z prawem do ryb
 
-W 1894 roku urząd zgodził się, żeby folwark Kramsk i dobra przy młynie podzielić na gospodarstwa rentowe. Takie gospodarstwo spłacało się latami, w stałych ratach. Ogłoszenie dał Köppen, który mieszkał koło Tuchomia. Kupujący mieli przyjechać do dworu przy młynie we wtorek 12 czerwca, o trzeciej po południu. Prawie na każdej działce stał już jakiś budynek. Kto kupi ziemię, miał dostać prawo do łowienia ryb w sąsiednich jeziorach. Miały razem około 6000 mórg. Młyn również był na sprzedaż. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_131_246903/page/n6) Ile działek sprzedano, nie wiemy.
+W 1894 roku urząd zgodził się, żeby folwark Kramsk i dobra przy młynie podzielić na gospodarstwa rentowe. Takie gospodarstwo spłacało się latami, w stałych ratach. Ogłoszenie dał Köppen, który mieszkał koło Tuchomia. Kupujący mieli przyjechać do dworu przy młynie we wtorek 12 czerwca, o trzeciej po południu. Prawie na każdej działce stał już jakiś budynek. Kto kupi ziemię, miał dostać prawo do łowienia ryb w sąsiednich jeziorach. Miały razem około 6000 mórg. Młyn również był na sprzedaż. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_131_246903/page/n6) Ile działek sprzedano, nie wiemy.
 
-Cztery lata później ogłoszenie dał C. Siewert z Krępska. Napisał, że ma 76 lat i ciągle choruje, więc musi sprzedać swoją ziemię. Miał dwa majątki. Przy jednym był młyn wodny, polowanie i połów ryb. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_157_259213/page/n7) To najpewniej ten sam Siewert, który na początku 1894 roku szukał dzierżawcy młyna. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_015_246656) Jak się to ma do ogłoszenia Köppena, nie wiemy. W czerwcu 1900 roku ogłoszenie z młyna Krępsk podpisał już pan von Lieres. Chciał kupić młode kaczki, najchętniej z dzikiego lęgu. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_141_260248/page/n6) Trzy lata później na jego ziemi odkryto wapno. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_113_164300/page/n4)
+Cztery lata później ogłoszenie dał C. Siewert z Krępska. Napisał, że ma 76 lat i ciągle choruje, więc musi sprzedać swoją ziemię. Miał dwa majątki. Przy jednym był młyn wodny, polowanie i połów ryb. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_157_259213/page/n7) To najpewniej ten sam Siewert, który na początku 1894 roku szukał dzierżawcy młyna. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_015_246656) Jak się to ma do ogłoszenia Köppena, nie wiemy. W czerwcu 1900 roku ogłoszenie z młyna Krępsk podpisał już pan von Lieres. Chciał kupić młode kaczki, najchętniej z dzikiego lęgu. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_141_260248/page/n6) Trzy lata później na jego ziemi odkryto wapno. [92](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_113_164300/page/n4)
 
 ![„Im Alter von 76 Jahren”](assets/u_siewert1898.webp)
 
-Po polsku: w wieku 76 lat. Siewert sprzedaje dwa majątki. Cena pierwszego jest w druku uszkodzona. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_157_259213/page/n7)
+Po polsku: w wieku 76 lat. Siewert sprzedaje dwa majątki. Cena pierwszego jest w druku uszkodzona. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_157_259213/page/n7)
 
 ### Czy wolno przywieźć ule?
 
-Wiosną 1895 roku rolnicy z powiatu przygotowywali wystawę zwierząt. Miała się odbyć 6 czerwca. Schultz z Peterhofu, majątku pod Krępskiem, zapytał, czy wolno przywieźć także pszczoły w ulach. Zgodzili się. Wybrali go też do komisji, która miała nagradzać bydło. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5)
+Wiosną 1895 roku rolnicy z powiatu przygotowywali wystawę zwierząt. Miała się odbyć 6 czerwca. Schultz z Peterhofu, majątku pod Krępskiem, zapytał, czy wolno przywieźć także pszczoły w ulach. Zgodzili się. Wybrali go też do komisji, która miała nagradzać bydło. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5)
 
-Na tym samym zebraniu wagę dla bydła dostał związek z [Mosin](https://adamzorib.github.io/mosiny/#waga1895). Dla Krępska dopiero planowano ją kupić. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5) Czy ją kupiono, nie wiemy.
+Na tym samym zebraniu wagę dla bydła dostał związek z [Mosin](https://adamzorib.github.io/mosiny/#waga1895). Dla Krępska dopiero planowano ją kupić. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5) Czy ją kupiono, nie wiemy.
 
 ### Strzał na podwórzu
 
@@ -236,13 +236,13 @@ Na tym samym zebraniu wagę dla bydła dostał związek z [Mosin](https://adamzo
 
 ### Prosię, które dawało się głaskać
 
-Państwo Steinke, robotnicy z osady Rittersberger Hütte, najpewniej koło [Grodziska](https://adamzorib.github.io/grodzisko/#prosie1898), mieli oswojone prosię. Jadło z ręki, dawało się głaskać i nosić bez kwiku. Chodziło za swoją panią. Wieczorem 9 czerwca 1898 roku zniknęło. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
+Państwo Steinke, robotnicy z osady Rittersberger Hütte, najpewniej koło [Grodziska](https://adamzorib.github.io/grodzisko/#prosie1898), mieli oswojone prosię. Jadło z ręki, dawało się głaskać i nosić bez kwiku. Chodziło za swoją panią. Wieczorem 9 czerwca 1898 roku zniknęło. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
 
-Następnego dnia rybaczka Günther z Krępska kupiła na targu w Człuchowie prosię od dwóch braci z [Olszanowa](https://adamzorib.github.io/olszanowo/). Było dziwnie łagodne. Bracia mówili przed sądem w Chojnicach, że to jedno z sześciu, które sami kupili. Sąd im nie uwierzył. Kiedy wyliczano, co prosię umie, „zwykle tak poważni sędziowie” nie mogli powstrzymać uśmiechu. Bracia dostali po trzy tygodnie więzienia. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
+Następnego dnia rybaczka Günther z Krępska kupiła na targu w Człuchowie prosię od dwóch braci z [Olszanowa](https://adamzorib.github.io/olszanowo/). Było dziwnie łagodne. Bracia mówili przed sądem w Chojnicach, że to jedno z sześciu, które sami kupili. Sąd im nie uwierzył. Kiedy wyliczano, co prosię umie, „zwykle tak poważni sędziowie” nie mogli powstrzymać uśmiechu. Bracia dostali po trzy tygodnie więzienia. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
 
 ![Sprawa oswojonego prosięcia](assets/u_prosie1898.webp)
 
-Cała historia z „Thorner Zeitung”. W pierwszym wierszu: „An einem zahmen Schweinchen”, czyli o oswojonym prosiątku. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
+Cała historia z „Thorner Zeitung”. W pierwszym wierszu: „An einem zahmen Schweinchen”, czyli o oswojonym prosiątku. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
 
 ### Pieczone jabłka
 
@@ -256,9 +256,9 @@ Dowodem miał być stary przywilej. My znamy tekst z 1382 roku i jest w nim 
 
 ### Stare prawo na sprzedaż
 
-W 1382 roku sołtys Krępska dostał prawo do łowienia ryb. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Ponad pięćset lat później dwaj wolni sołtysi z Krępska wciąż mogli łowić w jeziorach Szczytno i Krępskim. Takie samo prawo miały młyny w Krępsku i [Rzeczenicy](https://adamzorib.github.io/rzeczenica/), proboszcz z Gwieździna, piętnastu gospodarzy i dwa majątki. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4)
+W 1382 roku sołtys Krępska dostał prawo do łowienia ryb. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Ponad pięćset lat później dwaj wolni sołtysi z Krępska wciąż mogli łowić w jeziorach Szczytno i Krępskim. Takie samo prawo miały młyny w Krępsku i [Rzeczenicy](https://adamzorib.github.io/rzeczenica/), proboszcz z Gwieździna, piętnastu gospodarzy i dwa majątki. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4)
 
-W grudniu 1900 roku urzędnicy spotkali się z nimi w [Gwieździnie](https://adamzorib.github.io/gwiezdzin/#rybolowstwo). Stare prawo miało zniknąć za pieniądze. Tamtejszym gospodarzom proponowano od 450 do 2100 marek, zależnie od wielkości ziemi. Kilku uznało, że to za mało, i chciało iść do sądu. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4) Ile proponowano sołtysom z Krępska, gazeta nie podała.
+W grudniu 1900 roku urzędnicy spotkali się z nimi w [Gwieździnie](https://adamzorib.github.io/gwiezdzin/#rybolowstwo). Stare prawo miało zniknąć za pieniądze. Tamtejszym gospodarzom proponowano od 450 do 2100 marek, zależnie od wielkości ziemi. Kilku uznało, że to za mało, i chciało iść do sądu. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4) Ile proponowano sołtysom z Krępska, gazeta nie podała.
 
 ### Świadek, który się zawahał
 
@@ -272,11 +272,11 @@ Początek zeznania Franza Korsankego w zapisie z sali sądowej. [44](https://w
 
 ### Znowu wapno
 
-W maju 1903 roku na ziemi pana von Lieres, przy młynie Krępsk, odkryto dużo wapna. Izba rolnicza we Wrocławiu uznała, że jest tak dobre jak wapno z Gogolina na Śląsku. O wydobycie starały się już trzy wrocławskie firmy. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_113_164300/page/n4) Prawie trzysta lat wcześniej wypalano wapno nad tutejszym jeziorem. [15](https://parafiagwiezdzin.pl/nota-historyczna) Czy firmy zaczęły kopać, nie wiemy.
+W maju 1903 roku na ziemi pana von Lieres, przy młynie Krępsk, odkryto dużo wapna. Izba rolnicza we Wrocławiu uznała, że jest tak dobre jak wapno z Gogolina na Śląsku. O wydobycie starały się już trzy wrocławskie firmy. [92](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_113_164300/page/n4) Prawie trzysta lat wcześniej wypalano wapno nad tutejszym jeziorem. [15](https://parafiagwiezdzin.pl/nota-historyczna) Czy firmy zaczęły kopać, nie wiemy.
 
 ### Dwadzieścia marek za życie
 
-23 grudnia 1909 roku, dzień przed Wigilią, właściciel majątku Franz Korsanke znalazł się w wodzie Jeziora Krępskiego. Wyciągnęli go dwaj robotnicy z Krępska, Johann Konitzer i Adolf Schucht. W kwietniu gazeta napisała, że obaj dostaną nagrodę, po dwadzieścia marek. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_088_165113/page/n6)
+23 grudnia 1909 roku, dzień przed Wigilią, właściciel majątku Franz Korsanke znalazł się w wodzie Jeziora Krępskiego. Wyciągnęli go dwaj robotnicy z Krępska, Johann Konitzer i Adolf Schucht. W kwietniu gazeta napisała, że obaj dostaną nagrodę, po dwadzieścia marek. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_088_165113/page/n6)
 
 To najpewniej ten sam Korsanke, który prawie dziewięć lat wcześniej zeznawał w Chojnicach. Jak wpadł do jeziora, gazeta nie napisała.
 
@@ -286,19 +286,19 @@ W 1887 roku do szkoły chodziło 141 dzieci. Uczyli je Johann Ostrowitzki, kat
 
 ### Lekarz od zwierząt
 
-Paul i Martin Korsanke, synowie właściciela majątku, urodzili się w Krępsku w 1888 i 1892 roku. Paul zdał maturę w Chojnicach w 1907 roku i chciał leczyć zwierzęta. Martin zdał ją w Szczecinku jesienią 1913 roku. [82](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21) [83](https://archive.org/details/kpbc.umk.pl.1695_Neustettin_programm_1913_001_236851/page/n34) Rok później wybuchła wojna.
+Paul i Martin Korsanke, synowie właściciela majątku, urodzili się w Krępsku w 1888 i 1892 roku. Paul zdał maturę w Chojnicach w 1907 roku i chciał leczyć zwierzęta. Martin zdał ją w Szczecinku jesienią 1913 roku. [83](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21) [84](https://archive.org/details/kpbc.umk.pl.1695_Neustettin_programm_1913_001_236851/page/n34) Rok później wybuchła wojna.
 
-Paulowi się udało. W 1914 roku był już doktorem i asystentem w berlińskiej klinice dla zwierząt. [95](https://archive.org/details/dtw-22/page/n271)
+Paulowi się udało. W 1914 roku był już doktorem i asystentem w berlińskiej klinice dla zwierząt. [96](https://archive.org/details/dtw-22/page/n271)
 
 ### Łódź z jednego pnia
 
-Pod koniec lata 1913 roku dzierżawca połowów Korsanke łowił ryby na jeziorze w Krępsku. Z wody wyszła łódź. Miała około pięciu metrów i była wydłubana z jednego pnia dębu. Gazeta pisała, że zrobiono ją „kunsztownie” i że dobrze się zachowała. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_206_168452/page/n5)
+Pod koniec lata 1913 roku dzierżawca połowów Korsanke łowił ryby na jeziorze w Krępsku. Z wody wyszła łódź. Miała około pięciu metrów i była wydłubana z jednego pnia dębu. Gazeta pisała, że zrobiono ją „kunsztownie” i że dobrze się zachowała. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_206_168452/page/n5)
 
 ![Łódź z jednego pnia](assets/u_czolno1913.webp)
 
-Notatka z toruńskiej gazety. W trzecim wierszu stoi „Kramsk”, czyli Krępsk. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_206_168452/page/n5)
+Notatka z toruńskiej gazety. W trzecim wierszu stoi „Kramsk”, czyli Krępsk. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_206_168452/page/n5)
 
-Takie łodzie nazywa się [dłubankami](https://adamzorib.github.io/czarne/slownik.html#dlubanka). Ile lat miała ta z Krępska, gazeta nie podała. Korsanke chciał ją oddać do muzeum. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_206_168452/page/n5) Czy tam trafiła, nie wiemy.
+Takie łodzie nazywa się [dłubankami](https://adamzorib.github.io/czarne/slownik.html#dlubanka). Ile lat miała ta z Krępska, gazeta nie podała. Korsanke chciał ją oddać do muzeum. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_206_168452/page/n5) Czy tam trafiła, nie wiemy.
 
 ### Pierwsza wojna
 
@@ -306,35 +306,35 @@ We wrześniu 1914 roku na liście strat był rezerwista Franz Wollenberg z Kr�
 
 ### Listy strat
 
-W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 110 wpisów z miejscem Kramsk w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Kramst. To 91 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 20 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [98](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 110 wpisów z miejscem Kramsk w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Kramst. To 91 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 20 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [99](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1915 roku: Martin Rook, Emil Dahlke, Hieronymus Kloß, Ludwig Mausolf, Johann Karau, Josef Völtz, Johann Teschke. Z 1916 roku: Johann Blank, Ludwig Paetz, Johannes Schneider, Franz Dummer. Z 1917 roku: Franz Rook, Otto Splett, Franz Kanthak, Wilhelm Zander. Z 1918 roku: Paul Konitzer, Hieronimus Geske, Carl Zander, Aloysius Mausolf, Alois Balkow. Franz Rook jest jeszcze na liście z sierpnia 1918 roku, jako ranny. To pomyłka albo dwóch ludzi. Otto Splett był w październiku 1917 roku na liście jeńców. Najpewniej więc wcześniej podano śmierć przez pomyłkę. Nazwisko Josefa Völtza poprawiono potem na Fölz. [98](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Na listach z 1915 roku: Martin Rook, Emil Dahlke, Hieronymus Kloß, Ludwig Mausolf, Johann Karau, Josef Völtz, Johann Teschke. Z 1916 roku: Johann Blank, Ludwig Paetz, Johannes Schneider, Franz Dummer. Z 1917 roku: Franz Rook, Otto Splett, Franz Kanthak, Wilhelm Zander. Z 1918 roku: Paul Konitzer, Hieronimus Geske, Carl Zander, Aloysius Mausolf, Alois Balkow. Franz Rook jest jeszcze na liście z sierpnia 1918 roku, jako ranny. To pomyłka albo dwóch ludzi. Otto Splett był w październiku 1917 roku na liście jeńców. Najpewniej więc wcześniej podano śmierć przez pomyłkę. Nazwisko Josefa Völtza poprawiono potem na Fölz. [99](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
-Osiemnaście dalszych wpisów ma samo „Kramsk”, bez powiatu. Nie liczono ich wyżej. Przy sześciu stoi słowo „tot”. Jest wśród nich Franz Wollenberg, na liście ze stycznia 1917 roku. To najpewniej ten sam, który był zaginiony w 1914 roku. [98](https://doi.org/10.5281/zenodo.18330751)
+Osiemnaście dalszych wpisów ma samo „Kramsk”, bez powiatu. Nie liczono ich wyżej. Przy sześciu stoi słowo „tot”. Jest wśród nich Franz Wollenberg, na liście ze stycznia 1917 roku. To najpewniej ten sam, który był zaginiony w 1914 roku. [99](https://doi.org/10.5281/zenodo.18330751)
 
-Emil Beyer był ranny na czterech listach, od listopada 1917 do lutego 1919 roku. To najpewniej wciąż ten sam człowiek. Johann Konitzer był ranny na listach z czerwca 1916 i z lutego 1917 roku. [98](https://doi.org/10.5281/zenodo.18330751) Tak samo nazywał się robotnik, który w 1909 roku pomógł wyciągnąć człowieka z jeziora. Czy to on, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+Emil Beyer był ranny na czterech listach, od listopada 1917 do lutego 1919 roku. To najpewniej wciąż ten sam człowiek. Johann Konitzer był ranny na listach z czerwca 1916 i z lutego 1917 roku. [99](https://doi.org/10.5281/zenodo.18330751) Tak samo nazywał się robotnik, który w 1909 roku pomógł wyciągnąć człowieka z jeziora. Czy to on, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Telefon do Polski
 
 ### Dziesiąte miejsce
 
-26 stycznia 1919 roku, dwa i pół miesiąca po końcu wojny, wybierano zgromadzenie, które miało ułożyć konstytucję Prus. Trzy dni wcześniej gazeta z Torunia wydrukowała listy kandydatów z Prus Zachodnich. Na liście Josepha Behrendta, nauczyciela z Gdańska, dziesiąte miejsce miał robotnik rolny z Krępska. Na imię miał Herrmann. Nazwisko w druku jest zatarte i nie umiemy go pewnie odczytać. Na tej samej liście byli dwaj księża, garncarz z [Człuchowa](https://adamzorib.github.io/czluchow/), aptekarz z Tucholi i dwie kobiety. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77601452/page/n4) Posłami zostali dwaj pierwsi z listy, Behrendt i ksiądz Sawatzki. Należeli do Centrum, partii katolików, więc była to najpewniej jej lista. Robotnika z Krępska w spisie posłów nie ma. [106](https://de.wikipedia.org/wiki/Mitglieder_der_verfassunggebenden_preu%C3%9Fischen_Landesversammlung)
+26 stycznia 1919 roku, dwa i pół miesiąca po końcu wojny, wybierano zgromadzenie, które miało ułożyć konstytucję Prus. Trzy dni wcześniej gazeta z Torunia wydrukowała listy kandydatów z Prus Zachodnich. Na liście Josepha Behrendta, nauczyciela z Gdańska, dziesiąte miejsce miał robotnik rolny z Krępska. Na imię miał Herrmann. Nazwisko w druku jest zatarte i nie umiemy go pewnie odczytać. Na tej samej liście byli dwaj księża, garncarz z [Człuchowa](https://adamzorib.github.io/czluchow/), aptekarz z Tucholi i dwie kobiety. [106](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77601452/page/n4) Posłami zostali dwaj pierwsi z listy, Behrendt i ksiądz Sawatzki. Należeli do Centrum, partii katolików, więc była to najpewniej jej lista. Robotnika z Krępska w spisie posłów nie ma. [107](https://de.wikipedia.org/wiki/Mitglieder_der_verfassunggebenden_preu%C3%9Fischen_Landesversammlung)
 
 ### Owce w komorze
 
-Weterynarzem był też Felix Korsanke z Krępska, najpewniej z tej samej rodziny. W 1919 roku został w Berlinie doktorem. Pisał o tym, jak gazem leczyć owce ze świerzbu, choroby skóry od maleńkich roztoczy. [92](https://archive.org/details/tierarztliche-rundschau-25.1919)
+Weterynarzem był też Felix Korsanke z Krępska, najpewniej z tej samej rodziny. W 1919 roku został w Berlinie doktorem. Pisał o tym, jak gazem leczyć owce ze świerzbu, choroby skóry od maleńkich roztoczy. [93](https://archive.org/details/tierarztliche-rundschau-25.1919)
 
-Berlińska firma zbudowała według jego wskazówek podwójne komory z betonu. Wchodziły do nich owce, psy, kozy i cielęta. Głowę trzeba było leczyć osobno. Psów nie wolno było przywiązywać. „Stoją wtedy zupełnie spokojnie”, pisał. [93](https://archive.org/details/tierarztliche-rundschau-26.1920) W 1924 roku, już we Frankfurcie nad Odrą, zgłosił patent na lek przeciw nosówce, groźnej chorobie psów. [94](https://archive.org/details/ctue-50/page/n183)
+Berlińska firma zbudowała według jego wskazówek podwójne komory z betonu. Wchodziły do nich owce, psy, kozy i cielęta. Głowę trzeba było leczyć osobno. Psów nie wolno było przywiązywać. „Stoją wtedy zupełnie spokojnie”, pisał. [94](https://archive.org/details/tierarztliche-rundschau-26.1920) W 1924 roku, już we Frankfurcie nad Odrą, zgłosił patent na lek przeciw nosówce, groźnej chorobie psów. [95](https://archive.org/details/ctue-50/page/n183)
 
 ### Prąd
 
-W sierpniu 1920 roku w Krępsku powstała spółdzielnia elektryczna. Miała kupować prąd od elektrowni z Białogardu i sama zbudować sieć we wsi. W zarządzie byli Franz Korsanke i Emil Kietzmann. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45) Za udział odpowiadało się sumą stu marek. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45)
+W sierpniu 1920 roku w Krępsku powstała spółdzielnia elektryczna. Miała kupować prąd od elektrowni z Białogardu i sama zbudować sieć we wsi. W zarządzie byli Franz Korsanke i Emil Kietzmann. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45) Za udział odpowiadało się sumą stu marek. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45)
 
-Wiosną 1921 roku uchwalono nowy statut. Teraz było to już trzy tysiące marek, a do zarządu wszedł gospodarz Johannes Hinz. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VU5UN5CREA5AL44PLC3LZKPMCQ6MKYGN?issuepage=34) Kiedy zapaliły się pierwsze lampy, nie wiemy. 4 listopada 1938 roku spółdzielnię rozwiązano. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTSMO455FVLFUKWKH3BNOWK2LKS6INPV?issuepage=17) Książka adresowa z 1939 roku jeszcze ją wymienia. [53](https://archive.org/details/PommerschesAdressbuecher)
+Wiosną 1921 roku uchwalono nowy statut. Teraz było to już trzy tysiące marek, a do zarządu wszedł gospodarz Johannes Hinz. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VU5UN5CREA5AL44PLC3LZKPMCQ6MKYGN?issuepage=34) Kiedy zapaliły się pierwsze lampy, nie wiemy. 4 listopada 1938 roku spółdzielnię rozwiązano. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTSMO455FVLFUKWKH3BNOWK2LKS6INPV?issuepage=17) Książka adresowa z 1939 roku jeszcze ją wymienia. [53](https://archive.org/details/PommerschesAdressbuecher)
 
 ### Jedna szkoła dla wszystkich
 
-W 1927 roku do szkoły w Krępsku chodziło 116 dzieci, katolickich i ewangelickich razem. Uczyło je troje nauczycieli. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up) Rok później można już było zadzwonić stąd do Polski. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74340564) Granica biegła wtedy niedaleko, za Człuchowem. Pszczelarze mieli własne koło. W 1925 roku kierował nim Falk, pracownik poczty, który mieszkał w [Stołcznie](https://adamzorib.github.io/stolczno/). [97](https://archive.org/details/mab-15/page/n72)
+W 1927 roku do szkoły w Krępsku chodziło 116 dzieci, katolickich i ewangelickich razem. Uczyło je troje nauczycieli. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up) Rok później można już było zadzwonić stąd do Polski. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74340564) Granica biegła wtedy niedaleko, za Człuchowem. Pszczelarze mieli własne koło. W 1925 roku kierował nim Falk, pracownik poczty, który mieszkał w [Stołcznie](https://adamzorib.github.io/stolczno/). [98](https://archive.org/details/mab-15/page/n72)
 
 ![Stu szesnastu uczniów](assets/szkola1927.webp)
 
@@ -342,11 +342,11 @@ Krępsk jest w wierszu 215. Wiersz niżej to inna wieś, Kramske koło Wałcza.
 
 ### Burza przy żniwach
 
-W lipcu 1930 roku podczas żniw nadeszła krótka burza. Na polu piorun zabił gospodarza z Krępska. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZGA4IWUJB64XHXELWGAWCZACLHQMORW?issuepage=6)
+W lipcu 1930 roku podczas żniw nadeszła krótka burza. Na polu piorun zabił gospodarza z Krępska. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZGA4IWUJB64XHXELWGAWCZACLHQMORW?issuepage=6)
 
 ### Grabarz dzwoni
 
-W 1942 roku na cmentarzu ewangelickim wisiały dwa dzwony. Dzwonił grabarz. [55](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108) Pod numerem 44 można było dodzwonić się do położnej, pani Klonski. [54](https://archive.org/details/rtb-1-aach-berlichingen) Własnej spółdzielni od prądu już nie było, rozwiązano ją w 1938 roku. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTSMO455FVLFUKWKH3BNOWK2LKS6INPV?issuepage=17)
+W 1942 roku na cmentarzu ewangelickim wisiały dwa dzwony. Dzwonił grabarz. [55](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108) Pod numerem 44 można było dodzwonić się do położnej, pani Klonski. [54](https://archive.org/details/rtb-1-aach-berlichingen) Własnej spółdzielni od prądu już nie było, rozwiązano ją w 1938 roku. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTSMO455FVLFUKWKH3BNOWK2LKS6INPV?issuepage=17)
 
 ### Zbrodnia na robotnikach
 
@@ -354,55 +354,71 @@ W czasie wojny w okolicy pracowali Polacy przywiezieni do przymusowej pracy. W
 
 Komunikat wymienia jednego zabitego, Władysława Wojtczyka. Nie mówi, w której miejscowości zginął. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70626) Czy śledztwo coś wyjaśniło, nie wiemy.
 
-Nie znaleźliśmy też żadnej relacji o tym, jak w 1945 roku do wsi wszedł front. Radzieckie studium z 1960 roku podaje, że piechota doszła na linię Krępska 25 lutego wieczorem. [76](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Sąsiednie wsie, Gwieździn, Pawłówko i Grodzisko, zajęto 26 lutego. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+Nie znaleźliśmy też żadnej relacji o tym, jak w 1945 roku do wsi wszedł front. Radzieckie studium z 1960 roku podaje, że piechota doszła na linię Krępska 25 lutego wieczorem. [77](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Sąsiednie wsie, Gwieździn, Pawłówko i Grodzisko, zajęto 26 lutego. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 ### „Szukam mojej żony”
 
-18 października 1945 roku gazeta w Halle wydrukowała ogłoszenie. Mężczyzna, który mieszkał wtedy pod Magdeburgiem, szukał żony i czworga dzieci. Podał ich ostatni adres: młyn pod [Pawłówkiem](https://adamzorib.github.io/pawlowko/), poczta Krępsk. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CXOTMQGZEYZMY3RJXO75NXSWHLFGQAI4?issuepage=6) Czy się odnaleźli, nie wiemy.
+18 października 1945 roku gazeta w Halle wydrukowała ogłoszenie. Mężczyzna, który mieszkał wtedy pod Magdeburgiem, szukał żony i czworga dzieci. Podał ich ostatni adres: młyn pod [Pawłówkiem](https://adamzorib.github.io/pawlowko/), poczta Krępsk. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CXOTMQGZEYZMY3RJXO75NXSWHLFGQAI4?issuepage=6) Czy się odnaleźli, nie wiemy.
 
 ## Od 1945 · „Pokój i wolność na zawsze”
 
 ### Nowi gospodarze
 
-We wrześniu 1947 roku we wsi mieszkały 53 rodziny polskie i jedna ukraińska. W majątku państwowym było ich dziewięć, w tym trzy ukraińskie. [57](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Od 1 stycznia 1948 roku działała poczta. [58](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0)
+We wrześniu 1947 roku we wsi mieszkały 53 rodziny polskie i jedna ukraińska. W majątku państwowym było ich dziewięć, w tym trzy ukraińskie. [57](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Od 1 stycznia 1948 roku działała poczta. [59](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0) Jesienią 1954 roku wieś weszła do [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) w [Stołcznie](https://adamzorib.github.io/stolczno/). [115](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) Z końcem 1961 roku tę gromadę zniesiono i Krępsk trafił do gromady [Chrząstowo](https://adamzorib.github.io/chrzastowo/). [116](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) Jej urząd był już wtedy w Człuchowie. [58](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
 
 ### Największa w województwie
 
-W Krępsku była spółdzielnia produkcyjna. Rozwiązała się i zostały po niej niszczejące obory. Pod koniec 1966 roku urządzono w nich bazę, w której tuczono bydło na eksport. Dobudowano oborę na 400 sztuk i wielkie silosy. Gazeta nazwała bazę największą w województwie. Rocznie miało stąd wyjeżdżać ponad 800 ton bydła na eksport. Pracowało w niej tylko dziesięć osób. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66732) W sierpniu 1967 roku przyjechał ją obejrzeć wicepremier Stefan Ignar. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66710)
+W Krępsku była spółdzielnia produkcyjna. Rozwiązała się i zostały po niej niszczejące obory. Pod koniec 1966 roku urządzono w nich bazę, w której tuczono bydło na eksport. Dobudowano oborę na 400 sztuk i wielkie silosy. Gazeta nazwała bazę największą w województwie. Rocznie miało stąd wyjeżdżać ponad 800 ton bydła na eksport. Pracowało w niej tylko dziesięć osób. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66732) W sierpniu 1967 roku przyjechał ją obejrzeć wicepremier Stefan Ignar. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66710)
 
 ### Kierowniczka szkoły
 
-19 kwietnia 1971 roku zmarła Bogumiła Gierszewska, kierowniczka szkoły w Krępsku. Miała 61 lat. Koledzy napisali o niej: „długoletni i zasłużony wychowawca młodzieży”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71006) W marcu tego roku w jednym z domów spłonął słomiany dach. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70811) W czerwcu gazeta polecała Krępsk turystom. „Chaty przeważnie drewniane”, pisała. W kościele kazała obejrzeć ambonę, która kiedyś stała na zamku w Człuchowie. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
+19 kwietnia 1971 roku zmarła Bogumiła Gierszewska, kierowniczka szkoły w Krępsku. Miała 61 lat. Koledzy napisali o niej: „długoletni i zasłużony wychowawca młodzieży”. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71006) W marcu tego roku w jednym z domów spłonął słomiany dach. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70811) W czerwcu gazeta polecała Krępsk turystom. „Chaty przeważnie drewniane”, pisała. W kościele kazała obejrzeć ambonę, która kiedyś stała na zamku w Człuchowie. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
 
 ### Tysiąc samochodów
 
-Do lata 1973 roku nikt nie wiedział, ilu turystów biwakuje nad jeziorami Krępsko i Szczytno. Z dróg niewiele było widać. Dopiero gdy przepłynięto wzdłuż brzegów, oceniono, że samych samochodów jest około tysiąca. Głównie z Warszawy, Łodzi i z NRD. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73076)
+Do lata 1973 roku nikt nie wiedział, ilu turystów biwakuje nad jeziorami Krępsko i Szczytno. Z dróg niewiele było widać. Dopiero gdy przepłynięto wzdłuż brzegów, oceniono, że samych samochodów jest około tysiąca. Głównie z Warszawy, Łodzi i z NRD. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73076)
 
-Nad wodą stały prowizoryczne pomosty i wędzarnie. Młode drzewka szły na opał. Setki aut myto w jeziorze. W wiejskich sklepach turyści wykupywali prawie cztery piąte konserw. Planowano motel, pola namiotowe i porządne kąpieliska. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73076) W 2010 roku sołtys powiedział krótko: „Mamy Jezioro Krępskie, ale nie mamy plaży”. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620)
+Nad wodą stały prowizoryczne pomosty i wędzarnie. Młode drzewka szły na opał. Setki aut myto w jeziorze. W wiejskich sklepach turyści wykupywali prawie cztery piąte konserw. Planowano motel, pola namiotowe i porządne kąpieliska. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73076) W 2010 roku sołtys powiedział krótko: „Mamy Jezioro Krępskie, ale nie mamy plaży”. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620)
+
+### Krępsk 22
+
+Gdzie dzwonić, kiedy zgaśnie światło? Od 26 listopada 1973 roku były na to w powiecie człuchowskim dwa numery telefonu: Człuchów 225 i Krępsk 22. Miały działać całą dobę. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73473) Kto odbierał w Krępsku, nie wiemy.
+
+### Autobusem do zerówki
+
+Od września 2000 roku najmłodsi uczniowie z Krępska, dzieci z zerówki, dojeżdżali do [Biskupnicy](https://adamzorib.github.io/biskupnica/). Gmina łączyła klasy, bo były małe i dużo kosztowały. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59933) Kiedy szkoła w Krępsku przestała działać, nie wiemy.
 
 ### Dzwon
 
-Latem 2001 roku w Krępsku poświęcono nowy dzwon. Podarowały go rodziny Korsanke i Poeplau, które mieszkały tu do końca wojny. Dzwon odlano w Gliwicach. Dwóch kierowców wiozło go stamtąd na zmianę przez całą noc. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
+Latem 2001 roku w Krępsku poświęcono nowy dzwon. Podarowały go rodziny Korsanke i Poeplau, które mieszkały tu do końca wojny. Dzwon odlano w Gliwicach. Dwóch kierowców wiozło go stamtąd na zmianę przez całą noc. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
 
-Na dzwonnicę złożyli się mieszkańcy Krępska, Stołczna i Dobojewa. Sami kopali i lali fundament. Zajęło to tydzień. Konstrukcję zespawał Czesław Skorup z Dobojewa. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
+Na dzwonnicę złożyli się mieszkańcy Krępska, Stołczna i Dobojewa. Sami kopali i lali fundament. Zajęło to tydzień. Konstrukcję zespawał Czesław Skorup z Dobojewa. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
 
-Na dzwonie jest napis „Pokój i wolność na zawsze”. „Będzie on dzwonił zarówno w dobrych, jak i złych chwilach”, powiedział Johannes Korsanke. „Mój ojciec się tutaj urodził”. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599) Od dnia, kiedy Jakub Korzanka poprosił o odpis przywileju, minęły 282 lata.
+Na dzwonie jest napis „Pokój i wolność na zawsze”. „Będzie on dzwonił zarówno w dobrych, jak i złych chwilach”, powiedział Johannes Korsanke. „Mój ojciec się tutaj urodził”. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599) Od dnia, kiedy Jakub Korzanka poprosił o odpis przywileju, minęły 282 lata.
 
 ![Droga przez wieś](assets/wies2008.webp)
 
-Na wieżyczce małego budynku widać bocianie gniazdo. Zdjęcie: geo573, CC BY 3.0, Wikimedia Commons, pomniejszone. [69](https://commons.wikimedia.org/wiki/File:We_wsi_Kr%C4%99psk_-_panoramio.jpg)
+Na wieżyczce małego budynku widać bocianie gniazdo. Zdjęcie: geo573, CC BY 3.0, Wikimedia Commons, pomniejszone. [70](https://commons.wikimedia.org/wiki/File:We_wsi_Kr%C4%99psk_-_panoramio.jpg)
+
+### Palmy w żurku i pasztecie
+
+W kwietniu 2006 roku do świetlicy w Krępsku przyjechały koła gospodyń z gminy Człuchów. Na stołach stanęły żurki, suflety i pasztety z zająca i dzika. Najważniejsze były jednak wielkanocne palmy. Jury nie umiało wybrać jednej, więc wybrało cztery: z [Dębnicy](https://adamzorib.github.io/debnica/), Jęcznik, [Wierzchowa](https://adamzorib.github.io/wierzchowo/) i [Polnicy](https://adamzorib.github.io/polnica/). [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578) Pod koniec 2007 roku gmina podała, że świetlica w Krępsku jest już po remoncie. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
+
+### „Na konie nikt nie przyjdzie”
+
+W 2007 roku mieszkał w Krępsku dawny akademicki mistrz kraju w skokach konnych przez przeszkody. Według gazety to on, dwadzieścia jeden lat wcześniej, wprowadził ten sport do powiatu. Najpierw poszedł z pomysłem do ratusza w Człuchowie. Usłyszał, że „na konie nikt nie przyjdzie”. Poparł go za to późniejszy wójt [Przechlewa](https://adamzorib.github.io/przechlewo/). Zawody w Przechlewie oglądały potem setki ludzi. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82256)
 
 ### Metr po metrze
 
-Kościół groził zawaleniem. Mieszkańcy sami zaczęli zrywać w środku odpadające tynki i zobaczyli, że dolne belki są spróchniałe. „Wymienialiśmy je z mieszkańcami metr po metrze”, opowiadał radny z Krępska. W październiku 2010 roku gmina dała 123 tysiące złotych na remont. Gont robili górale. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
+Kościół groził zawaleniem. Mieszkańcy sami zaczęli zrywać w środku odpadające tynki i zobaczyli, że dolne belki są spróchniałe. „Wymienialiśmy je z mieszkańcami metr po metrze”, opowiadał radny z Krępska. W październiku 2010 roku gmina dała 123 tysiące złotych na remont. Gont robili górale. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
 
-„To perełka naszej gminy”, powiedział wójt. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
+„To perełka naszej gminy”, powiedział wójt. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
 
 ### Dziś
 
-W 2010 roku w Krępsku mieszkało 180 osób. Więcej, bo 223, było w Kujankach, w dawnym Marienhofie. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620) [3](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173) „Krępsk był kiedyś w stu procentach rolniczą wioską, dziś gospodarstw jest raptem kilka”, mówił sołtys Zbigniew Kiedrowicz. W dni robocze przyjeżdżały cztery autobusy, w weekend żaden. Na tutejszych drogach sołtys stracił chyba ze trzy opony. Obie wsie miały latarnie, ale na kilometrze drogi między nimi było ciemno. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620) Oba grodziska i kościół są zabytkami. [8](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60) [1](https://pl.wikipedia.org/wiki/Kr%C4%99psk) Pod wsią dalej płynie strumień, którego nazwę pisarz komtura znał już w 1351 roku.
+W 2010 roku w Krępsku mieszkało 180 osób. Więcej, bo 223, było w Kujankach, w dawnym Marienhofie. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620) [3](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173) „Krępsk był kiedyś w stu procentach rolniczą wioską, dziś gospodarstw jest raptem kilka”, mówił sołtys Zbigniew Kiedrowicz. W dni robocze przyjeżdżały cztery autobusy, w weekend żaden. Na tutejszych drogach sołtys stracił chyba ze trzy opony. Obie wsie miały latarnie, ale na kilometrze drogi między nimi było ciemno. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620) Oba grodziska i kościół są zabytkami. [8](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60) [1](https://pl.wikipedia.org/wiki/Kr%C4%99psk) Pod wsią dalej płynie strumień, którego nazwę pisarz komtura znał już w 1351 roku.
 
-W wykazie zabytków gminy jest dawna szkoła z 1907 roku, dziś dom, i kilka domów z tamtych lat. Najstarszy, spod numeru 27, zbudowano w drugiej połowie XIX wieku. [77](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+W wykazie zabytków gminy jest dawna szkoła z 1907 roku, dziś dom, i kilka domów z tamtych lat. Najstarszy, spod numeru 27, zbudowano w drugiej połowie XIX wieku. [78](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 ## Kalendarium
 
@@ -428,9 +444,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **ok. 1750** — Staje dzisiejszy kościół. [31](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
 
-**2 IX 1757** — Hoffmann i Semrau biorą puste gospodarstwo. [74](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+**2 IX 1757** — Hoffmann i Semrau biorą puste gospodarstwo. [75](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
 
-**14 VI 1817** — Piorun zapala dom gospodarza Prilla. Najpewniej chodzi o nasz Krępsk. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KJASW5H5AX6TJJ3DYUQINVI3DIAZVCNW?issuepage=6)
+**14 VI 1817** — Piorun zapala dom gospodarza Prilla. Najpewniej chodzi o nasz Krępsk. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KJASW5H5AX6TJJ3DYUQINVI3DIAZVCNW?issuepage=6)
 
 **1823** — Szkoła w Kramsku, najpewniej naszym, zamawia kronikę Jana z Posilge. [21](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
@@ -438,13 +454,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 VIII 1844** — Prill ogłasza sprzedaż majątku. [24](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=610)
 
-**23 II 1846** — Porucznik Frost, najpewniej stąd, dyrektorem w towarzystwie ubezpieczeń. [100](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167)
+**23 II 1846** — Porucznik Frost, najpewniej stąd, dyrektorem w towarzystwie ubezpieczeń. [101](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167)
 
-**1848** — Prośba Krępska i Gwieździna w sprawie kolei. [89](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319)
+**1848** — Prośba Krępska i Gwieździna w sprawie kolei. [90](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319)
 
 **1866** — Franz Schütt ranny na wojnie z Austrią. [26](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=174)
 
-**IV 1870** — Lista zapisów na udziały w kolei. Są na niej cztery osoby z Krępska i Peterhofu. [99](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
+**IV 1870** — Lista zapisów na udziały w kolei. Są na niej cztery osoby z Krępska i Peterhofu. [100](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
 **IX 1886** — W jeziorze tonie córka gospodarza Sporsa. [30](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_215_139724)
 
@@ -454,59 +470,67 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1892** — Tyfus od wody ze strumienia. [36](https://www.digitale-sammlungen.de/de/view/bsb12039332?page=104)
 
-**12 VI 1894** — Termin sprzedaży ziemi przy młynie, w kawałkach. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_131_246903/page/n6)
+**12 VI 1894** — Termin sprzedaży ziemi przy młynie, w kawałkach. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_131_246903/page/n6)
 
 **1895** — 713 mieszkańców, najwięcej w spisach. [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
-**V 1895** — Gazeta pisze o wystawie zwierząt i ulach z Peterhofu. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5)
+**V 1895** — Gazeta pisze o wystawie zwierząt i ulach z Peterhofu. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5)
 
 **27 I 1897** — Przypadkowy strzał zabija Martina Hinza. [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77446028)
 
-**9 VI 1898** — Znika oswojone prosię, a z nim zaczyna się proces. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
+**9 VI 1898** — Znika oswojone prosię, a z nim zaczyna się proces. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
 
-**VII 1898** — Siewert, 76 lat, sprzedaje ziemię i młyn. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_157_259213/page/n7)
+**VII 1898** — Siewert, 76 lat, sprzedaje ziemię i młyn. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_157_259213/page/n7)
 
 **IX 1898** — Gazety piszą o rodzinie sołtysów. [41](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72276892)
 
 **VIII 1900** — Wypadek przy pieczeniu jabłek. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_197_260873)
 
-**XII 1900** — Rozmowy o wykupie prawa do połowu. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4)
+**XII 1900** — Rozmowy o wykupie prawa do połowu. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4)
 
 **II 1901** — Franz Korsanke zeznaje w Chojnicach. [44](https://www.digitale-sammlungen.de/de/view/bsb12070605?page=161)
 
-**V 1903** — Złoże wapna przy młynie. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_113_164300/page/n4)
+**V 1903** — Złoże wapna przy młynie. [92](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_113_164300/page/n4)
 
-**23 XII 1909** — Dwaj robotnicy ratują Franza Korsanke z jeziora. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_088_165113/page/n6)
+**23 XII 1909** — Dwaj robotnicy ratują Franza Korsanke z jeziora. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_088_165113/page/n6)
 
 **IX 1914** — Franz Wollenberg zaginiony na wojnie. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069242)
 
-**1914–1919** — Listy strat z wojny. Przy 20 nazwiskach słowo „nie żyje”. [98](https://doi.org/10.5281/zenodo.18330751)
+**1914–1919** — Listy strat z wojny. Przy 20 nazwiskach słowo „nie żyje”. [99](https://doi.org/10.5281/zenodo.18330751)
 
-**I 1919** — Robotnik rolny z Krępska na liście kandydatów. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77601452/page/n4)
+**I 1919** — Robotnik rolny z Krępska na liście kandydatów. [106](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77601452/page/n4)
 
-**27 VIII 1920** — Statut spółdzielni elektrycznej. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45)
+**27 VIII 1920** — Statut spółdzielni elektrycznej. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45)
 
 **1927** — Szkoła ma 116 uczniów. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
 
-**VII 1930** — Piorun zabija gospodarza przy żniwach. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZGA4IWUJB64XHXELWGAWCZACLHQMORW?issuepage=6)
+**VII 1930** — Piorun zabija gospodarza przy żniwach. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZGA4IWUJB64XHXELWGAWCZACLHQMORW?issuepage=6)
 
-**4 XI 1938** — Spółdzielnia elektryczna zostaje rozwiązana. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTSMO455FVLFUKWKH3BNOWK2LKS6INPV?issuepage=17)
+**4 XI 1938** — Spółdzielnia elektryczna zostaje rozwiązana. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTSMO455FVLFUKWKH3BNOWK2LKS6INPV?issuepage=17)
 
-**18 X 1945** — Mężczyzna spod Magdeburga szuka przez gazetę żony i czworga dzieci. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CXOTMQGZEYZMY3RJXO75NXSWHLFGQAI4?issuepage=6)
+**18 X 1945** — Mężczyzna spod Magdeburga szuka przez gazetę żony i czworga dzieci. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CXOTMQGZEYZMY3RJXO75NXSWHLFGQAI4?issuepage=6)
 
 **14 IX 1947** — 54 rodziny we wsi, 9 w majątku. [57](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**1966–1967** — Baza opasu bydła, wizyta wicepremiera. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66732) [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66710)
+**1954** — Krępsk w gromadzie Stołczno. [115](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+**1966–1967** — Baza opasu bydła, wizyta wicepremiera. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66732) [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66710)
 
 **X 1970** — Komisja szuka świadków egzekucji. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70626)
 
-**19 IV 1971** — Umiera Bogumiła Gierszewska. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71006)
+**19 IV 1971** — Umiera Bogumiła Gierszewska. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71006)
 
-**lato 1973** — Tysiąc samochodów nad jeziorami. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73076)
+**lato 1973** — Tysiąc samochodów nad jeziorami. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73076)
 
-**VII 2001** — Poświęcenie dzwonu. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
+**26 XI 1973** — Awarie prądu można zgłaszać pod numer Krępsk 22. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73473)
 
-**X 2010** — Pieniądze na remont kościoła. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
+**IX 2000** — Zerówka z Krępska dojeżdża do Biskupnicy. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59933)
+
+**VII 2001** — Poświęcenie dzwonu. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
+
+**IV 2006** — Konkurs wielkanocnych palm w świetlicy. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578)
+
+**X 2010** — Pieniądze na remont kościoła. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
 
 ## Liczby, nazwy, osoby
 
@@ -518,20 +542,20 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1846 | 360 | 47 domów. [25](https://www.digitale-sammlungen.de/de/view/bsb11121974?page=827) |
 | przed 1867 | 630 | Druk z 1868 roku. 65 domów. 480 katolików, 137 ewangelików. W młynie osobno 15 osób. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n219/mode/1up) |
-| 1867 | 693 | Spis powszechny. [70](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
-| 1871 | 677 | 73 domy. 537 katolików, 134 ewangelików, 6 Żydów. [70](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1867 | 693 | Spis powszechny. [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 677 | 73 domy. 537 katolików, 134 ewangelików, 6 Żydów. [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 672 | 77 domów. 535 katolików, 130 ewangelików, 7 Żydów. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
 | 1895 | 713 | 74 domy. 552 katolików, 161 ewangelików. [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 655 | 85 domów. 530 katolików, 125 ewangelików. [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 636 | 84 domy. 481 katolików, 152 ewangelików, 3 Żydów. [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
-| 1925 | 710 | Spis powszechny. Cała gmina. [72](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1933 | 601 | Spis powszechny. Cała gmina. [72](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 537 | Spis powszechny. Cała gmina. [72](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1925 | 710 | Spis powszechny. Cała gmina. [73](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 601 | Spis powszechny. Cała gmina. [73](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 537 | Spis powszechny. Cała gmina. [73](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1947 | 63 rodziny | We wsi 54, w majątku państwowym 9. [57](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) |
-| 2002 | 395 | Spis powszechny, najpewniej razem z Kujankami. [73](https://www.polskawliczbach.pl/wies_Krepsk) |
-| 2010 | 180 | Sam Krępsk, według sołtysa. W Kujankach 223. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620) |
-| 2021 | 389 | Spis powszechny, najpewniej razem z Kujankami. [73](https://www.polskawliczbach.pl/wies_Krepsk) |
-| 2025 | 184 | Sam Krępsk. Kujanki osobno: 199. Zameldowani na stałe, dane gminy. [78](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
+| 2002 | 395 | Spis powszechny, najpewniej razem z Kujankami. [74](https://www.polskawliczbach.pl/wies_Krepsk) |
+| 2010 | 180 | Sam Krępsk, według sołtysa. W Kujankach 223. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620) |
+| 2021 | 389 | Spis powszechny, najpewniej razem z Kujankami. [74](https://www.polskawliczbach.pl/wies_Krepsk) |
+| 2025 | 184 | Sam Krępsk. Kujanki osobno: 199. Zameldowani na stałe, dane gminy. [79](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
@@ -571,7 +595,7 @@ W niemieckich wykazach szukaj zestawu *Kramsk, Kreis Schlochau*. Uwaga: Kramske
 
 Urząd stanu cywilnego był w Stołcznie, po niemiecku Stolzenfelde. Katolicy mieli własny kościół, przez długi czas jako filię Gwieździna, po niemiecku Förstenau. W spisie z 1910 roku Krępsk jest już osobną parafią. Szukaj więc w obu miejscach. Ewangelicy należeli w 1910 roku do parafii w Olszanowie (Elsenau) i Człuchowie (Schlochau). [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [18](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [75](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [76](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -587,7 +611,7 @@ Wieś przy skrzyżowaniu dwóch dróg. [52](http://maps.mapywig.org/m/German_map
 
 ### Jezioro Krępsko (Kramsker See)
 
-W 1973 roku stało nad jeziorami około tysiąca samochodów turystów. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73076)
+W 1973 roku stało nad jeziorami około tysiąca samochodów turystów. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73076)
 
 ### Grodzisko na półwyspie (Burgwall)
 
@@ -641,7 +665,7 @@ Dwa krzyżyki przy rozstaju dróg na północ od wsi. [52](http://maps.mapywig.o
 
 ### Kościół (Kirche)
 
-Stoi tuż przy skrzyżowaniu. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Belki wymieniali tu sami mieszkańcy. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
+Stoi tuż przy skrzyżowaniu. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Belki wymieniali tu sami mieszkańcy. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
 
 ### Strumień Zillnitz (Zillnitz-Fließ)
 
@@ -663,9 +687,9 @@ Sam koniec półwyspu, z wodą po trzech stronach. [5](https://www.digitale-sam
 
 Krępsk, bis 1945 Kramsk, wird um 1344 zuerst erwähnt. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1351 erhielt der Müller Bernhard die Erlaubnis, eine Mühle „super tribus rivulis“ zu bauen. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1382 verlieh Komtur Konrad von Wallenrode dem Schulzen Claws Vyrchow sieben Hufen. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-1719 baten die Schulzen Jakub Korzanka und Paweł Knut um eine Abschrift dieser verbrannten Handfeste. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Die Familie Korsanke lebte bis zum Kriegsende im Dorf. 2001 stifteten die Familien Korsanke und Poeplau eine neue Glocke. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
+1719 baten die Schulzen Jakub Korzanka und Paweł Knut um eine Abschrift dieser verbrannten Handfeste. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Die Familie Korsanke lebte bis zum Kriegsende im Dorf. 2001 stifteten die Familien Korsanke und Poeplau eine neue Glocke. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
 
-Einwohner: 677 im Jahr 1871, 672 im Jahr 1885, 713 im Jahr 1895, 636 im Jahr 1910. [70](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+Einwohner: 677 im Jahr 1871, 672 im Jahr 1885, 713 im Jahr 1895, 636 im Jahr 1910. [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 Zur Familienforschung: Standesamt Stolzenfelde, katholische Filialkirche Kramsk (Pfarrei Förstenau), evangelisch Elsenau und Schlochau. [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [18](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) Nicht verwechseln mit Kramske, Kreis Deutsch Krone.
 
@@ -844,173 +868,197 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 57. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    S. 237, tabela 1 (stan na 14 IX 1947): Krępsk, 53 i 1 rodzina; Krępsk PNZ, 6 i 3. S. 245: Krępsk wśród owalnic. — Odczyt ze skanu · XII 2026
 
-58. [Dziennik pocztowy, 1948](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0) · PL  
+58. [S. Żurawski, Podziały administracyjne Ziemi Człuchowskiej w latach 1945–1976, 1993](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf) · PL  
+   S. 155–162: gminy i gromady powiatu. — Opracowanie wtórne · odczyt XII 2026
+
+59. [Dziennik pocztowy, 1948](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0) · PL  
    Agencja pocztowa Krępsk od 1 I 1948. — Tekst rozpoznany maszynowo · XII 2026
 
-59. [Głos Koszaliński, VIII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66710) · PL  
+60. [Głos Koszaliński, VIII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66710) · PL  
    Wicepremier Stefan Ignar w bazie opasu bydła w Krępsku. — Tekst rozpoznany maszynowo · XII 2026
 
-60. [Głos Koszaliński, 31 VIII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66732) · PL  
+61. [Głos Koszaliński, 31 VIII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66732) · PL  
    Baza opasu bydła w Krępsku, największa w województwie. — Tekst rozpoznany maszynowo · XII 2026
 
-61. [Głos Koszaliński, III 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70811) · PL  
+62. [Głos Koszaliński, III 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70811) · PL  
    Spłonął słomiany dach domu. — Tekst rozpoznany maszynowo · XII 2026
 
-62. [Głos Koszaliński, IV 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71006) · PL  
+63. [Głos Koszaliński, IV 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71006) · PL  
    Zmarła Bogumiła Gierszewska, kierowniczka szkoły w Krępsku (19 IV 1971). — Tekst rozpoznany maszynowo · XII 2026
 
-63. [Głos Koszaliński, VI 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) · PL  
+64. [Głos Koszaliński, VI 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) · PL  
    Opis wsi: owalnica, drewniane chaty, kościół ryglowy, grodzisko. — Tekst rozpoznany maszynowo · XII 2026
 
-64. [Głos Koszaliński, 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73076) · PL  
+65. [Głos Koszaliński, 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73076) · PL  
    Około 1000 samochodów turystów nad jeziorami. — Tekst rozpoznany maszynowo · XII 2026
 
-65. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 28, 13 VII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599) · PL  
+66. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 28, 13 VII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599) · PL  
    Poświęcenie dzwonu od rodzin Korsanke i Poeplau i nowej dzwonnicy. — Tekst rozpoznany maszynowo · XII 2026
 
-66. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2 IV 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620) · PL  
+67. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2 IV 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82620) · PL  
    „Sołectwo pod lupą”: rozmowa z sołtysem, liczba mieszkańców, bolączki. — Tekst rozpoznany maszynowo · XII 2026
 
-67. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 X 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650) · PL  
+68. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 X 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650) · PL  
    Remont kościoła: 123 tys. zł z gminy, spróchniałe belki, górale robią gont. — Tekst rozpoznany maszynowo · XII 2026
 
-68. [Kościół św. Jakuba w Krępsku, fotografia, 20 VII 2007](https://commons.wikimedia.org/wiki/File:Saint_James_church_in_Kr%C4%99psk,_Poland.jpg) · PL  
+69. [Kościół św. Jakuba w Krępsku, fotografia, 20 VII 2007](https://commons.wikimedia.org/wiki/File:Saint_James_church_in_Kr%C4%99psk,_Poland.jpg) · PL  
    Autor: Gdaniec, licencja CC BY-SA 3.0. — Sprawdzono ze źródłem · XII 2026
 
-69. [We wsi Krępsk, fotografia, 3 V 2008](https://commons.wikimedia.org/wiki/File:We_wsi_Kr%C4%99psk_-_panoramio.jpg) · PL  
+70. [We wsi Krępsk, fotografia, 3 V 2008](https://commons.wikimedia.org/wiki/File:We_wsi_Kr%C4%99psk_-_panoramio.jpg) · PL  
    Autor: geo573, licencja CC BY 3.0. — Sprawdzono ze źródłem · XII 2026
 
-70. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+71. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
    S. 484–485, nr 50 „Kramsk”: 677 osób, 73 domy, 134 ewangelików, 537 katolików, 6 Żydów; w 1867 roku 693 osoby. — Sprawdzono na skanie · XII 2026
 
-71. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+72. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk z 1945 roku: miejscowości i dni ich zajęcia. — Tekst rozpoznany maszynowo · XII 2026
 
-72. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+73. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Kramsk: 1925: 710, 1933: 601, 1939: 537. — Sprawdzono ze źródłem · XII 2026
 
-73. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Krepsk) · PL  
+74. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Krepsk) · PL  
    Mieszkańcy w spisach powszechnych: 395 w 2002 roku i 389 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-74. [Konstanty Kościński, Człuchów. Obrazek historyczno-statystyczny z przeszłości Pomorza, Roczniki Towarzystwa Naukowego w Toruniu 14, 1907](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) · PL  
+75. [Konstanty Kościński, Człuchów. Obrazek historyczno-statystyczny z przeszłości Pomorza, Roczniki Towarzystwa Naukowego w Toruniu 14, 1907](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) · PL  
    S. 137–138: ziemi w Dębnicy (1742) i Krępsku (1757) nie wolno oddać szlachcie ani duchownym. — Tekst rozpoznany maszynowo · XII 2026
 
-75. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+76. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-76. [A. S. Zawjałow, T. J. Kaladin, radzieckie studium o walkach na Pomorzu, Moskwa 1960](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · RU  
+77. [A. S. Zawjałow, T. J. Kaladin, radzieckie studium o walkach na Pomorzu, Moskwa 1960](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · RU  
    S. 117–118: 25 lutego 1945 roku wieczorem wojska 19. armii na linii, na której wymieniono Kramsk. — Przeczytane po rosyjsku · XII 2026
 
-77. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
+78. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
    Wykaz starych domów, cmentarzy i parków oraz 630 stanowisk archeologicznych w całej gminie. Skan, liczby stanowisk policzyliśmy sami. — Sprawdzono ze źródłem · XII 2026
 
-78. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
+79. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
-79. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1834](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n22) · DE  
+80. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1834](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n22) · DE  
    S. 23: spis wszystkich uczniów gimnazjum, 1834. — Odczyt ze skanu · XII 2026
 
-80. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1858](https://archive.org/details/kpbc.umk.pl.552_konitz_jahresberichtuber_1858_001_211496/page/n42) · DE  
+81. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1858](https://archive.org/details/kpbc.umk.pl.552_konitz_jahresberichtuber_1858_001_211496/page/n42) · DE  
    S. 19: maturzyści z 1858 roku. — Odczyt ze skanu · XII 2026
 
-81. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1866](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n33) · DE  
+82. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1866](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n33) · DE  
    S. 34: spis dawnych maturzystów z zawodami. — Odczyt ze skanu · XII 2026
 
-82. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1907](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21) · DE  
+83. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1907](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21) · DE  
    S. 22: maturzyści, marzec 1907. — Odczyt ze skanu · XII 2026
 
-83. [Program gimnazjum w Szczecinku (Neustettin), 1913](https://archive.org/details/kpbc.umk.pl.1695_Neustettin_programm_1913_001_236851/page/n34) · DE  
+84. [Program gimnazjum w Szczecinku (Neustettin), 1913](https://archive.org/details/kpbc.umk.pl.1695_Neustettin_programm_1913_001_236851/page/n34) · DE  
    S. 35: maturzyści, jesień 1913 (dokończenie tabeli). — Odczyt ze skanu · XII 2026
 
-84. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) · DE  
+85. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) · DE  
    S. 89: 19 i 20 VIII 1887: Kramsker See i staw młyński. — Odczyt ze skanu · XII 2026
 
-85. [Praetorius, spis roślin okolic Chojnic, program gimnazjum w Chojnicach (Konitz), 1889](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3) · DE  
+86. [Praetorius, spis roślin okolic Chojnic, program gimnazjum w Chojnicach (Konitz), 1889](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3) · DE  
    Wstęp: Caspary w 1887 roku zbadał wody powiatu człuchowskiego; 18 września zginął nagle w wypadku. — Odczyt ze skanu · XII 2026
 
-86. [„Die Presse” (Toruń), nr 88, 16 kwietnia 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_088_165113/page/n6) · DE  
+87. [„Die Presse” (Toruń), nr 88, 16 kwietnia 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_088_165113/page/n6) · DE  
    Nagrody po 20 marek dla Johanna Konitzera i Adolfa Schuchta za uratowanie Franza Korsanke z jeziora 23 grudnia 1909 roku. — Odczyt ze skanu · XII 2026
 
-87. [„Die Presse” (Toruń), nr 206, wrzesień 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_206_168452/page/n5) · DE  
+88. [„Die Presse” (Toruń), nr 206, wrzesień 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_206_168452/page/n5) · DE  
    Dzierżawca połowów Korsanke wyłowił pięciometrową łódź z jednego pnia dębu. — Odczyt ze skanu · XII 2026
 
-88. [„Thorner Zeitung”, nr 252, 27 października 1898, s. 2](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1) · DE  
+89. [„Thorner Zeitung”, nr 252, 27 października 1898, s. 2](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1) · DE  
    Proces o oswojone prosię, które rybaczka z Krępska kupiła na targu w Człuchowie. — Odczyt ze skanu · XII 2026
 
-89. [Verhandlungen der Versammlung zur Vereinbarung der Preußischen Staats-Verfassung, t. 2, 1848, s. 313, nr 9116](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319) · DE  
+90. [Verhandlungen der Versammlung zur Vereinbarung der Preußischen Staats-Verfassung, t. 2, 1848, s. 313, nr 9116](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319) · DE  
    Wykaz petycji: Gwieździn i Krępsk piszą w sprawie przebiegu Kolei Wschodniej. — Odczyt ze skanu · XII 2026
 
-90. [„Der Gesellige”, nr 299, 22 grudnia 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4) · DE  
+91. [„Der Gesellige”, nr 299, 22 grudnia 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4) · DE  
    Wykup prawa do połowu na Szczytnie i Jeziorze Krępskim. Niżej wiadomość o przesłuchaniu Korsankego w sprawie Lewego. — Odczyt ze skanu · XII 2026
 
-91. [„Thorner Presse”, nr 113, 15 maja 1903, dodatek](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_113_164300/page/n4) · DE  
+92. [„Thorner Presse”, nr 113, 15 maja 1903, dodatek](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_113_164300/page/n4) · DE  
    Odkrycie złoża wapna na ziemi von Lieresa przy młynie Krępsk. — Odczyt ze skanu · XII 2026
 
-92. [„Tierärztliche Rundschau”, rocznik 25, 1919](https://archive.org/details/tierarztliche-rundschau-25.1919) · DE  
+93. [„Tierärztliche Rundschau”, rocznik 25, 1919](https://archive.org/details/tierarztliche-rundschau-25.1919) · DE  
    Doktorat Felixa Korsanke z Krępska o leczeniu świerzbu owiec gazem. — Tekst rozpoznany maszynowo · XII 2026
 
-93. [„Tierärztliche Rundschau”, rocznik 26, 1920, odpowiedź nr 236](https://archive.org/details/tierarztliche-rundschau-26.1920) · DE  
+94. [„Tierärztliche Rundschau”, rocznik 26, 1920, odpowiedź nr 236](https://archive.org/details/tierarztliche-rundschau-26.1920) · DE  
    Felix Korsanke opisuje betonowe komory do leczenia owiec, psów, kóz i cieląt. — Tekst rozpoznany maszynowo · XII 2026
 
-94. [„Chemisch-Technische Übersicht”, rocznik 50, 1926](https://archive.org/details/ctue-50/page/n183) · DE  
+95. [„Chemisch-Technische Übersicht”, rocznik 50, 1926](https://archive.org/details/ctue-50/page/n183) · DE  
    Patent nr 430446 Felixa Korsanke na surowicę przeciw nosówce psów, zgłoszony 7 sierpnia 1924 roku. — Tekst rozpoznany maszynowo · XII 2026
 
-95. [„Deutsche Tierärztliche Wochenschrift”, rocznik 22, 1914](https://archive.org/details/dtw-22/page/n271) · DE  
+96. [„Deutsche Tierärztliche Wochenschrift”, rocznik 22, 1914](https://archive.org/details/dtw-22/page/n271) · DE  
    Dr Paul Korsanke z Krępska zostaje asystentem berlińskiej kliniki. — Tekst rozpoznany maszynowo · XII 2026
 
-96. [G. Wilke, Krępsk, pow. Człuchów. Stanowisko 1, „Informator Archeologiczny. Badania” 6, 1972, s. 195–196](https://bazhum.muzhp.pl/media/texts/informator-archeologiczny-badania/1972-tom-6/informator_archeologiczny_badania-r1972-t6-s195-196.pdf) · PL  
+97. [G. Wilke, Krępsk, pow. Człuchów. Stanowisko 1, „Informator Archeologiczny. Badania” 6, 1972, s. 195–196](https://bazhum.muzhp.pl/media/texts/informator-archeologiczny-badania/1972-tom-6/informator_archeologiczny_badania-r1972-t6-s195-196.pdf) · PL  
    Wyniki pierwszego sezonu wykopalisk na grodzisku. — Opracowanie wtórne · odczyt XII 2026
 
-97. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
+98. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
    S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich Falk ze Stołczna, przewodniczący koła w Krępsku — Odczyt ze skanu · XII 2026
 
-98. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+99. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 110 wpisów z miejscem Kramsk, Kreis Schlochau, 91 różnych nazwisk z imieniem, 20 ze słowem „tot”. Także z przekręconą nazwą, na przykład Kramst. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
-99. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) · DE  
+100. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) · DE  
    S. 46, poz. 274–277: A. v. Zanthier, Gutsbesitzer, „Peterhoff, Abb. Kramsk”; F. Prill, Gutsbesitzer; M. Korsanke i F. v. Leszczynski, Freischulzen. Każdy 200 talarów. Podpisy zbierano po odezwie z listopada 1869 roku, listę poświadczono w Berlinie 14 kwietnia 1870 roku (s. 64) i w tym samym miesiącu oddano ministrowi (s. 26). Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
 
-100. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1846](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167) · DE  
+101. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1846](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167) · DE  
    Porucznik Frost, właściciel folwarku Kramsk, zatwierdzony 23 lutego jako dyrektor w towarzystwie ubezpieczeń od ognia. — Odczyt ze skanu · XII 2026
 
-101. [„Der Gesellige”, Grudziądz, nr 131, 8 czerwca 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_131_246903/page/n6) · DE  
+102. [„Der Gesellige”, Grudziądz, nr 131, 8 czerwca 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_131_246903/page/n6) · DE  
    Ogłoszenie Köppena: folwark Kramsk i młyn dzielone na gospodarstwa rentowe. — Odczyt ze skanu · XII 2026
 
-102. [„Der Gesellige”, Grudziądz, nr 101, 1 maja 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5) · DE  
+103. [„Der Gesellige”, Grudziądz, nr 101, 1 maja 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5) · DE  
    Zebranie rolników powiatu człuchowskiego: ule z Peterhofu na wystawę, waga dla Krępska. — Odczyt ze skanu · XII 2026
 
-103. [„Der Gesellige”, Grudziądz, nr 157, 8 lipca 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_157_259213/page/n7) · DE  
+104. [„Der Gesellige”, Grudziądz, nr 157, 8 lipca 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_157_259213/page/n7) · DE  
    C. Siewert z Kramska sprzedaje dwa majątki, jeden z młynem wodnym. — Odczyt ze skanu · XII 2026
 
-104. [„Der Gesellige”, Grudziądz, nr 141, 20 czerwca 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_141_260248/page/n6) · DE  
+105. [„Der Gesellige”, Grudziądz, nr 141, 20 czerwca 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_141_260248/page/n6) · DE  
    Ogłoszenie: von Lieres z młyna Krępsk kupuje młode kaczki. — Odczyt ze skanu · XII 2026
 
-105. [„Thorner Zeitung”, nr 19, dodatek, 23 stycznia 1919](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77601452/page/n4) · DE  
+106. [„Thorner Zeitung”, nr 19, dodatek, 23 stycznia 1919](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77601452/page/n4) · DE  
    Urzędowe listy kandydatów na wybory z 26 stycznia 1919. Na liście Behrendta na dziesiątym miejscu robotnik rolny z Kramska, powiat człuchowski. — Odczyt ze skanu · XII 2026
 
-106. [Wikipedia (de), spis członków pruskiego zgromadzenia konstytucyjnego 1919–1921](https://de.wikipedia.org/wiki/Mitglieder_der_verfassunggebenden_preu%C3%9Fischen_Landesversammlung) · DE  
+107. [Wikipedia (de), spis członków pruskiego zgromadzenia konstytucyjnego 1919–1921](https://de.wikipedia.org/wiki/Mitglieder_der_verfassunggebenden_preu%C3%9Fischen_Landesversammlung) · DE  
    Joseph Behrendt i Anton Sawatzki, obaj z partii Centrum. Innych kandydatów z listy Behrendta w spisie nie ma. — Opracowanie wtórne · odczyt XII 2026
 
-107. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 10 VII 1817](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KJASW5H5AX6TJJ3DYUQINVI3DIAZVCNW?issuepage=6) · DE  
+108. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 10 VII 1817](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KJASW5H5AX6TJJ3DYUQINVI3DIAZVCNW?issuepage=6) · DE  
    S. 6: burze w czerwcu 1817 roku, piorun w domu gospodarza Prilla w Kramsku. Powiatu gazeta nie podaje. — Odczyt ze skanu · XII 2026
 
-108. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 17 XI 1858](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OX6VH6UXQV6OJF2PQACMX3X3BMRDNWLI?issuepage=7) · DE  
+109. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 17 XI 1858](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OX6VH6UXQV6OJF2PQACMX3X3BMRDNWLI?issuepage=7) · DE  
    S. 7, ogłoszenie: młyn z tartakiem i lasem nad Brdą, wiadomość u Prilla w Krępsku. — Odczyt ze skanu · XII 2026
 
-109. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 4 IV 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45) · DE  
+110. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 4 IV 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45) · DE  
    S. 45, rejestr spółdzielni: spółdzielnia elektryczna w Krępsku, statut z 27 VIII 1920. — Odczyt ze skanu · XII 2026
 
-110. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 12 V 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VU5UN5CREA5AL44PLC3LZKPMCQ6MKYGN?issuepage=34) · DE  
+111. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 12 V 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VU5UN5CREA5AL44PLC3LZKPMCQ6MKYGN?issuepage=34) · DE  
    S. 34, rejestr spółdzielni: nowy statut z 9 IV 1921, odpowiedzialność 3000 marek za udział. — Odczyt ze skanu · XII 2026
 
-111. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 3 XII 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTSMO455FVLFUKWKH3BNOWK2LKS6INPV?issuepage=17) · DE  
+112. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 3 XII 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTSMO455FVLFUKWKH3BNOWK2LKS6INPV?issuepage=17) · DE  
    S. 17, rejestr spółdzielni: spółdzielnia elektryczna w Krępsku rozwiązana uchwałą z 4 XI 1938. — Odczyt ze skanu · XII 2026
 
-112. [Annaburger Zeitung, 31 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZGA4IWUJB64XHXELWGAWCZACLHQMORW?issuepage=6) · DE  
+113. [Annaburger Zeitung, 31 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZGA4IWUJB64XHXELWGAWCZACLHQMORW?issuepage=6) · DE  
    S. 6: gospodarz z Krępska zabity przez piorun przy żniwach. — Tekst rozpoznany maszynowo · XII 2026
 
-113. [Volksblatt (Halle), 18 X 1945](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CXOTMQGZEYZMY3RJXO75NXSWHLFGQAI4?issuepage=6) · DE  
+114. [Volksblatt (Halle), 18 X 1945](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CXOTMQGZEYZMY3RJXO75NXSWHLFGQAI4?issuepage=6) · DE  
    S. 6, dział poszukiwań: mężczyzna spod Magdeburga szuka żony i czworga dzieci, poczta Krępsk. — Tekst rozpoznany maszynowo · XII 2026
+
+115. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 27 XI 1954, nr 17, poz. 72](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) · PL  
+   Uchwała z 5 X 1954, § 3 pkt 5: gromada Stołczno z dotychczasowych gromad Stołczno, Krępsk i Pawłówko. — Tekst rozpoznany maszynowo · XII 2026
+
+116. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 1961, nr 14](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) · PL  
+   § 2: gromada Stołczno zniesiona, jej obszar włączony do gromady Chrząstowo. — Tekst rozpoznany maszynowo · XII 2026
+
+117. [Głos Koszaliński, 25 XI 1973, nr 329](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73473) · PL  
+   S. 8, ogłoszenie Rejonu Energetycznego Człuchów: dwa numery telefonów do zgłaszania awarii. — Tekst rozpoznany maszynowo · XII 2026
+
+118. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 6 X 2000, nr 40 (101)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59933) · PL  
+   S. 8: dzieci z zerówki w Krępsku dojeżdżają do Biskupnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+119. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 IV 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578) · PL  
+   S. 9, „Palmy w żurku i pasztecie”: konkurs kół gospodyń w świetlicy w Krępsku. — Tekst rozpoznany maszynowo · XII 2026
+
+120. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) · PL  
+   S. 18, strona gminy Człuchów: świetlica w Krępsku po remoncie. — Tekst rozpoznany maszynowo · XII 2026
+
+121. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 VIII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82256) · PL  
+   S. 14: skąd się wzięły zawody konne w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
