@@ -274,7 +274,7 @@ W sierpniu 1900 roku wdowy Kolacki nie było w domu. Jej pięcioletni syn i 
 
 ### Stare prawo na sprzedaż
 
-W 1382 roku sołtys Krępska dostał prawo do łowienia ryb. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Ponad pięćset lat później dwaj wolni sołtysi z Krępska wciąż mogli łowić w jeziorach Szczytno i Krępskim. Takie samo prawo miały młyny w Krępsku i [Rzeczenicy](https://adamzorib.github.io/rzeczenica/), proboszcz z Gwieździna, piętnastu gospodarzy i dwa majątki. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4)
+W 1382 roku sołtys Krępska dostał prawo do łowienia ryb. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Ponad pięćset lat później dwaj wolni sołtysi z Krępska wciąż mogli łowić w jeziorach Szczytno i Krępskim. Takie samo prawo miały młyny w Krępsku i Rzeczenicy, proboszcz z Gwieździna, piętnastu gospodarzy i dwa majątki. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4)
 
 W grudniu 1900 roku urzędnicy spotkali się z nimi w [Gwieździnie](https://adamzorib.github.io/gwiezdzin/#rybolowstwo). Stare prawo miało zniknąć za pieniądze. Tamtejszym gospodarzom proponowano od 450 do 2100 marek, zależnie od wielkości ziemi. Kilku uznało, że to za mało, i chciało iść do sądu. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4) Ile proponowano sołtysom z Krępska, gazeta nie podała.
 
@@ -302,7 +302,7 @@ Korsanke działał też w [Gwieździnie](https://adamzorib.github.io/gwiezdzin/)
 
 ### Pan Ostrowitzki
 
-W 1887 roku do szkoły chodziło 141 dzieci. Uczyli je Johann Ostrowitzki, katolik, i Leopold Taube, ewangelik. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Ostrowitzkiego gazeta wymienia jeszcze w 1910 roku. [47](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_203_165330) Najwięcej ludzi we wsi naliczono w 1895 roku, 713. [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+W 1887 roku do szkoły chodziło 141 dzieci. Uczyli je Johann Ostrowitzki, katolik, i Leopold Taube, ewangelik. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) W styczniu 1889 roku nauczyciel Ostrowitzki został zastępcą przewodniczącego w małym związku rolników z Krępska, [Rzeczenicy](https://adamzorib.github.io/rzeczenica/#zwiazki1889) i Gwieździna. Rolnicy mieli razem kupować ziarno do siewu i sztuczne nawozy. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Ostrowitzkiego gazeta wymienia jeszcze w 1910 roku. [47](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_203_165330) Najwięcej ludzi we wsi naliczono w 1895 roku, 713. [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 ### Lekarz od zwierząt
 
@@ -391,6 +391,10 @@ Nie znaleźliśmy też żadnej relacji o tym, jak w 1945 roku do wsi wszedł 
 18 października 1945 roku gazeta w Halle wydrukowała ogłoszenie. Mężczyzna, który mieszkał wtedy pod Magdeburgiem, szukał żony i czworga dzieci. Podał ich ostatni adres: młyn pod [Pawłówkiem](https://adamzorib.github.io/pawlowko/), poczta Krępsk. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CXOTMQGZEYZMY3RJXO75NXSWHLFGQAI4?issuepage=6) Czy się odnaleźli, nie wiemy.
 
 ## Od 1945 · „Pokój i wolność na zawsze”
+
+### Młyn w „Kramku”
+
+W marcu 1947 roku dziennik urzędowy ze Szczecina wydrukował wykaz przedsiębiorstw, które przechodziły na własność państwa. Jest tam młyn wodny Brunona Feskego w miejscowości „Kramek”. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) To najpewniej Kramsk, czyli niemiecka nazwa Krępska. Do kiedy młyn pracował, nie wiemy.
 
 ### Nowi gospodarze
 
@@ -555,6 +559,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **4 XI 1938** — Spółdzielnia elektryczna zostaje rozwiązana. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTSMO455FVLFUKWKH3BNOWK2LKS6INPV?issuepage=17)
 
 **18 X 1945** — Mężczyzna spod Magdeburga szuka przez gazetę żony i czworga dzieci. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CXOTMQGZEYZMY3RJXO75NXSWHLFGQAI4?issuepage=6)
+
+**15 III 1947** — Młyn wodny, najpewniej z Krępska, na wykazie przedsiębiorstw, które przejmuje państwo. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
 
 **14 IX 1947** — 54 rodziny we wsi, 9 w majątku. [57](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -1140,6 +1146,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 131. [Hamburger Fremdenblatt, wydanie wieczorne, 22 I 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/63A7MN7A3POSVCZPOEXWZWQFKH2XKDFP?issuepage=18) · DE  
    S. 18: „Eine mutige Tat”, podoficer Rook z Krępska i niewybuch. To samo wydrukowało wtedy kilkanaście innych gazet — Odczyt ze skanu · XII 2026
+
+132. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
+   Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4155: młyn wodny, „Kramek, pow. Człuchów”, Feske Bruno. — Odczyt ze skanu · XII 2026
+
+133. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. Zastępcą przewodniczącego związku Rzeczenicy, Gwieździna i Krępska jest nauczyciel Ostrowitzki. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
