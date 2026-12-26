@@ -32,7 +32,7 @@ W 1972 roku na półwyspie kopali archeolodzy z Torunia. Za wałem znaleźli 
 
 ### Wieś, która się przeniosła
 
-Około 1344 roku opisano granicę [Pawłówka](https://adamzorib.github.io/pawlowko/). Biegła od „dawnego miejsca wsi Krępsk”. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Krępsk leżał więc wcześniej gdzie indziej. Miał też już wtedy stary młyn. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Około 1344 roku opisano granicę Pawłówka. Biegła od „dawnego miejsca wsi Krępsk”. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Krępsk leżał więc wcześniej gdzie indziej. Miał też już wtedy stary młyn. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Ten młyn wzięli Myrusch i Nedan. Oddali za niego pięćdziesiąt barci, czyli dziupli z dzikimi pszczołami. Inne barcie im zostały. Dokument podkreśla, że nikt ich nie zmuszał. Czynsz mieli dalej płacić jak dawniej, miodowy. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -126,6 +126,16 @@ Kościół w Krępsku trzy lata przed remontem dachu. Zdjęcie: Gdaniec, CC BY-
 
 Jasny pas to miejsce, w którym złożono mapę. [19](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
+### Piorun u Prilla
+
+W czerwcu 1817 roku nad Prusami przechodziły burze. 14 czerwca spadł grad wielki jak orzechy włoskie, a w Krępsku piorun zapalił dom gospodarza Prilla. Spłonął dom i zagroda sąsiada. Prilla piorun poranił na plecach, brzuchu i udach, tak że bano się o jego życie. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KJASW5H5AX6TJJ3DYUQINVI3DIAZVCNW?issuepage=6)
+
+![„In dem Dorfe Kramsk”](assets/u_piorun1817.webp)
+
+Berlińska gazeta z 10 lipca 1817 roku. Kramsk to najpewniej nasz Krępsk. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KJASW5H5AX6TJJ3DYUQINVI3DIAZVCNW?issuepage=6)
+
+Gazeta z Berlina nie podała powiatu, a o burzy pisze przy okolicach Świecia. Zaraz potem wspomina jednak Kamień Krajeński. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KJASW5H5AX6TJJ3DYUQINVI3DIAZVCNW?issuepage=6) Prillowie są też znani z Krępska z późniejszych lat. [24](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=610) Najpewniej więc to nasza wieś. Czy gospodarz przeżył, nie wiemy.
+
 ### Szkoła na liście
 
 W 1823 roku wydano drukiem średniowieczną kronikę Jana z Posilge, o Krzyżakach i ich wojnach. Na liście zamawiających są urzędnicy, księża i jeden wpis, który zaskakuje: „Szkoła wiejska w Kramsku”. [21](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) Lista nie podaje powiatu, ale to najpewniej nasza wieś.
@@ -163,6 +173,10 @@ W 1848 roku w Berlinie obradowało zgromadzenie, które miało ułożyć kons
 Wpis w wykazie próśb do zgromadzenia w Berlinie: gminy Gwieździn (Forstenau) i Krępsk (Kramsk) w sprawie Kolei Wschodniej. [89](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319)
 
 Samego listu nie znamy. Wsie najpewniej chciały mieć tory blisko siebie.
+
+### Młyn nad Brdą
+
+W listopadzie 1858 roku gazeta z Berlina wydrukowała ogłoszenie o sprzedaży dużego majątku nad Brdą. Po szczegóły odsyłała do Prilla z Krępska. Były tam młyn, tartak i 1340 mórg, z tego ponad pięćset lasu. Drewno można było spławiać rzeką. Cena: 26 tysięcy talarów. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OX6VH6UXQV6OJF2PQACMX3X3BMRDNWLI?issuepage=7) Który to majątek i czy należał do Prilla, ogłoszenie nie mówi.
 
 ### Kanonier Schütt
 
@@ -312,6 +326,12 @@ Weterynarzem był też Felix Korsanke z Krępska, najpewniej z tej samej rodzi
 
 Berlińska firma zbudowała według jego wskazówek podwójne komory z betonu. Wchodziły do nich owce, psy, kozy i cielęta. Głowę trzeba było leczyć osobno. Psów nie wolno było przywiązywać. „Stoją wtedy zupełnie spokojnie”, pisał. [93](https://archive.org/details/tierarztliche-rundschau-26.1920) W 1924 roku, już we Frankfurcie nad Odrą, zgłosił patent na lek przeciw nosówce, groźnej chorobie psów. [94](https://archive.org/details/ctue-50/page/n183)
 
+### Prąd
+
+W sierpniu 1920 roku w Krępsku powstała spółdzielnia elektryczna. Miała kupować prąd od elektrowni z Białogardu i sama zbudować sieć we wsi. W zarządzie byli Franz Korsanke i Emil Kietzmann. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45) Za udział odpowiadało się sumą stu marek. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45)
+
+Wiosną 1921 roku uchwalono nowy statut. Teraz było to już trzy tysiące marek, a do zarządu wszedł gospodarz Johannes Hinz. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VU5UN5CREA5AL44PLC3LZKPMCQ6MKYGN?issuepage=34) Kiedy zapaliły się pierwsze lampy, nie wiemy. 4 listopada 1938 roku spółdzielnię rozwiązano. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTSMO455FVLFUKWKH3BNOWK2LKS6INPV?issuepage=17) Książka adresowa z 1939 roku jeszcze ją wymienia. [53](https://archive.org/details/PommerschesAdressbuecher)
+
 ### Jedna szkoła dla wszystkich
 
 W 1927 roku do szkoły w Krępsku chodziło 116 dzieci, katolickich i ewangelickich razem. Uczyło je troje nauczycieli. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up) Rok później można już było zadzwonić stąd do Polski. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74340564) Granica biegła wtedy niedaleko, za Człuchowem. Pszczelarze mieli własne koło. W 1925 roku kierował nim Falk, pracownik poczty, który mieszkał w [Stołcznie](https://adamzorib.github.io/stolczno/). [97](https://archive.org/details/mab-15/page/n72)
@@ -320,9 +340,13 @@ W 1927 roku do szkoły w Krępsku chodziło 116 dzieci, katolickich i ewange
 
 Krępsk jest w wierszu 215. Wiersz niżej to inna wieś, Kramske koło Wałcza. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
 
+### Burza przy żniwach
+
+W lipcu 1930 roku podczas żniw nadeszła krótka burza. Na polu piorun zabił gospodarza z Krępska. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZGA4IWUJB64XHXELWGAWCZACLHQMORW?issuepage=6)
+
 ### Grabarz dzwoni
 
-W 1942 roku na cmentarzu ewangelickim wisiały dwa dzwony. Dzwonił grabarz. [55](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108) Pod numerem 44 można było dodzwonić się do położnej, pani Klonski. [54](https://archive.org/details/rtb-1-aach-berlichingen) Prąd wieś kupowała przez własną spółdzielnię. [53](https://archive.org/details/PommerschesAdressbuecher)
+W 1942 roku na cmentarzu ewangelickim wisiały dwa dzwony. Dzwonił grabarz. [55](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108) Pod numerem 44 można było dodzwonić się do położnej, pani Klonski. [54](https://archive.org/details/rtb-1-aach-berlichingen) Własnej spółdzielni od prądu już nie było, rozwiązano ją w 1938 roku. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTSMO455FVLFUKWKH3BNOWK2LKS6INPV?issuepage=17)
 
 ### Zbrodnia na robotnikach
 
@@ -331,6 +355,10 @@ W czasie wojny w okolicy pracowali Polacy przywiezieni do przymusowej pracy. W
 Komunikat wymienia jednego zabitego, Władysława Wojtczyka. Nie mówi, w której miejscowości zginął. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70626) Czy śledztwo coś wyjaśniło, nie wiemy.
 
 Nie znaleźliśmy też żadnej relacji o tym, jak w 1945 roku do wsi wszedł front. Radzieckie studium z 1960 roku podaje, że piechota doszła na linię Krępska 25 lutego wieczorem. [76](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Sąsiednie wsie, Gwieździn, Pawłówko i Grodzisko, zajęto 26 lutego. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
+### „Szukam mojej żony”
+
+18 października 1945 roku gazeta w Halle wydrukowała ogłoszenie. Mężczyzna, który mieszkał wtedy pod Magdeburgiem, szukał żony i czworga dzieci. Podał ich ostatni adres: młyn pod [Pawłówkiem](https://adamzorib.github.io/pawlowko/), poczta Krępsk. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CXOTMQGZEYZMY3RJXO75NXSWHLFGQAI4?issuepage=6) Czy się odnaleźli, nie wiemy.
 
 ## Od 1945 · „Pokój i wolność na zawsze”
 
@@ -402,6 +430,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 IX 1757** — Hoffmann i Semrau biorą puste gospodarstwo. [74](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
 
+**14 VI 1817** — Piorun zapala dom gospodarza Prilla. Najpewniej chodzi o nasz Krępsk. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KJASW5H5AX6TJJ3DYUQINVI3DIAZVCNW?issuepage=6)
+
 **1823** — Szkoła w Kramsku, najpewniej naszym, zamawia kronikę Jana z Posilge. [21](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
 **1828** — Licytacja pola geometry Hassego. [22](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=24)
@@ -454,7 +484,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **I 1919** — Robotnik rolny z Krępska na liście kandydatów. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77601452/page/n4)
 
+**27 VIII 1920** — Statut spółdzielni elektrycznej. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45)
+
 **1927** — Szkoła ma 116 uczniów. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
+
+**VII 1930** — Piorun zabija gospodarza przy żniwach. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZGA4IWUJB64XHXELWGAWCZACLHQMORW?issuepage=6)
+
+**4 XI 1938** — Spółdzielnia elektryczna zostaje rozwiązana. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTSMO455FVLFUKWKH3BNOWK2LKS6INPV?issuepage=17)
+
+**18 X 1945** — Mężczyzna spod Magdeburga szuka przez gazetę żony i czworga dzieci. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CXOTMQGZEYZMY3RJXO75NXSWHLFGQAI4?issuepage=6)
 
 **14 IX 1947** — 54 rodziny we wsi, 9 w majątku. [57](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -952,6 +990,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 106. [Wikipedia (de), spis członków pruskiego zgromadzenia konstytucyjnego 1919–1921](https://de.wikipedia.org/wiki/Mitglieder_der_verfassunggebenden_preu%C3%9Fischen_Landesversammlung) · DE  
    Joseph Behrendt i Anton Sawatzki, obaj z partii Centrum. Innych kandydatów z listy Behrendta w spisie nie ma. — Opracowanie wtórne · odczyt XII 2026
+
+107. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 10 VII 1817](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KJASW5H5AX6TJJ3DYUQINVI3DIAZVCNW?issuepage=6) · DE  
+   S. 6: burze w czerwcu 1817 roku, piorun w domu gospodarza Prilla w Kramsku. Powiatu gazeta nie podaje. — Odczyt ze skanu · XII 2026
+
+108. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 17 XI 1858](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OX6VH6UXQV6OJF2PQACMX3X3BMRDNWLI?issuepage=7) · DE  
+   S. 7, ogłoszenie: młyn z tartakiem i lasem nad Brdą, wiadomość u Prilla w Krępsku. — Odczyt ze skanu · XII 2026
+
+109. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 4 IV 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45) · DE  
+   S. 45, rejestr spółdzielni: spółdzielnia elektryczna w Krępsku, statut z 27 VIII 1920. — Odczyt ze skanu · XII 2026
+
+110. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 12 V 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VU5UN5CREA5AL44PLC3LZKPMCQ6MKYGN?issuepage=34) · DE  
+   S. 34, rejestr spółdzielni: nowy statut z 9 IV 1921, odpowiedzialność 3000 marek za udział. — Odczyt ze skanu · XII 2026
+
+111. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 3 XII 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTSMO455FVLFUKWKH3BNOWK2LKS6INPV?issuepage=17) · DE  
+   S. 17, rejestr spółdzielni: spółdzielnia elektryczna w Krępsku rozwiązana uchwałą z 4 XI 1938. — Odczyt ze skanu · XII 2026
+
+112. [Annaburger Zeitung, 31 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZGA4IWUJB64XHXELWGAWCZACLHQMORW?issuepage=6) · DE  
+   S. 6: gospodarz z Krępska zabity przez piorun przy żniwach. — Tekst rozpoznany maszynowo · XII 2026
+
+113. [Volksblatt (Halle), 18 X 1945](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CXOTMQGZEYZMY3RJXO75NXSWHLFGQAI4?issuepage=6) · DE  
+   S. 6, dział poszukiwań: mężczyzna spod Magdeburga szuka żony i czworga dzieci, poczta Krępsk. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
