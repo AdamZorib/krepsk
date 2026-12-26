@@ -152,7 +152,7 @@ Georg Kreizer urodził się tu w 1803 roku jako syn wolnego sołtysa. Nie zost
 
 15 sierpnia 1844 roku gospodarz Prill ogłosił, że sprzedaje swoje dobra. Miał 566 mórg, z tego 300 dobrych pod pszenicę. Budynki były prawie nowe. Cegielnia dawała, według ogłoszenia, najmniej 600 talarów zysku rocznie. [24](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=610)
 
-Prillowie jednak zostali. Około 1870 roku F. Prill z Krępska zapisał się na udziały w kolei z Węgorzyna do Chojnic. Obok niego wpisał się wolny sołtys M. Korsanke, każdy po 200 talarów. [28](https://www.digitale-sammlungen.de/de/view/bsb11177524?page=224) Na tej samej liście jest drugi wolny sołtys, F. von Leszczynski, i A. von Zanthier z majątku Peterhof. Oni też zapisali się na 200 talarów. [100](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) Czy ktoś z nich zapłacił, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [100](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
+Wiosną 1845 roku Prill próbował jeszcze raz. Licytacja miała się odbyć 24 czerwca na miejscu. Tym razem podano powód: kupił już dobra [Szczytno](https://adamzorib.github.io/szczytno/#prill1845) i właśnie się tam przenosił. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6LF7KA6PLRPPQXZRNTWEDI7PIK2ZYWWY?issuepage=6) Kto wtedy licytował, nie wiemy. Ktoś z Prillów jednak w Krępsku został albo wrócił. Około 1870 roku F. Prill z Krępska zapisał się na udziały w kolei z Węgorzyna do Chojnic. Obok niego wpisał się wolny sołtys M. Korsanke, każdy po 200 talarów. [28](https://www.digitale-sammlungen.de/de/view/bsb11177524?page=224) Na tej samej liście jest drugi wolny sołtys, F. von Leszczynski, i A. von Zanthier z majątku Peterhof. Oni też zapisali się na 200 talarów. [100](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) Czy ktoś z nich zapłacił, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [100](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
 ![566 mórg na sprzedaż](assets/prill1844.webp)
 
@@ -164,6 +164,8 @@ Chłopcy z Krępska chodzili do gimnazjum w Chojnicach. W 1834 roku uczył s
 
 W lutym 1846 roku urząd w Kwidzynie ogłosił, że porucznik Frost, właściciel folwarku Kramsk, został jednym z dyrektorów towarzystwa ubezpieczeń. Ubezpieczało ono od ognia dobytek mieszkańców wsi w prowincji Prusy. [101](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167) Druk nie podaje powiatu, ale to najpewniej nasz Krępsk.
 
+W maju 1847 roku ten folwark był na sprzedaż. Miał 600 mórg, głównie ziemi pod jęczmień, i pola już obsiane. Na początek wystarczało od czterech do pięciu tysięcy talarów. Właściciel napisał, że przejmuje inny interes. Podpisał się „Trost, porucznik i właściciel dóbr”. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OWROZPKQUQQF3UVCBQR47ZNS5XUBSMQ4?issuepage=8) To najpewniej ten sam człowiek. W jednym z druków pomylono więc pierwszą literę nazwiska.
+
 ### List w sprawie kolei
 
 W 1848 roku w Berlinie obradowało zgromadzenie, które miało ułożyć konstytucję Prus. Ludzie z całego kraju słali do niego prośby. Prośbę numer 9116 wysłały razem dwie wsie, Krępsk i [Gwieździn](https://adamzorib.github.io/gwiezdzin/). Chodziło o to, którędy pobiegnie Kolej Wschodnia, czyli linia z Berlina do Królewca. Podał ją poseł Semrau. [90](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319)
@@ -173,6 +175,16 @@ W 1848 roku w Berlinie obradowało zgromadzenie, które miało ułożyć kons
 Wpis w wykazie próśb do zgromadzenia w Berlinie: gminy Gwieździn (Forstenau) i Krępsk (Kramsk) w sprawie Kolei Wschodniej. [90](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319)
 
 Samego listu nie znamy. Wsie najpewniej chciały mieć tory blisko siebie.
+
+### Skąd się wziął Peterhof?
+
+Pod koniec 1852 roku sąd w Człuchowie ogłosił przymusową sprzedaż gospodarstwa o nazwie Peterhof. Należało do Johanna Petera Bücka i jego żony. Powstało z połączenia dwóch gospodarstw z Krępska, numer 7 i 17, a zabudowania stały już poza wsią. Ziemi było 542 morgi, czyli prawie 140 hektarów. Wyceniono je na 6731 talarów i 15 srebrnych groszy. Licytację wyznaczono na 14 lipca 1853 roku. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7HJK266FK5I3XZP2GMLFRQUHGVYW5MO7?issuepage=6)
+
+![Gospodarstwo Petera](assets/u_peterhof1852.webp)
+
+Ogłoszenie sądu w Człuchowie o przymusowej sprzedaży Peterhofu, gazeta urzędowa z 25 grudnia 1852 roku. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7HJK266FK5I3XZP2GMLFRQUHGVYW5MO7?issuepage=6)
+
+Po polsku Peterhof to „dwór Petera”. Nazwa wzięła się więc może od drugiego imienia Bücka. To nasz domysł. Kto kupił gospodarstwo, nie wiemy. Około 1870 roku majątek Peterhof miał A. von Zanthier. [100](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
 ### Młyn nad Brdą
 
@@ -454,9 +466,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 VIII 1844** — Prill ogłasza sprzedaż majątku. [24](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=610)
 
+**24 VI 1845** — Termin licytacji majątku Prilla, który przenosi się do Szczytna. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6LF7KA6PLRPPQXZRNTWEDI7PIK2ZYWWY?issuepage=6)
+
 **23 II 1846** — Porucznik Frost, najpewniej stąd, dyrektorem w towarzystwie ubezpieczeń. [101](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167)
 
+**V 1847** — Trost, najpewniej ten sam porucznik, chce sprzedać folwark. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OWROZPKQUQQF3UVCBQR47ZNS5XUBSMQ4?issuepage=8)
+
 **1848** — Prośba Krępska i Gwieździna w sprawie kolei. [90](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319)
+
+**14 VII 1853** — Termin przymusowej licytacji Peterhofu. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7HJK266FK5I3XZP2GMLFRQUHGVYW5MO7?issuepage=6)
 
 **1866** — Franz Schütt ranny na wojnie z Austrią. [26](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=174)
 
@@ -1059,6 +1077,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 121. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 VIII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82256) · PL  
    S. 14: skąd się wzięły zawody konne w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Berlinische Nachrichten, 31 V 1845](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6LF7KA6PLRPPQXZRNTWEDI7PIK2ZYWWY?issuepage=6) · DE  
+   S. 6: druga próba sprzedaży majątku Prilla. — Odczyt ze skanu · XII 2026
+
+123. [Berlinische Nachrichten, 19 V 1847](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OWROZPKQUQQF3UVCBQR47ZNS5XUBSMQ4?issuepage=8) · DE  
+   S. 8: Trost sprzedaje folwark Krępsk. — Odczyt ze skanu · XII 2026
+
+124. [Königlich Preußischer Staats-Anzeiger, 25 XII 1852](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7HJK266FK5I3XZP2GMLFRQUHGVYW5MO7?issuepage=6) · DE  
+   S. 6: przymusowa sprzedaż gospodarstwa Peterhof. Ogłoszenie ma datę 11 grudnia 1852 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
