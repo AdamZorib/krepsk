@@ -270,6 +270,16 @@ Takie łodzie nazywa się [dłubankami](https://adamzorib.github.io/czarne/slown
 
 We wrześniu 1914 roku na liście strat był rezerwista Franz Wollenberg z Krępska. Przy nazwisku stało: zaginiony. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069242) Tej samej jesieni trafił na listę sierżant Amandus Wendt. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069369)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 110 wpisów z miejscem Kramsk w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Kramst. To 91 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 20 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [98](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1915 roku: Martin Rook, Emil Dahlke, Hieronymus Kloß, Ludwig Mausolf, Johann Karau, Josef Völtz, Johann Teschke. Z 1916 roku: Johann Blank, Ludwig Paetz, Johannes Schneider, Franz Dummer. Z 1917 roku: Franz Rook, Otto Splett, Franz Kanthak, Wilhelm Zander. Z 1918 roku: Paul Konitzer, Hieronimus Geske, Carl Zander, Aloysius Mausolf, Alois Balkow. Franz Rook jest jeszcze na liście z sierpnia 1918 roku, jako ranny. To pomyłka albo dwóch ludzi. Otto Splett był w październiku 1917 roku na liście jeńców. Najpewniej więc wcześniej podano śmierć przez pomyłkę. Nazwisko Josefa Völtza poprawiono potem na Fölz. [98](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+
+Osiemnaście dalszych wpisów ma samo „Kramsk”, bez powiatu. Nie liczono ich wyżej. Przy sześciu stoi słowo „tot”. Jest wśród nich Franz Wollenberg, na liście ze stycznia 1917 roku. To najpewniej ten sam, który był zaginiony w 1914 roku. [98](https://doi.org/10.5281/zenodo.18330751)
+
+Emil Beyer był ranny na czterech listach, od listopada 1917 do lutego 1919 roku. To najpewniej wciąż ten sam człowiek. Johann Konitzer był ranny na listach z czerwca 1916 i z lutego 1917 roku. [98](https://doi.org/10.5281/zenodo.18330751) Tak samo nazywał się robotnik, który w 1909 roku pomógł wyciągnąć człowieka z jeziora. Czy to on, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Telefon do Polski
 
 ### Owce w komorze
@@ -405,6 +415,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 XII 1909** — Dwaj robotnicy ratują Franza Korsanke z jeziora. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_088_165113/page/n6)
 
 **IX 1914** — Franz Wollenberg zaginiony na wojnie. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069242)
+
+**1914–1919** — Listy strat z wojny. Przy 20 nazwiskach słowo „nie żyje”. [98](https://doi.org/10.5281/zenodo.18330751)
 
 **1927** — Szkoła ma 116 uczniów. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
 
@@ -642,7 +654,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 470: „in Fürstenou cum filiabus Krambsk et Stegers”. — Tekst rozpoznany maszynowo · XII 2026
 
 19. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1∶150 000 z pomiarów w latach 1796–1802. — Odczyt ze skanu · XII 2026
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802. — Odczyt ze skanu · XII 2026
 
 20. [A. A. Mützell, Neues Topographisch-statistisch-geographisches Wörterbuch des Preussischen Staats, t. 3, 1822](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=6) · DE  
    S. 4, nr 4815 i 4816: wieś królewska, filia Förstenau, 327 dusz; „Kramsker od. Domsker Mühle”, 12 dusz. — Odczyt ze skanu · XII 2026
@@ -877,6 +889,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 97. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
    S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich Falk ze Stołczna, przewodniczący koła w Krępsku — Odczyt ze skanu · XII 2026
+
+98. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks niemieckich list strat: 110 wpisów z miejscem Kramsk, Kreis Schlochau, 91 różnych nazwisk z imieniem, 20 ze słowem „tot”. Także z przekręconą nazwą, na przykład Kramst. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
