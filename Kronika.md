@@ -76,7 +76,7 @@ Nazwisko Zubernak jest w szóstym wierszu od góry. [13](https://polona.pl/prev
 
 ### Sześćdziesiąt łanów
 
-W 1570 roku Krępsk miał kościół, 60 łanów, dwie karczmy i młyn. Proboszcz miał cztery łany. [Stołczno](https://adamzorib.github.io/stolczno/) należało wtedy do parafii w Krępsku. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n246/mode/1up) Później Krępsk stracił samodzielność i został filią Gwieździna. [18](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
+W 1570 roku Krępsk miał kościół, 60 łanów, dwie karczmy i młyn. Proboszcz miał cztery łany. Stołczno należało wtedy do parafii w Krępsku. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n246/mode/1up) Później Krępsk stracił samodzielność i został filią Gwieździna. [18](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
 
 ### Wapno z jeziora
 
@@ -280,7 +280,7 @@ Berlińska firma zbudowała według jego wskazówek podwójne komory z betonu. 
 
 ### Jedna szkoła dla wszystkich
 
-W 1927 roku do szkoły w Krępsku chodziło 116 dzieci, katolickich i ewangelickich razem. Uczyło je troje nauczycieli. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up) Rok później można już było zadzwonić stąd do Polski. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74340564) Granica biegła wtedy niedaleko, za Człuchowem.
+W 1927 roku do szkoły w Krępsku chodziło 116 dzieci, katolickich i ewangelickich razem. Uczyło je troje nauczycieli. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up) Rok później można już było zadzwonić stąd do Polski. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74340564) Granica biegła wtedy niedaleko, za Człuchowem. Pszczelarze mieli własne koło. W 1925 roku kierował nim Falk, pracownik poczty, który mieszkał w [Stołcznie](https://adamzorib.github.io/stolczno/). [97](https://archive.org/details/mab-15/page/n72)
 
 ![Stu szesnastu uczniów](assets/szkola1927.webp)
 
@@ -874,6 +874,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 96. [G. Wilke, Krępsk, pow. Człuchów. Stanowisko 1, „Informator Archeologiczny. Badania” 6, 1972, s. 195–196](https://bazhum.muzhp.pl/media/texts/informator-archeologiczny-badania/1972-tom-6/informator_archeologiczny_badania-r1972-t6-s195-196.pdf) · PL  
    Wyniki pierwszego sezonu wykopalisk na grodzisku. — Opracowanie wtórne · odczyt XII 2026
+
+97. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
+   S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich Falk ze Stołczna, przewodniczący koła w Krępsku — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
