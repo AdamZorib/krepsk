@@ -386,6 +386,10 @@ W Krępsku była spółdzielnia produkcyjna. Rozwiązała się i zostały po n
 
 19 kwietnia 1971 roku zmarła Bogumiła Gierszewska, kierowniczka szkoły w Krępsku. Miała 61 lat. Koledzy napisali o niej: „długoletni i zasłużony wychowawca młodzieży”. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71006) W marcu tego roku w jednym z domów spłonął słomiany dach. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70811) W czerwcu gazeta polecała Krępsk turystom. „Chaty przeważnie drewniane”, pisała. W kościele kazała obejrzeć ambonę, która kiedyś stała na zamku w Człuchowie. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
 
+### Trzy rodziny do Kujanek
+
+W marcu 1972 roku państwowe gospodarstwo z Gębarzewa szukało ludzi do folwarku w Kujankach, które miały pocztę w Krępsku. Chciało zatrudnić traktorzystę i trzy rodziny: do młodego bydła, do obory i do pola. Dawało mieszkanie „w starym i nowym budownictwie”. To samo ogłoszenie dotyczyło [Chrząstówka](https://adamzorib.github.io/chrzastowo/#chrzastowko1972). [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71534)
+
 ### Tysiąc samochodów
 
 Do lata 1973 roku nikt nie wiedział, ilu turystów biwakuje nad jeziorami Krępsko i Szczytno. Z dróg niewiele było widać. Dopiero gdy przepłynięto wzdłuż brzegów, oceniono, że samych samochodów jest około tysiąca. Głównie z Warszawy, Łodzi i z NRD. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73076)
@@ -537,6 +541,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1970** — Komisja szuka świadków egzekucji. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70626)
 
 **19 IV 1971** — Umiera Bogumiła Gierszewska. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71006)
+
+**III 1972** — Ogłoszenie: praca dla trzech rodzin w Kujankach. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71534)
 
 **lato 1973** — Tysiąc samochodów nad jeziorami. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73076)
 
@@ -1086,6 +1092,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 124. [Königlich Preußischer Staats-Anzeiger, 25 XII 1852](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7HJK266FK5I3XZP2GMLFRQUHGVYW5MO7?issuepage=6) · DE  
    S. 6: przymusowa sprzedaż gospodarstwa Peterhof. Ogłoszenie ma datę 11 grudnia 1852 roku. — Odczyt ze skanu · XII 2026
+
+125. [Głos Koszaliński, 13 III 1972, nr 73 (6194)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71534) · PL  
+   S. 6: ogłoszenie PGR Gębarzewo, praca w folwarku Kujanki. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
