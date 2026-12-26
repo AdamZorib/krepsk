@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Trzy strumyki, jedna nazwa
 
-Krępsk leży w gminie [Człuchów](https://adamzorib.github.io/czluchow/), na wschód od długiego jeziora. Do 1945 roku nazywał się Kramsk. Jezioro dalej nosi imię wsi. [1](https://pl.wikipedia.org/wiki/Kr%C4%99psk) [2](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+Krępsk leży w gminie Człuchów, na wschód od długiego jeziora. Do 1945 roku nazywał się Kramsk. Jezioro dalej nosi imię wsi. [1](https://pl.wikipedia.org/wiki/Kr%C4%99psk) [2](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
 ### Naszyjniki z brązu
 
@@ -150,6 +150,10 @@ Ogłoszenie gospodarza Prilla w dzienniku urzędowym. [24](https://www.digitale
 
 Chłopcy z Krępska chodzili do gimnazjum w Chojnicach. W 1834 roku uczył się tam osiemnastoletni Franz Prill. W 1858 roku maturę zdali Georg Konitzer i Joseph Semrau. Osiem lat później Georg uczył religii, a Joseph zarządzał parafią. [79](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n22) [80](https://archive.org/details/kpbc.umk.pl.552_konitz_jahresberichtuber_1858_001_211496/page/n42) [81](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n33)
 
+### Porucznik od ubezpieczeń
+
+W lutym 1846 roku urząd w Kwidzynie ogłosił, że porucznik Frost, właściciel folwarku Kramsk, został jednym z dyrektorów towarzystwa ubezpieczeń. Ubezpieczało ono od ognia dobytek mieszkańców wsi w prowincji Prusy. [100](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167) Druk nie podaje powiatu, ale to najpewniej nasz Krępsk.
+
 ### List w sprawie kolei
 
 W 1848 roku w Berlinie obradowało zgromadzenie, które miało ułożyć konstytucję Prus. Ludzie z całego kraju słali do niego prośby. Prośbę numer 9116 wysłały razem dwie wsie, Krępsk i [Gwieździn](https://adamzorib.github.io/gwiezdzin/). Chodziło o to, którędy pobiegnie Kolej Wschodnia, czyli linia z Berlina do Królewca. Podał ją poseł Semrau. [89](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319)
@@ -195,6 +199,22 @@ We wrześniu 1886 roku w jeziorze utonęła trzynastoletnia córka gospodarza 
 ### Na sprzedaż i do wynajęcia
 
 W 1893 roku Anton Spors z Człuchowa sprzedawał we wsi gospodę. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_171_246239) Rok później Siewert z Człuchowa szukał kogoś, kto wydzierżawi młyn wodny. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_015_246656) W 1896 roku Schlumm dzielił na mniejsze gospodarstwa 150 mórg. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_084_257616) Wszystkie trzy ogłoszenia wydrukowała ta sama gazeta z Grudziądza.
+
+### Ziemia z prawem do ryb
+
+W 1894 roku urząd zgodził się, żeby folwark Kramsk i dobra przy młynie podzielić na gospodarstwa rentowe. Takie gospodarstwo spłacało się latami, w stałych ratach. Ogłoszenie dał Köppen, który mieszkał koło Tuchomia. Kupujący mieli przyjechać do dworu przy młynie we wtorek 12 czerwca, o trzeciej po południu. Prawie na każdej działce stał już jakiś budynek. Kto kupi ziemię, miał dostać prawo do łowienia ryb w sąsiednich jeziorach. Miały razem około 6000 mórg. Młyn również był na sprzedaż. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_131_246903/page/n6) Ile działek sprzedano, nie wiemy.
+
+Cztery lata później ogłoszenie dał C. Siewert z Krępska. Napisał, że ma 76 lat i ciągle choruje, więc musi sprzedać swoją ziemię. Miał dwa majątki. Przy jednym był młyn wodny, polowanie i połów ryb. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_157_259213/page/n7) To najpewniej ten sam Siewert, który na początku 1894 roku szukał dzierżawcy młyna. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_015_246656) Jak się to ma do ogłoszenia Köppena, nie wiemy. W czerwcu 1900 roku ogłoszenie z młyna Krępsk podpisał już pan von Lieres. Chciał kupić młode kaczki, najchętniej z dzikiego lęgu. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_141_260248/page/n6) Trzy lata później na jego ziemi odkryto wapno. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_113_164300/page/n4)
+
+![„Im Alter von 76 Jahren”](assets/u_siewert1898.webp)
+
+Po polsku: w wieku 76 lat. Siewert sprzedaje dwa majątki. Cena pierwszego jest w druku uszkodzona. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_157_259213/page/n7)
+
+### Czy wolno przywieźć ule?
+
+Wiosną 1895 roku rolnicy z powiatu przygotowywali wystawę zwierząt. Miała się odbyć 6 czerwca. Schultz z Peterhofu, majątku pod Krępskiem, zapytał, czy wolno przywieźć także pszczoły w ulach. Zgodzili się. Wybrali go też do komisji, która miała nagradzać bydło. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5)
+
+Na tym samym zebraniu wagę dla bydła dostał związek z [Mosin](https://adamzorib.github.io/mosiny/#waga1895). Dla Krępska dopiero planowano ją kupić. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5) Czy ją kupiono, nie wiemy.
 
 ### Strzał na podwórzu
 
@@ -281,6 +301,10 @@ Osiemnaście dalszych wpisów ma samo „Kramsk”, bez powiatu. Nie liczono ich
 Emil Beyer był ranny na czterech listach, od listopada 1917 do lutego 1919 roku. To najpewniej wciąż ten sam człowiek. Johann Konitzer był ranny na listach z czerwca 1916 i z lutego 1917 roku. [98](https://doi.org/10.5281/zenodo.18330751) Tak samo nazywał się robotnik, który w 1909 roku pomógł wyciągnąć człowieka z jeziora. Czy to on, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Telefon do Polski
+
+### Dziesiąte miejsce
+
+26 stycznia 1919 roku, dwa i pół miesiąca po końcu wojny, wybierano zgromadzenie, które miało ułożyć konstytucję Prus. Trzy dni wcześniej gazeta z Torunia wydrukowała listy kandydatów z Prus Zachodnich. Na liście Josepha Behrendta, nauczyciela z Gdańska, dziesiąte miejsce miał robotnik rolny z Krępska. Na imię miał Herrmann. Nazwisko w druku jest zatarte i nie umiemy go pewnie odczytać. Na tej samej liście byli dwaj księża, garncarz z [Człuchowa](https://adamzorib.github.io/czluchow/), aptekarz z Tucholi i dwie kobiety. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77601452/page/n4) Posłami zostali dwaj pierwsi z listy, Behrendt i ksiądz Sawatzki. Należeli do Centrum, partii katolików, więc była to najpewniej jej lista. Robotnika z Krępska w spisie posłów nie ma. [106](https://de.wikipedia.org/wiki/Mitglieder_der_verfassunggebenden_preu%C3%9Fischen_Landesversammlung)
 
 ### Owce w komorze
 
@@ -384,6 +408,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 VIII 1844** — Prill ogłasza sprzedaż majątku. [24](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=610)
 
+**23 II 1846** — Porucznik Frost, najpewniej stąd, dyrektorem w towarzystwie ubezpieczeń. [100](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167)
+
 **1848** — Prośba Krępska i Gwieździna w sprawie kolei. [89](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319)
 
 **1866** — Franz Schütt ranny na wojnie z Austrią. [26](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=174)
@@ -398,11 +424,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1892** — Tyfus od wody ze strumienia. [36](https://www.digitale-sammlungen.de/de/view/bsb12039332?page=104)
 
+**12 VI 1894** — Termin sprzedaży ziemi przy młynie, w kawałkach. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_131_246903/page/n6)
+
 **1895** — 713 mieszkańców, najwięcej w spisach. [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+
+**V 1895** — Gazeta pisze o wystawie zwierząt i ulach z Peterhofu. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5)
 
 **27 I 1897** — Przypadkowy strzał zabija Martina Hinza. [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77446028)
 
 **9 VI 1898** — Znika oswojone prosię, a z nim zaczyna się proces. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
+
+**VII 1898** — Siewert, 76 lat, sprzedaje ziemię i młyn. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_157_259213/page/n7)
 
 **IX 1898** — Gazety piszą o rodzinie sołtysów. [41](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72276892)
 
@@ -419,6 +451,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1914** — Franz Wollenberg zaginiony na wojnie. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069242)
 
 **1914–1919** — Listy strat z wojny. Przy 20 nazwiskach słowo „nie żyje”. [98](https://doi.org/10.5281/zenodo.18330751)
+
+**I 1919** — Robotnik rolny z Krępska na liście kandydatów. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77601452/page/n4)
 
 **1927** — Szkoła ma 116 uczniów. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
 
@@ -897,6 +931,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) · DE  
    S. 46, poz. 274–277: A. v. Zanthier, Gutsbesitzer, „Peterhoff, Abb. Kramsk”; F. Prill, Gutsbesitzer; M. Korsanke i F. v. Leszczynski, Freischulzen. Każdy 200 talarów. Podpisy zbierano po odezwie z listopada 1869 roku, listę poświadczono w Berlinie 14 kwietnia 1870 roku (s. 64) i w tym samym miesiącu oddano ministrowi (s. 26). Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+
+100. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1846](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167) · DE  
+   Porucznik Frost, właściciel folwarku Kramsk, zatwierdzony 23 lutego jako dyrektor w towarzystwie ubezpieczeń od ognia. — Odczyt ze skanu · XII 2026
+
+101. [„Der Gesellige”, Grudziądz, nr 131, 8 czerwca 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_131_246903/page/n6) · DE  
+   Ogłoszenie Köppena: folwark Kramsk i młyn dzielone na gospodarstwa rentowe. — Odczyt ze skanu · XII 2026
+
+102. [„Der Gesellige”, Grudziądz, nr 101, 1 maja 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5) · DE  
+   Zebranie rolników powiatu człuchowskiego: ule z Peterhofu na wystawę, waga dla Krępska. — Odczyt ze skanu · XII 2026
+
+103. [„Der Gesellige”, Grudziądz, nr 157, 8 lipca 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_157_259213/page/n7) · DE  
+   C. Siewert z Kramska sprzedaje dwa majątki, jeden z młynem wodnym. — Odczyt ze skanu · XII 2026
+
+104. [„Der Gesellige”, Grudziądz, nr 141, 20 czerwca 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_141_260248/page/n6) · DE  
+   Ogłoszenie: von Lieres z młyna Krępsk kupuje młode kaczki. — Odczyt ze skanu · XII 2026
+
+105. [„Thorner Zeitung”, nr 19, dodatek, 23 stycznia 1919](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77601452/page/n4) · DE  
+   Urzędowe listy kandydatów na wybory z 26 stycznia 1919. Na liście Behrendta na dziesiątym miejscu robotnik rolny z Kramska, powiat człuchowski. — Odczyt ze skanu · XII 2026
+
+106. [Wikipedia (de), spis członków pruskiego zgromadzenia konstytucyjnego 1919–1921](https://de.wikipedia.org/wiki/Mitglieder_der_verfassunggebenden_preu%C3%9Fischen_Landesversammlung) · DE  
+   Joseph Behrendt i Anton Sawatzki, obaj z partii Centrum. Innych kandydatów z listy Behrendta w spisie nie ma. — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
