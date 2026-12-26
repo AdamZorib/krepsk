@@ -142,7 +142,7 @@ Georg Kreizer urodził się tu w 1803 roku jako syn wolnego sołtysa. Nie zost
 
 15 sierpnia 1844 roku gospodarz Prill ogłosił, że sprzedaje swoje dobra. Miał 566 mórg, z tego 300 dobrych pod pszenicę. Budynki były prawie nowe. Cegielnia dawała, według ogłoszenia, najmniej 600 talarów zysku rocznie. [24](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=610)
 
-Prillowie jednak zostali. Około 1870 roku F. Prill z Krępska kupował udziały w planowanej kolei. Obok niego wpisał się wolny sołtys M. Korsanke, każdy po 200 talarów. [28](https://www.digitale-sammlungen.de/de/view/bsb11177524?page=224)
+Prillowie jednak zostali. Około 1870 roku F. Prill z Krępska zapisał się na udziały w kolei z Węgorzyna do Chojnic. Obok niego wpisał się wolny sołtys M. Korsanke, każdy po 200 talarów. [28](https://www.digitale-sammlungen.de/de/view/bsb11177524?page=224) Na tej samej liście jest drugi wolny sołtys, F. von Leszczynski, i A. von Zanthier z majątku Peterhof. Oni też zapisali się na 200 talarów. [99](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) Czy ktoś z nich zapłacił, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [99](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
 ![566 mórg na sprzedaż](assets/prill1844.webp)
 
@@ -387,6 +387,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1848** — Prośba Krępska i Gwieździna w sprawie kolei. [89](https://www.digitale-sammlungen.de/de/view/bsb10518344?page=319)
 
 **1866** — Franz Schütt ranny na wojnie z Austrią. [26](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=174)
+
+**IV 1870** — Lista zapisów na udziały w kolei. Są na niej cztery osoby z Krępska i Peterhofu. [99](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
 **IX 1886** — W jeziorze tonie córka gospodarza Sporsa. [30](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_215_139724)
 
@@ -892,6 +894,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 98. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 110 wpisów z miejscem Kramsk, Kreis Schlochau, 91 różnych nazwisk z imieniem, 20 ze słowem „tot”. Także z przekręconą nazwą, na przykład Kramst. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+99. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) · DE  
+   S. 46, poz. 274–277: A. v. Zanthier, Gutsbesitzer, „Peterhoff, Abb. Kramsk”; F. Prill, Gutsbesitzer; M. Korsanke i F. v. Leszczynski, Freischulzen. Każdy 200 talarów. Podpisy zbierano po odezwie z listopada 1869 roku, listę poświadczono w Berlinie 14 kwietnia 1870 roku (s. 64) i w tym samym miesiącu oddano ministrowi (s. 26). Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
