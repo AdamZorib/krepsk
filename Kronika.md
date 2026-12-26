@@ -334,7 +334,7 @@ Emil Beyer był ranny na czterech listach, od listopada 1917 do lutego 1919 rok
 
 ### Owce w komorze
 
-Weterynarzem był też Felix Korsanke z Krępska, najpewniej z tej samej rodziny. W 1919 roku został w Berlinie doktorem. Pisał o tym, jak gazem leczyć owce ze świerzbu, choroby skóry od maleńkich roztoczy. [93](https://archive.org/details/tierarztliche-rundschau-25.1919)
+Weterynarzem, tak jak Paul Korsanke, był też Felix Korsanke z Krępska, najpewniej z tej samej rodziny. W 1919 roku został w Berlinie doktorem. Pisał o tym, jak gazem leczyć owce ze świerzbu, choroby skóry od maleńkich roztoczy. [93](https://archive.org/details/tierarztliche-rundschau-25.1919)
 
 Berlińska firma zbudowała według jego wskazówek podwójne komory z betonu. Wchodziły do nich owce, psy, kozy i cielęta. Głowę trzeba było leczyć osobno. Psów nie wolno było przywiązywać. „Stoją wtedy zupełnie spokojnie”, pisał. [94](https://archive.org/details/tierarztliche-rundschau-26.1920) W 1924 roku, już we Frankfurcie nad Odrą, zgłosił patent na lek przeciw nosówce, groźnej chorobie psów. [95](https://archive.org/details/ctue-50/page/n183)
 
