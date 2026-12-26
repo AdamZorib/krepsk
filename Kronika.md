@@ -590,7 +590,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1822 | 327 | Rok wydania książki. W młynie osobno 12 osób. [20](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=6) |
 | 1846 | 360 | 47 domów. [25](https://www.digitale-sammlungen.de/de/view/bsb11121974?page=827) |
-| przed 1867 | 630 | Druk z 1868 roku. 65 domów. 480 katolików, 137 ewangelików. W młynie osobno 15 osób. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n219/mode/1up) |
+| 1864 | 630 | Druk z 1868 roku. 65 domów. 480 katolików, 137 ewangelików. W młynie osobno 15 osób. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n219/mode/1up) |
 | 1867 | 693 | Spis powszechny. [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 677 | 73 domy. 537 katolików, 134 ewangelików, 6 Żydów. [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 672 | 77 domów. 535 katolików, 130 ewangelików, 7 Żydów. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
