@@ -222,6 +222,8 @@ Na północnym końcu jeziora rosła moczarka, przybysz z Ameryki. Była tam do
 
 Marienhof był majątkiem pod wsią. Dziś to Kujanki. [3](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173) W sierpniu 1889 roku spłonęły tam dwie stodoły i owczarnia. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.205.9796440) Pięć tygodni później, o pierwszej w nocy, zapaliła się trzecia stodoła. Zginęło całe zboże i 106 owiec. Gazeta pisała, że ludzie podejrzewają podpalenie. [34](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77386928) Kto to zrobił, nie wiadomo.
 
+O właścicielach wiemy niewiele. W 1882 roku mieszkał tu G. Schemel. Jego córka Laura zaręczyła się z właścicielem apteki w Aken nad Łabą. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7KQD7ZVA34UWKPWQ5LYAEW2EIDGEADPZ?issuepage=4) W 1922 roku majątek mieli już Gehrkowie. Hermann Gehrke zastąpił wtedy Eduarda w zarządzie kasy pożyczkowej w [Biskupnicy](https://adamzorib.github.io/biskupnica/). [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LPSJ56CEI335DIA3Y5CVD5ZII4GBL56T?issuepage=28)
+
 ### Woda
 
 We wrześniu 1886 roku w jeziorze utonęła trzynastoletnia córka gospodarza Sporsa. Poszła się kąpać. [30](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_215_139724) Sześć lat później we wsi wybuchł tyfus. Ludzie pili wodę ze strumienia. [36](https://www.digitale-sammlungen.de/de/view/bsb12039332?page=104)
@@ -295,6 +297,8 @@ W maju 1903 roku na ziemi pana von Lieres, przy młynie Krępsk, odkryto dużo
 23 grudnia 1909 roku, dzień przed Wigilią, właściciel majątku Franz Korsanke znalazł się w wodzie Jeziora Krępskiego. Wyciągnęli go dwaj robotnicy z Krępska, Johann Konitzer i Adolf Schucht. W kwietniu gazeta napisała, że obaj dostaną nagrodę, po dwadzieścia marek. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_088_165113/page/n6)
 
 To najpewniej ten sam Korsanke, który prawie dziewięć lat wcześniej zeznawał w Chojnicach. Jak wpadł do jeziora, gazeta nie napisała.
+
+Korsanke działał też w [Gwieździnie](https://adamzorib.github.io/gwiezdzin/). W 1902 roku wszedł do zarządu tamtejszej spółdzielczej gorzelni, a w 1913 roku był jej przewodniczącym. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VBZ5BSS6H5PS6MCFDKJSJP25KDHCYLP5?issuepage=27) [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5S7KWUGCHLMZK7QC7U52QNXTGLAMFHVG?issuepage=40)
 
 ### Pan Ostrowitzki
 
@@ -517,6 +521,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1900** — Rozmowy o wykupie prawa do połowu. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_299_260990/page/n4)
 
 **II 1901** — Franz Korsanke zeznaje w Chojnicach. [44](https://www.digitale-sammlungen.de/de/view/bsb12070605?page=161)
+
+**24 I 1902** — Statut gorzelni w Gwieździnie. Korsanke jest w zarządzie. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VBZ5BSS6H5PS6MCFDKJSJP25KDHCYLP5?issuepage=27)
 
 **V 1903** — Złoże wapna przy młynie. [92](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_113_164300/page/n4)
 
@@ -1104,6 +1110,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [Königlich Preußischer Staats-Anzeiger, 5 VIII 1867](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) · DE  
    spis spraw o pastwiska i wspólne grunty, ogłoszenie rejencji z 5 lipca 1867 roku — Odczyt ze skanu · XII 2026
+
+127. [Deutscher Reichsanzeiger, 17 V 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VBZ5BSS6H5PS6MCFDKJSJP25KDHCYLP5?issuepage=27) · DE  
+   S. 27: statut i zarząd spółdzielczej gorzelni w Gwieździnie. — Odczyt ze skanu · XII 2026
+
+128. [Deutscher Reichsanzeiger, 17 III 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5S7KWUGCHLMZK7QC7U52QNXTGLAMFHVG?issuepage=40) · DE  
+   S. 40: nowy zarząd tej gorzelni, wpis z 5 marca. — Odczyt ze skanu · XII 2026
+
+129. [Deutscher Reichsanzeiger, 16 XII 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LPSJ56CEI335DIA3Y5CVD5ZII4GBL56T?issuepage=28) · DE  
+   S. 28: zmiana w zarządzie kasy w Biskupnicy, wpis z 11 grudnia. — Odczyt ze skanu · XII 2026
+
+130. [Hallische Zeitung, 6 VI 1882](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7KQD7ZVA34UWKPWQ5LYAEW2EIDGEADPZ?issuepage=4) · DE  
+   S. 4: ogłoszenie o zaręczynach Laury Schemel z Marienhofu. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
