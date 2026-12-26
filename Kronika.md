@@ -194,6 +194,10 @@ W listopadzie 1858 roku gazeta z Berlina wydrukowała ogłoszenie o sprzeda�
 
 W 1866 roku Prusy walczyły z Austrią. Kanonier Franz Schütt z Krępska dostał odłamkiem granatu w nogę. Leżał w lazarecie w Sadowej, w dzisiejszych Czechach. [26](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=174)
 
+### Wspólny torf
+
+Krępsk miał wspólne torfowisko, z którego brano opał. W 1867 roku trwała sprawa o jego podział. Osobno chodziło o prawo wypasu w królewskim lesie. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) O pastwiskach więcej pisze [kronika Dębnicy](https://adamzorib.github.io/debnica/).
+
 ### Coraz więcej domów
 
 W 1846 roku wieś miała 360 mieszkańców, a w 1867 roku już 693. [25](https://www.digitale-sammlungen.de/de/view/bsb11121974?page=827) [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Cztery lata później było ich 677. Czterech na pięciu było katolikami. W 73 domach żyło więc przeciętnie po dziewięć osób. [71](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
@@ -418,7 +422,7 @@ Na wieżyczce małego budynku widać bocianie gniazdo. Zdjęcie: geo573, CC BY 3
 
 ### Palmy w żurku i pasztecie
 
-W kwietniu 2006 roku do świetlicy w Krępsku przyjechały koła gospodyń z gminy Człuchów. Na stołach stanęły żurki, suflety i pasztety z zająca i dzika. Najważniejsze były jednak wielkanocne palmy. Jury nie umiało wybrać jednej, więc wybrało cztery: z [Dębnicy](https://adamzorib.github.io/debnica/), Jęcznik, [Wierzchowa](https://adamzorib.github.io/wierzchowo/) i [Polnicy](https://adamzorib.github.io/polnica/). [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578) Pod koniec 2007 roku gmina podała, że świetlica w Krępsku jest już po remoncie. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
+W kwietniu 2006 roku do świetlicy w Krępsku przyjechały koła gospodyń z gminy Człuchów. Na stołach stanęły żurki, suflety i pasztety z zająca i dzika. Najważniejsze były jednak wielkanocne palmy. Jury nie umiało wybrać jednej, więc wybrało cztery: z Dębnicy, Jęcznik, [Wierzchowa](https://adamzorib.github.io/wierzchowo/) i [Polnicy](https://adamzorib.github.io/polnica/). [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578) Pod koniec 2007 roku gmina podała, że świetlica w Krępsku jest już po remoncie. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
 
 ### „Na konie nikt nie przyjdzie”
 
@@ -481,6 +485,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **14 VII 1853** — Termin przymusowej licytacji Peterhofu. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7HJK266FK5I3XZP2GMLFRQUHGVYW5MO7?issuepage=6)
 
 **1866** — Franz Schütt ranny na wojnie z Austrią. [26](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=174)
+
+**VII 1867** — Trwa sprawa o podział torfowiska. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11)
 
 **IV 1870** — Lista zapisów na udziały w kolei. Są na niej cztery osoby z Krępska i Peterhofu. [100](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
@@ -1095,6 +1101,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [Głos Koszaliński, 13 III 1972, nr 73 (6194)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71534) · PL  
    S. 6: ogłoszenie PGR Gębarzewo, praca w folwarku Kujanki. — Tekst rozpoznany maszynowo · XII 2026
+
+126. [Königlich Preußischer Staats-Anzeiger, 5 VIII 1867](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) · DE  
+   spis spraw o pastwiska i wspólne grunty, ogłoszenie rejencji z 5 lipca 1867 roku — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
