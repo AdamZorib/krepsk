@@ -58,11 +58,11 @@ W 1360 roku młynarzem był Radeko. Komtur przyznał, że czynsz jest za wysok
 
 ### Claws Vyrchow
 
-25 lipca 1382 roku komtur Konrad von Wallenrode dał nowy [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej) sołtysowi Clawsowi Vyrchowowi. „Za wierną służbę, którą często pełnił”. Sołtys miał siedem łanów, trzecią część dochodu z sądu i połowę z karczem. Na własny stół mógł łowić w strudze młyńskiej i w jeziorze, które pisarz nazwał „grosin Zcynne”. W stawie przy młynie wolno mu było łowić „z pełnym prawem”. Według wydawcy „Zcynne” to jezioro Czynne koło [Olszanowa](https://adamzorib.github.io/olszanowo/#jeziora), najpewniej dzisiejsze Jezioro Olszanowskie. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+25 lipca 1382 roku komtur Konrad von Wallenrode dał nowy [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej) sołtysowi Clawsowi Vyrchowowi. Dał go „za wierną służbę, którą często nam pełnili i jeszcze mają pełnić”. Sołtys miał siedem łanów, trzecią część dochodu z sądu i połowę z karczem. Na własny stół mógł łowić w strudze młyńskiej i w jeziorze, które pisarz nazwał „grosin Zcynne”. W stawie przy młynie wolno mu było łowić „z pełnym prawem”. Według wydawcy „Zcynne” to jezioro Czynne koło [Olszanowa](https://adamzorib.github.io/olszanowo/#jeziora), najpewniej dzisiejsze Jezioro Olszanowskie. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 [Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-137)
 
-Był też obowiązek. W razie wojny z poganami sołtys musiał ruszyć razem z Krzyżakami. Siedem łanów nie było nowych. Mieli je już poprzednicy Clawsa, ale na prawie magdeburskim. Komtur zamienił je na chełmińskie. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Komtur Wallenrode został później wielkim mistrzem.
+Był też obowiązek. W razie wojny z poganami albo innymi wrogami sołtys musiał ruszyć razem z Krzyżakami. Siedem łanów nie było nowych. Mieli je już poprzednicy Clawsa, ale na prawie magdeburskim. Komtur zamienił je na chełmińskie. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Komtur Wallenrode został później wielkim mistrzem.
 
 ![„Za wierną służbę”](assets/soltys1382.webp)
 
@@ -750,7 +750,7 @@ Sam koniec półwyspu, z wodą po trzech stronach. [5](https://www.digitale-sam
 
 ## Kramsk im Kreis Schlochau
 
-Krępsk, bis 1945 Kramsk, wird um 1344 zuerst erwähnt. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1351 erhielt der Müller Bernhard die Erlaubnis, eine Mühle „super tribus rivulis“ zu bauen. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1382 verlieh Komtur Konrad von Wallenrode dem Schulzen Claws Vyrchow sieben Hufen. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Krępsk, bis 1945 Kramsk, wird um 1344 zuerst erwähnt. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1351 erhielt der Müller Bernhard die Erlaubnis, eine Mühle „super tribus rivulis“ zu bauen. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1382 verlieh Komtur Konrad von Wallenrode dem Schulzen Claws Vyrchow für sieben Hufen das Kulmer Recht. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 1719 baten die Schulzen Jakub Korzanka und Paweł Knut um eine Abschrift dieser verbrannten Handfeste. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Die Familie Korsanke lebte bis zum Kriegsende im Dorf. 2001 stifteten die Familien Korsanke und Poeplau eine neue Glocke. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
 
