@@ -226,6 +226,10 @@ O właścicielach wiemy niewiele. W 1882 roku mieszkał tu G. Schemel. Jego c
 
 We wrześniu 1886 roku w jeziorze utonęła trzynastoletnia córka gospodarza Sporsa. Poszła się kąpać. [30](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_215_139724) Sześć lat później we wsi wybuchł tyfus. Ludzie pili wodę ze strumienia. [36](https://www.digitale-sammlungen.de/de/view/bsb12039332?page=104)
 
+### Na saksy
+
+Wiosną część ludzi wyjeżdżała na kilka miesięcy do Saksonii i okolic, do pracy przy burakach cukrowych. Po polsku mówiono, że jadą „na saksy”. Według książki z 1890 roku z Krępska jeździło 19 osób na 672 mieszkańców. [135](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Jak wyglądała podróż i praca, opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
+
 ### Na sprzedaż i do wynajęcia
 
 W 1893 roku Anton Spors z Człuchowa sprzedawał we wsi gospodę. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_171_246239) Rok później Siewert z Człuchowa szukał kogoś, kto wydzierżawi młyn wodny. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_015_246656) W 1896 roku Schlumm dzielił na mniejsze gospodarstwa 150 mórg. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_084_257616) Wszystkie trzy ogłoszenia wydrukowała ta sama gazeta z Grudziądza.
@@ -1153,6 +1157,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 134. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 6 VI 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82513) · PL  
    S. 1: „Susza wykańcza rolników”, s. 8: Dzień Dziecka w Krępsku. — Tekst rozpoznany maszynowo · XII 2026
+
+135. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263, tabela XVI, powiat człuchowski: Kramsk, 672 mieszkańców, 19 wyjeżdżających, 2,8 procent. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
