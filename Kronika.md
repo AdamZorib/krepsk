@@ -28,35 +28,41 @@ Nad jeziorem mieszkano prawie bez przerwy od epoki kamienia. Wykaz zabytków gmi
 
 ### Dom za wałem
 
-W 1972 roku na półwyspie kopali archeolodzy z Torunia. Za wałem znaleźli ślady domu, a w nim palenisko z kamieni. Plac w środku grodu miał trzydzieści na sześćdziesiąt metrów. Wał był na początku szeroki na jakieś piętnaście metrów. Są tam też ślady zniszczenia. [97](https://bazhum.muzhp.pl/media/texts/informator-archeologiczny-badania/1972-tom-6/informator_archeologiczny_badania-r1972-t6-s195-196.pdf) Kto lub co zniszczyło gród, nie wiemy.
+W 1972 roku na półwyspie kopali archeolodzy z Torunia. Za wałem znaleźli ślady domu, a w nim palenisko z kamieni. Plac w środku grodu miał trzydzieści na sześćdziesiąt metrów. Wał był na początku szeroki na jakieś piętnaście metrów. Później trochę go podwyższono i poszerzono. Archeolodzy znaleźli też resztki zawalonego domu i ziemię, która osunęła się z wału. [97](https://bazhum.muzhp.pl/media/texts/informator-archeologiczny-badania/1972-tom-6/informator_archeologiczny_badania-r1972-t6-s195-196.pdf) Czy ktoś gród zniszczył, czy ludzie go porzucili, nie wiemy.
 
 ### Wieś, która się przeniosła
 
 Około 1344 roku opisano granicę Pawłówka. Biegła od „dawnego miejsca wsi Krępsk”. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Krępsk leżał więc wcześniej gdzie indziej. Miał też już wtedy stary młyn. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Ten młyn wzięli Myrusch i Nedan. Oddali za niego pięćdziesiąt barci, czyli dziupli z dzikimi pszczołami. Inne barcie im zostały. Dokument podkreśla, że nikt ich nie zmuszał. Czynsz mieli dalej płacić jak dawniej, miodowy. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Ten młyn wzięli Myrusch i Nedan. Oddali za niego pięćdziesiąt barci, czyli dziupli z dzikimi pszczołami. Inne barcie im zostały. Dokument podkreśla, że zgodzili się z dobrej woli. Czynsz mieli dalej płacić jak dawniej, miodowy. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Trzy strumyki
 
 5 czerwca 1351 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Ludolf Hake pozwolił młynarzowi Bernhardowi zbudować młyn na trzech strumykach. „Jeden z nich zwie się Czilnitz, nazw dwóch pozostałych nie znamy”, zapisał pisarz. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-34)
+
 ![„Nazw dwóch pozostałych nie znamy”](assets/mlyn1351.webp)
 
 Przywilej młynarza Bernharda po łacinie, w druku z 1921 roku. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Młynarz dostał osiem [mórg](https://adamzorib.github.io/czarne/slownik.html#morga) i mógł łowić ryby w strumykach. Pół mili w górę i w dół nikt inny nie miał prawa stawiać młyna. Przez pierwszy rok nic nie płacił. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Młynarz dostał osiem [mórg](https://adamzorib.github.io/czarne/slownik.html#morga) i mógł łowić ryby w strumykach. Pół mili w górę i w dół nikt nie mógł mu przeszkadzać żadną budową. Przez pierwszy rok nic nie płacił. Po kilku latach miał oddawać zamkowi dwa łaszty żyta rocznie, a przy drugim kole młyńskim cztery. Łaszt był dużą miarą zboża. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Na mapie z 1935 roku pod wsią płynie Zillnitz-Fließ. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) To najpewniej ta sama nazwa, po prawie sześciuset latach.
 
 ### Za wysoki czynsz
 
-W 1360 roku młynarzem był Radeko. Komtur przyznał, że czynsz jest za wysoki. Nie obniżył go. Dodał za to dwa [łany](https://adamzorib.github.io/czarne/slownik.html#lan) we wsi, za które młynarz nic nie płacił. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1360 roku młynarzem był Radeko. Komtur przyznał, że czynsz jest za wysoki. Nie obniżył go. Dodał za to dwa [łany](https://adamzorib.github.io/czarne/slownik.html#lan) we wsi, za które młynarz nic nie płacił. Zastrzegł przy tym, że razem z ośmioma morgami, które młyn miał już wcześniej, mają to być równo dwa łany. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-75)
 
 ### Claws Vyrchow
 
-25 lipca 1382 roku komtur Konrad von Wallenrode dał nowy [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej) sołtysowi Clawsowi Vyrchowowi. „Za wierną służbę, którą często pełnił”. Sołtys miał siedem łanów, trzecią część dochodu z sądu i połowę z karczem. Na własny stół mógł łowić w jeziorze Szczytno, w strudze i w stawie przy młynie. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+25 lipca 1382 roku komtur Konrad von Wallenrode dał nowy [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej) sołtysowi Clawsowi Vyrchowowi. „Za wierną służbę, którą często pełnił”. Sołtys miał siedem łanów, trzecią część dochodu z sądu i połowę z karczem. Na własny stół mógł łowić w strudze młyńskiej i w jeziorze, które pisarz nazwał „grosin Zcynne”. W stawie przy młynie wolno mu było łowić „z pełnym prawem”. Według wydawcy „Zcynne” to jezioro Czynne koło [Olszanowa](https://adamzorib.github.io/olszanowo/#jeziora), najpewniej dzisiejsze Jezioro Olszanowskie. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Był też obowiązek. W razie wojny z poganami sołtys musiał ruszyć razem z Krzyżakami. Dokument wspomina, że siedem łanów mieli już przodkowie Clawsa. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Komtur Wallenrode został później wielkim mistrzem.
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-137)
+
+Był też obowiązek. W razie wojny z poganami sołtys musiał ruszyć razem z Krzyżakami. Siedem łanów nie było nowych. Mieli je już poprzednicy Clawsa, ale na prawie magdeburskim. Komtur zamienił je na chełmińskie. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Komtur Wallenrode został później wielkim mistrzem.
 
 ![„Za wierną służbę”](assets/soltys1382.webp)
 
@@ -258,7 +264,7 @@ Na tym samym zebraniu wagę dla bydła dostał związek z [Mosin](https://adamzo
 
 Państwo Steinke, robotnicy z osady Rittersberger Hütte, najpewniej koło [Grodziska](https://adamzorib.github.io/grodzisko/#prosie1898), mieli oswojone prosię. Jadło z ręki, dawało się głaskać i nosić bez kwiku. Chodziło za swoją panią. Wieczorem 9 czerwca 1898 roku zniknęło. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
 
-Następnego dnia rybaczka Günther z Krępska kupiła na targu w Człuchowie prosię od dwóch braci z [Olszanowa](https://adamzorib.github.io/olszanowo/). Było dziwnie łagodne. Bracia mówili przed sądem w Chojnicach, że to jedno z sześciu, które sami kupili. Sąd im nie uwierzył. Kiedy wyliczano, co prosię umie, „zwykle tak poważni sędziowie” nie mogli powstrzymać uśmiechu. Bracia dostali po trzy tygodnie więzienia. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
+Następnego dnia rybaczka Günther z Krępska kupiła na targu w Człuchowie prosię od dwóch braci z Olszanowa. Było dziwnie łagodne. Bracia mówili przed sądem w Chojnicach, że to jedno z sześciu, które sami kupili. Sąd im nie uwierzył. Kiedy wyliczano, co prosię umie, „zwykle tak poważni sędziowie” nie mogli powstrzymać uśmiechu. Bracia dostali po trzy tygodnie więzienia. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
 
 ![Sprawa oswojonego prosięcia](assets/u_prosie1898.webp)
 
@@ -781,7 +787,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Rejestr zabytków, poz. 116 i 117: dwa grodziska pod Krępskiem, decyzje 594 i 595 z 11 III 1966. — Tekst rozpoznany maszynowo · XII 2026
 
 9. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 16](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
-   S. 25–27: granice Pawłówka, ok. 1344; „antiqua area ville Crampezk”, stary młyn w zamian za 50 barci. — Odczyt ze skanu · XII 2026
+   S. 25–27: granice Pawłówka, ok. 1344; „antiqua area ville Crampczk”, stary młyn w zamian za 50 barci. — Odczyt ze skanu · XII 2026
 
 10. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 34](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
    S. 49: przywilej komtura Ludolfa Hakego dla młynarza Bernharda, 5 VI 1351. — Odczyt ze skanu · XII 2026
@@ -1163,4 +1169,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1344–1719 znamy z wydań drukowanych, nie z oryginałów. Kościół nazywa się w różnych źródłach świętego Jakuba albo Wszystkich Świętych. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1344–1719 znamy z wydań drukowanych, nie z oryginałów. Kościół nazywa się w różnych źródłach świętego Jakuba albo Wszystkich Świętych. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Krępska, w: Ziemia Czarne, https://adamzorib.github.io/krepsk/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
